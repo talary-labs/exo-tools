@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dotnet/Nerdbank.GitVersioning/main/src/NerdBank.GitVersioning/version.schema.json",
+  "version": "0.1",
+  "publicReleaseRefSpec": [
+    "^refs/heads/main$"
+  ],
+  "pathFilters": [
+    ".",
+    ":!docs",
+    ":!openspec",
+    ":!plugins/exo/.claude-plugin/plugin.json",
+    ":!.claude-plugin/marketplace.json"
+  ]
+}

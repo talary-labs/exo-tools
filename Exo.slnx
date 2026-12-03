@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Exo.Platform/Exo.Platform.csproj" />
+    <Project Path="src/ExoCode/ExoCode.csproj" />
+    <Project Path="src/ExoInvestigate/ExoInvestigate.csproj" />
+    <Project Path="src/ExoRelease/ExoRelease.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Exo.Platform.UnitTests/Exo.Platform.UnitTests.csproj" />
+    <Project Path="test/ExoCode.UnitTests/ExoCode.UnitTests.csproj" />
+    <Project Path="test/ExoInvestigate.UnitTests/ExoInvestigate.UnitTests.csproj" />
+    <Project Path="test/ExoRelease.UnitTests/ExoRelease.UnitTests.csproj" />
+  </Folder>
+</Solution>

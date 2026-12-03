@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Exo.Platform</RootNamespace>
+    <PackageId>Talary.Exo.Platform</PackageId>
+    <Authors>Marc Talary</Authors>
+    <Description>The shared server parts of the Exo tools: the MCP server on stdio, the local web server and its security, live page events, saved state, git and the read-only Azure DevOps client.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CliWrap" />
+    <PackageReference Include="ModelContextProtocol" />
+    <PackageReference Include="System.CommandLine" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Exo.Platform.UnitTests" />
+  </ItemGroup>
+
+</Project>

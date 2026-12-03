@@ -1,0 +1,26 @@
+## ADDED Requirements
+
+### Requirement: Finish ends the session's work
+
+When the engineer confirms Finish, ExoRelease SHALL stop every watch of the session and read nothing more from Azure
+DevOps, and ExoInvestigate SHALL keep its unfinished investigations saved for a later session. Drafts SHALL be sent
+with the finish. The agent's wait SHALL return that the engineer finished, once; the watcher command SHALL end on it.
+Until the agent closes the session, the page SHALL say the session is finished and Claude is wrapping up.
+
+#### Scenario: Finish in ExoRelease
+
+- **GIVEN** the session watches 3 changes
+- **WHEN** the engineer presses Finish and confirms "Stop watching 3 changes and finish?"
+- **THEN** every watch stops, the agent is told the engineer finished, and the header says "Finished. Claude is wrapping up."
+
+#### Scenario: Drafts go with it
+
+- **GIVEN** the engineer has 2 drafts
+- **WHEN** the engineer finishes
+- **THEN** the agent gets the 2 comments marked as finished, and is not told a second time
+
+#### Scenario: Finish in ExoInvestigate
+
+- **GIVEN** an investigation is not finished
+- **WHEN** the engineer finishes the session
+- **THEN** the investigation stays saved, and a later session lists it under "From earlier sessions"

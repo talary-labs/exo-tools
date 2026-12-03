@@ -1,0 +1,63 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>ExoInvestigate</RootNamespace>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>exoinvestigate</ToolCommandName>
+    <PackageId>Talary.ExoInvestigate</PackageId>
+    <!-- The plugin's version is the one source of the tool's version, so the plugin and the package always match. -->
+    <PluginFolder>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../../plugins/exo'))</PluginFolder>
+    <Authors>Marc Talary</Authors>
+    <Description>Local investigation tool: run read-only KQL, keep the evidence, findings and timeline of an investigation in the browser, and build its report with an AI agent over MCP.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>investigation;telemetry;kql;log-analytics;mcp;claude;dotnet-tool</PackageTags>
+    <IsPackable>true</IsPackable>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <!-- wwwroot is produced by the web build, so it is added to the output by IncludeWebRoot instead. -->
+    <EnableDefaultContentItems>false</EnableDefaultContentItems>
+    <StaticWebAssetsEnabled>false</StaticWebAssetsEnabled>
+    <RepoRoot>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../..'))</RepoRoot>
+    <WebProjectDir>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../ExoInvestigate.Web'))</WebProjectDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Exo.Platform/Exo.Platform.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ModelContextProtocol" />
+    <PackageReference Include="System.CommandLine" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="$(PluginFolder)/skills/investigate/SKILL.md" LogicalName="exoinvestigate-investigate.SKILL.md" />
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="ExoInvestigate.UnitTests" />
+  </ItemGroup>
+
+  <Target Name="BuildWebApp"
+          BeforeTargets="BeforeBuild"
+          Condition="'$(SkipWebBuild)' != 'true' And !Exists('$(MSBuildProjectDirectory)/wwwroot/index.html')">
+    <Warning Condition="!Exists('$(WebProjectDir)/package.json')"
+             Text="Skipping the web build: $(WebProjectDir)/package.json does not exist." />
+    <!-- The web projects share one npm workspace at the repo root. -->
+    <Exec Condition="Exists('$(WebProjectDir)/package.json') And !Exists('$(RepoRoot)/node_modules')"
+          Command="npm ci"
+          WorkingDirectory="$(RepoRoot)" />
+    <Exec Condition="Exists('$(WebProjectDir)/package.json')"
+          Command="npm run build"
+          WorkingDirectory="$(WebProjectDir)" />
+  </Target>
+
+  <!-- Globs are evaluated before targets run, so wwwroot is collected only after the web build. -->
+  <Target Name="IncludeWebRoot" AfterTargets="BuildWebApp" BeforeTargets="AssignTargetPaths">
+    <ItemGroup>
+      <None Include="wwwroot/**/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    </ItemGroup>
+  </Target>
+
+</Project>

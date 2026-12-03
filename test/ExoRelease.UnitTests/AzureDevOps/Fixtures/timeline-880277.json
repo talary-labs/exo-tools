@@ -1,0 +1,509 @@
+{
+ "records": [
+  {
+   "id": "db7bb828-60e2-5fa8-048c-06542abd98d2",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Create artifact ARM templates",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-21T14:54:48.83Z",
+   "finishTime": "2026-10-21T14:54:53.3233333Z",
+   "log": {
+    "id": 6
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c968b2fa-9faf-5179-dd6b-08c2fae84d9c",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Deploy Azure App Configuration bicep resources",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-21T14:55:25.4066667Z",
+   "finishTime": "2026-10-21T14:56:03.2833333Z",
+   "log": {
+    "id": 17
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "2d05730a-aa43-5d19-713d-112189e4cb4a",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-21T14:55:22.48Z",
+   "finishTime": "2026-10-21T14:55:24.66Z",
+   "log": {
+    "id": 14
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "571be17e-b826-432d-b3a4-18f4cadd0938",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Post-job: Contoso.Crews.Boarding checkout",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-21T14:54:59.21Z",
+   "finishTime": "2026-10-21T14:54:59.5566667Z",
+   "log": {
+    "id": 8
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "b1329c37-e7a7-55bd-64e8-1d7f7df61973",
+   "parentId": "6884a131-87da-5381-61f3-d7acc3b91d76",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-21T14:54:36.6Z",
+   "finishTime": "2026-10-21T14:54:36.6Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "58127531-acf3-5c2f-c767-2b2017ab9342",
+   "parentId": "ebed67fd-051a-5a8a-b2c1-59cdb15a3b5b",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "inProgress",
+   "result": null,
+   "order": null,
+   "startTime": "2026-10-21T14:55:05.8333333Z",
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "20eded31-b233-50df-a113-2d2ff62d93a8",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Dependency Scanning (auto-injected)",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-21T14:56:03.2833333Z",
+   "finishTime": "2026-10-21T14:56:09.9333333Z",
+   "log": {
+    "id": 20
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ed83da3b-c777-532d-22a9-32bf68828479",
+   "parentId": "ebed67fd-051a-5a8a-b2c1-59cdb15a3b5b",
+   "type": "Phase",
+   "name": "Deploy",
+   "identifier": "ProductionDeployment.Deploy",
+   "state": "pending",
+   "result": null,
+   "order": 1,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "2a4b5aa1-b77e-5e2f-15b6-33e8a86872d3",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Staging App Config Deployment",
+   "identifier": "StagingDeployment",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-21T14:55:13.0266667Z",
+   "finishTime": "2026-10-21T14:56:18.14Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "ca89d0d4-08ff-483a-b0ec-366e0f114452",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Finalize Job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-21T14:56:09.9366667Z",
+   "finishTime": "2026-10-21T14:56:09.9833333Z",
+   "log": {
+    "id": 22
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "a11efe29-9b58-5a6c-3fa4-3e36996dcbd8",
+   "parentId": "6884a131-87da-5381-61f3-d7acc3b91d76",
+   "type": "Phase",
+   "name": "Build",
+   "identifier": "Build.Build",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-21T14:54:44.6766667Z",
+   "finishTime": "2026-10-21T14:55:04.4166667Z",
+   "log": {
+    "id": 3
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "bca1b7dc-468c-533e-2b9f-404bd0bfbb2e",
+   "parentId": "70e27f35-f738-5e4b-e12a-66537260be1c",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-21T14:55:05.5766667Z",
+   "finishTime": "2026-10-21T14:55:05.5766667Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "83343128-2837-53b2-0a96-51da33bcd8d8",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Deploy Azure App Configuration bicep resources",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-21T14:55:24.6633333Z",
+   "finishTime": "2026-10-21T14:56:00.1866667Z",
+   "log": {
+    "id": 16
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ebed67fd-051a-5a8a-b2c1-59cdb15a3b5b",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Production App Config Deployment",
+   "identifier": "ProductionDeployment",
+   "state": "pending",
+   "result": null,
+   "order": 4,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "691c372f-f2cd-499f-a422-65ef44aa9ab9",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Initialize job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-21T14:54:45.1133333Z",
+   "finishTime": "2026-10-21T14:54:46.1766667Z",
+   "log": {
+    "id": 4
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "70e27f35-f738-5e4b-e12a-66537260be1c",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Development App Config Deployment",
+   "identifier": "DevelopmentDeployment",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-21T14:55:13.6466667Z",
+   "finishTime": "2026-10-21T14:56:19.4266667Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "ad0def5e-66ae-4e9b-a7ac-7413841570f2",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Initialize job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-21T14:55:13.2966667Z",
+   "finishTime": "2026-10-21T14:55:22.4666667Z",
+   "log": {
+    "id": 12
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "e05c7f1a-a1e1-5b5c-02b3-7d96b747b23a",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Dependency Scanning (auto-injected)",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-21T14:54:53.3266667Z",
+   "finishTime": "2026-10-21T14:54:59.21Z",
+   "log": {
+    "id": 7
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "4ce46d63-5c3b-4649-afc9-8238e2d0a39b",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Finalize Job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 6,
+   "startTime": "2026-10-21T14:54:59.56Z",
+   "finishTime": "2026-10-21T14:54:59.5966667Z",
+   "log": {
+    "id": 9
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "a2a94fdd-249f-4385-8f95-8755b254d262",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Finalize Job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-21T14:56:05.9866667Z",
+   "finishTime": "2026-10-21T14:56:06.0233333Z",
+   "log": {
+    "id": 19
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "6ac8893c-7c35-5c26-ffaa-8e032f9ac4e8",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Contoso.Crews.Boarding checkout",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-21T14:54:46.19Z",
+   "finishTime": "2026-10-21T14:54:48.83Z",
+   "log": {
+    "id": 5
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c39f8c64-d98f-51d9-78a8-ab07210a9592",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-21T14:55:23.0566667Z",
+   "finishTime": "2026-10-21T14:55:25.4066667Z",
+   "log": {
+    "id": 15
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "d83e6abc-d36a-5ea4-992e-b247493a5397",
+   "parentId": "2a4b5aa1-b77e-5e2f-15b6-33e8a86872d3",
+   "type": "Phase",
+   "name": "Deploy",
+   "identifier": "StagingDeployment.Deploy",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-21T14:55:13.0266667Z",
+   "finishTime": "2026-10-21T14:56:17.9766667Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "b2ef2d12-c1ff-513f-9203-b2531cd99430",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Dependency Scanning (auto-injected)",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-21T14:56:00.1866667Z",
+   "finishTime": "2026-10-21T14:56:05.9833333Z",
+   "log": {
+    "id": 18
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "parentId": "064ae5aa-148b-5643-8901-bc009ee4e72c",
+   "type": "Job",
+   "name": "Deploy",
+   "identifier": "DevelopmentDeployment.Deploy.Deploy",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-21T14:55:13.6466667Z",
+   "finishTime": "2026-10-21T14:56:10.0033333Z",
+   "log": {
+    "id": 23
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "parentId": "d83e6abc-d36a-5ea4-992e-b247493a5397",
+   "type": "Job",
+   "name": "Deploy",
+   "identifier": "StagingDeployment.Deploy.Deploy",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-21T14:55:13.0266667Z",
+   "finishTime": "2026-10-21T14:56:06.04Z",
+   "log": {
+    "id": 21
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "064ae5aa-148b-5643-8901-bc009ee4e72c",
+   "parentId": "70e27f35-f738-5e4b-e12a-66537260be1c",
+   "type": "Phase",
+   "name": "Deploy",
+   "identifier": "DevelopmentDeployment.Deploy",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-21T14:55:13.6466667Z",
+   "finishTime": "2026-10-21T14:56:19.2833333Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "4ddb2be4-4352-4760-8104-c29b39fd3728",
+   "parentId": "58127531-acf3-5c2f-c767-2b2017ab9342",
+   "type": "Checkpoint.TaskCheck",
+   "name": "Checkpoint.TaskCheck",
+   "identifier": "4ddb2be4-4352-4760-8104-c29b39fd3728",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-21T14:55:05.81Z",
+   "finishTime": "2026-10-21T14:55:05.81Z",
+   "log": {
+    "id": 11
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "f18803df-e02a-4141-a320-c3732752b669",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Initialize job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-21T14:55:13.9166667Z",
+   "finishTime": "2026-10-21T14:55:23.0433333Z",
+   "log": {
+    "id": 13
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "1534e6b1-f98e-42d8-8b04-c48bd5550682",
+   "parentId": "58127531-acf3-5c2f-c767-2b2017ab9342",
+   "type": "Checkpoint.Approval",
+   "name": "Checkpoint.Approval",
+   "identifier": "1534e6b1-f98e-42d8-8b04-c48bd5550682",
+   "state": "inProgress",
+   "result": null,
+   "order": null,
+   "startTime": "2026-10-21T14:55:05.81Z",
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "parentId": "a11efe29-9b58-5a6c-3fa4-3e36996dcbd8",
+   "type": "Job",
+   "name": "Build",
+   "identifier": "Build.Build.__default",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-21T14:54:44.6766667Z",
+   "finishTime": "2026-10-21T14:54:59.6166667Z",
+   "log": {
+    "id": 10
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "6884a131-87da-5381-61f3-d7acc3b91d76",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Build",
+   "identifier": "Build",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-21T14:54:44.6766667Z",
+   "finishTime": "2026-10-21T14:55:04.59Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "4fe7e5d6-07ba-547c-9f25-f0b903ba5946",
+   "parentId": "2a4b5aa1-b77e-5e2f-15b6-33e8a86872d3",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-21T14:55:05.5733333Z",
+   "finishTime": "2026-10-21T14:55:05.5733333Z",
+   "log": null,
+   "errorCount": 0
+  }
+ ],
+ "id": "40a66b65-278d-4b2b-aa16-5a9b130b3137"
+}

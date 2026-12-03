@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ExoRelease covered failure</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#0969DA}a:hover{color:#0A3069}
+.st{position:absolute;box-sizing:border-box;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.sm{width:22px;height:22px}
+.bg{width:40px;height:40px}
+.done{background:#1A7F37}
+.ln{position:absolute;border-radius:3px}
+.on{background:#1A7F37}
+.off{background:transparent;height:0 !important;margin-top:1px;border-top:4px dashed #8C959F}
+.lb{position:absolute;width:100px;text-align:center;font-size:13px;line-height:16px;color:#1F2328}
+.chip{position:absolute;box-sizing:border-box;height:28px;display:flex;align-items:center;padding:0 10px;border-radius:14px;background:#fff;border:1px solid #D1D9E0;font-size:13px;font-weight:600;color:#1F2328}
+.pill{position:absolute;box-sizing:border-box;height:24px;border-radius:12px;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+</style>
+
+</head>
+<body>
+
+
+<div style="background: #F6F8FA; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; color: #1F2328; min-height: 1240px">
+<header style="background: #FFFFFF; color: #1F2328; border-bottom: 1px solid #D1D9E0; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+<span style="font-weight: 600; font-size: 18px; color: #BC4C00">ExoRelease</span>
+<button type="button" style="background: #F6F8FA; color: #1F2328; border: 1px solid #D1D9E0; border-radius: 8px; height: 36px; padding: 0 12px; font: inherit; font-size: 14px; display: flex; align-items: center; gap: 8px">Repo: <span class="mono">cargo-api</span><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#1F2328;stroke-width:1.5"><path d="M3 4.5 L6 7.5 L9 4.5"></path></svg></button>
+<span style="flex: 1"></span>
+<span style="font-size: 13px; color: #59636E">Session: watching 1 change</span>
+</header>
+<nav aria-label="Views" style="background: #fff; border-bottom: 1px solid #D1D9E0; padding: 0 24px; display: flex; gap: 8px">
+<a href="#" style="display: flex; align-items: center; height: 48px; padding: 0 12px; font-size: 14px; font-weight: 600; color: #1F2328; text-decoration: none; border-bottom: 2px solid #FD8C73"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"><path d="M8 1.8 C11 3.8 11.5 8 10 11 H6 C4.5 8 5 3.8 8 1.8 Z"></path><circle cx="8" cy="6" r="1.2"></circle><path d="M6 11 L4.5 14 M10 11 L11.5 14 M8 11 V14"></path></svg>Pipelines</a>
+<a href="#" style="display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 12px; font-size: 14px; color: #59636E; text-decoration: none"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"><path d="M2 2.5 H14 V11 H7 L4 13.5 V11 H2 Z"></path></svg>Conversation <span style="background: #D1D9E0; color: #1F2328; border-radius: 10px; padding: 1px 8px; font-size: 12px">3</span></a>
+</nav>
+<main style="max-width: 1392px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<section style="flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div role="status" style="background: #DAFBE1; border: 1px solid #4AC26B; border-radius: 12px; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center"><span style="flex: none; width: 56px; height: 56px; border-radius: 50%; background: #1A7F37; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 16 16" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"><path d="M3.5 8.5 L6.8 11.5 L12.5 4.5"></path></svg></span><div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 26px; line-height: 32px; font-weight: 700; color: #1F2328">Released to Prod</span><span style="font-size: 14px; color: #1F2328"><b>Add customs retry on provider timeout</b> · PR <span class="mono">4812</span> · <span class="mono">7f3c2a1</span></span><span style="font-size: 13px; color: #59636E">Via a later run, <span class="mono">2026.10.23.5</span> for commit <span class="mono">9b1e004</span>, which contains your change</span></div><div style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start"><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 18px; box-sizing: border-box; font-size: 14px; font-weight: 600; background: #54AEFF; color: #fff"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"><path d="M3.5 8.5 L6.8 11.5 L12.5 4.5"></path></svg>Dev</span><span style="display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 18px; box-sizing: border-box; font-size: 14px; font-weight: 600; background: #0969DA; color: #fff"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"><path d="M3.5 8.5 L6.8 11.5 L12.5 4.5"></path></svg>Staging</span><span style="display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 18px; box-sizing: border-box; font-size: 14px; font-weight: 600; background: #0A3069; color: #fff"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"><path d="M3.5 8.5 L6.8 11.5 L12.5 4.5"></path></svg>Prod</span></div><button type="button" style="height: 40px; padding: 0 14px; border-radius: 8px; border: 0; background: #1F2328; color: #fff; font: inherit; font-size: 14px; font-weight: 600"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"><path d="M3 8.5 L6.5 12 L13 4.5"></path></svg>Confirm follow-ups</button></div></div><div role="alert" style="background: #FFEBE9; border: 1px solid #FF8182; border-radius: 12px; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center"><span style="flex: none; width: 32px; height: 32px; border-radius: 50%; background: #CF222E; display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"><path d="M4.5 4.5 L11.5 11.5 M11.5 4.5 L4.5 11.5"></path></svg></span><span style="flex: 1 1 280px; font-size: 16px; font-weight: 600; color: #82071E">Infra failed at Dev · needs you</span><button type="button" style="height: 40px; padding: 0 14px; border-radius: 8px; border: 1px solid #D1D9E0; background: #fff; color: #1F2328; font: inherit; font-size: 14px; font-weight: 600"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"><path d="M3.5 1.5 H10 L12.5 4 V14.5 H3.5 Z"></path><path d="M6 7 H10 M6 9.5 H10 M6 12 H8.5"></path></svg>Show failed log</button></div>
+<div style="background: #fff; border: 1px solid #D1D9E0; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px">
+<h2 style="margin: 0; font-size: 16px; font-weight: 600">Release map</h2>
+<span style="font-size: 13px; color: #59636E">The later run joins the map because it contains your commit</span>
+</div>
+<div style="overflow-x: auto">
+<div role="img" aria-label="Release map. CI/CD run 4 failed at Staging, but run 5 for a later commit contains this change and passed Staging and Prod. Infra failed at Dev and is not covered." style="position: relative; width: 1300px; height: 500px">
+<div style="position: absolute; left: 704px; top: 84px; width: 112px; height: 410px; background: #F1F8FF; border-radius: 12px"></div>
+<div style="position: absolute; left: 944px; top: 84px; width: 112px; height: 410px; background: #DDF4FF; border-radius: 12px"></div>
+<div style="position: absolute; left: 1184px; top: 84px; width: 112px; height: 410px; background: #CAE8FF; border-radius: 12px"></div>
+<div style="position: absolute; left: 704px; top: 92px; width: 112px; text-align: center; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #0969DA">DEV</div>
+<div style="position: absolute; left: 944px; top: 92px; width: 112px; text-align: center; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #0969DA">STAGING</div>
+<div style="position: absolute; left: 1184px; top: 92px; width: 112px; text-align: center; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #0A3069">PROD</div>
+<div style="position: absolute; left: 100px; top: 408px; width: 1160px; height: 24px; border-radius: 12px; background: #DDF4FF"></div>
+<div class="ln on" style="left: 100px; top: 67px; width: 300px; height: 6px"></div>
+<div class="ln on" style="left: 397px; top: 70px; width: 6px; height: 230px"></div>
+<div class="ln on" style="left: 400px; top: 197px; width: 600px; height: 6px"></div>
+<div class="ln off" style="left: 1000px; top: 197px; width: 240px; height: 6px"></div>
+<div class="ln on" style="left: 400px; top: 297px; width: 360px; height: 6px"></div>
+<div class="ln off" style="left: 760px; top: 297px; width: 480px; height: 6px"></div>
+<div class="ln on" style="left: 100px; top: 417px; width: 1140px; height: 6px"></div>
+<div style="position: absolute; left: 759px; top: 220px; width: 0; height: 60px; border-left: 2px dashed #54AEFF"></div>
+<div style="position: absolute; left: 759px; top: 320px; width: 0; height: 80px; border-left: 2px dashed #54AEFF"></div>
+<div style="position: absolute; left: 999px; top: 220px; width: 0; height: 60px; border-left: 2px dashed #0969DA"></div>
+<div style="position: absolute; left: 999px; top: 320px; width: 0; height: 80px; border-left: 2px dashed #0969DA"></div>
+<div style="position: absolute; left: 1239px; top: 220px; width: 0; height: 60px; border-left: 2px dashed #0A3069"></div>
+<div style="position: absolute; left: 1239px; top: 320px; width: 0; height: 80px; border-left: 2px dashed #0A3069"></div>
+<div class="st sm done" style="left: 89px; top: 59px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 189px; top: 59px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 289px; top: 59px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 389px; top: 59px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 389px; top: 189px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 509px; top: 189px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 629px; top: 189px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st bg" style="left: 740px; top: 180px; background: #54AEFF"><svg width="18" height="18" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 869px; top: 189px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div style="position: absolute; left: 972px; top: 172px; width: 56px; height: 56px; box-sizing: border-box; border-radius: 50%; border: 2px dashed #59636E"></div>
+<div class="st bg" style="left: 980px; top: 180px; background: #fff; border: 4px solid #0969DA"><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#59636E;stroke-width:2;stroke-linecap:round"><path d="M3 3 L9 9 M9 3 L3 9"></path></svg></div>
+<div class="st sm" style="left: 1109px; top: 189px; background: #fff; border: 3px solid #D1D9E0"></div>
+<div class="st bg" style="left: 1220px; top: 180px; background: #fff; border: 4px solid #7FA3C9"></div>
+<div class="st sm done" style="left: 389px; top: 289px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 629px; top: 289px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st bg" style="left: 740px; top: 280px; background: #CF222E"><svg width="14" height="14" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round"><path d="M3 3 L9 9 M9 3 L3 9"></path></svg></div>
+<div class="st bg" style="left: 980px; top: 280px; background: #fff; border: 4px solid #80CCFF"></div>
+<div class="st bg" style="left: 1220px; top: 280px; background: #fff; border: 4px solid #7FA3C9"></div>
+<div class="st sm done" style="left: 89px; top: 409px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 389px; top: 409px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 509px; top: 409px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 629px; top: 409px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st bg" style="left: 740px; top: 400px; background: #54AEFF"><svg width="18" height="18" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 869px; top: 409px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st bg" style="left: 980px; top: 400px; background: #0969DA"><svg width="18" height="18" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st sm done" style="left: 1109px; top: 409px"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="st bg" style="left: 1220px; top: 400px; background: #0A3069"><svg width="18" height="18" viewBox="0 0 12 12" aria-hidden="true" style="fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.5 6.2 L5 8.5 L9.5 3.5"></path></svg></div>
+<div class="chip" style="left: 0px; top: 8px; width: 300px">PR validation · <span class="mono" style="font-weight: 500; margin-left: 4px">PR 4812</span></div>
+<div class="chip" style="left: 0px; top: 186px; width: 280px">CI/CD · run <span class="mono" style="font-weight: 500; margin-left: 4px">2026.10.23.4</span></div>
+<div class="chip" style="left: 0px; top: 286px; width: 280px">Infra · run <span class="mono" style="font-weight: 500; margin-left: 4px">2026.10.23.3</span></div>
+<div class="chip" style="left: 0px; top: 368px; width: 420px; border-color: #0969DA">CI/CD · run <span class="mono" style="font-weight: 500; margin: 0 4px">2026.10.23.5</span> · later commit, includes yours</div>
+<div class="lb" style="left: 50px; top: 89px">Build</div>
+<div class="lb" style="left: 150px; top: 89px">Unit tests</div>
+<div class="lb" style="left: 250px; top: 89px">BDD</div>
+<div class="lb" style="left: 350px; top: 34px; font-weight: 600">Merged</div>
+<div class="lb" style="left: 301px; top: 192px; width: 80px; text-align: right">Build</div>
+<div class="lb" style="left: 470px; top: 219px">Tests</div>
+<div class="lb" style="left: 590px; top: 219px">Publish</div>
+<div class="lb" style="left: 830px; top: 219px">Smoke tests</div>
+<div class="lb" style="left: 1070px; top: 219px; color: #59636E">Not run</div>
+<div class="pill" style="left: 920px; top: 140px; width: 160px; background: #D1D9E0; color: #1F2328">Failed · covered by run 5</div>
+<div class="lb" style="left: 301px; top: 292px; width: 80px; text-align: right">Build</div>
+<div class="lb" style="left: 590px; top: 319px">What-if</div>
+<div class="pill" style="left: 784px; top: 252px; width: 150px; background: #CF222E; color: #fff">Failed · needs you</div>
+<div class="lb" style="left: 50px; top: 439px"><span class="mono">9b1e004</span></div>
+<div class="lb" style="left: 350px; top: 439px">Build</div>
+<div class="lb" style="left: 470px; top: 439px">Tests</div>
+<div class="lb" style="left: 590px; top: 439px">Publish</div>
+<div class="lb" style="left: 830px; top: 439px">Smoke tests</div>
+<div class="lb" style="left: 1070px; top: 439px">Approval</div>
+<div class="pill" style="left: 1180px; top: 448px; width: 120px; background: #1F883D; color: #fff">Released</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 20px; padding-top: 8px; border-top: 1px solid #D1D9E0; font-size: 13px; color: #1F2328">
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; border-radius: 50%; background: #CF222E"></span>Failed</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; box-sizing: border-box; border-radius: 50%; border: 2px dashed #59636E"></span>Covered: a later run released the same commit</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 28px; height: 12px; border-radius: 6px; background: #DDF4FF"></span>A later run that carries your change</span>
+<span style="display: flex; align-items: center; gap: 6px"><span style="width: 24px; height: 0; border-top: 4px dashed #8C959F"></span>Not run</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 14px 16px; background: #F6F8FA; border: 1px solid #D1D9E0; border-radius: 10px">
+<span style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #59636E">Thread on the selected stage</span>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 16px; font-weight: 600">Staging deploy · failed, covered</span>
+<span style="font-size: 13px; color: #59636E">CI/CD · run <span class="mono">2026.10.23.4</span></span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; font-size: 13px">
+<span style="color: #59636E">Failure type</span><span>Infrastructure</span>
+<span style="color: #59636E">Covered by</span><span>run <span class="mono">2026.10.23.5</span></span>
+<span style="color: #59636E">Later commit</span><span class="mono">9b1e004</span>
+<span style="color: #59636E">Contains yours</span><span>Yes</span>
+</div>
+<div style="background: #1F2328; color: #D1D9E0; border-radius: 8px; padding: 10px 12px; font-size: 12px; overflow-x: auto"><span class="mono" style="white-space: nowrap">git merge-base --is-ancestor 7f3c2a1 9b1e004 → true</span></div>
+<div style="background: #F6F8FA; border: 1px solid #D1D9E0; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 12px; font-weight: 600; color: #59636E">Agent</span>
+<span style="font-size: 14px; line-height: 20px">Run 4 failed at Staging: [cause from the log]. Run 5 is for a later commit that contains your change. It passed Staging and Prod. Your change is live. I marked the failure as covered.</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" style="height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #D1D9E0; background: #fff; font: inherit; font-size: 14px"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"><path d="M3.5 1.5 H10 L12.5 4 V14.5 H3.5 Z"></path><path d="M6 7 H10 M6 9.5 H10 M6 12 H8.5"></path></svg>Show failed log</button>
+<button type="button" style="height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #D1D9E0; background: #fff; font: inherit; font-size: 14px"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"><path d="M3.2 9.5 A5 5 0 1 0 4.5 4.5"></path><path d="M2.5 2 V5 H5.5"></path></svg>Not covered, reopen</button>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap"><span style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #59636E; flex: 1 1 160px"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" style="fill:none;stroke:#59636E;stroke-width:1.5;stroke-linejoin:round"><path d="M2.5 3.5 H13.5 V10.5 H7 L4 13 V10.5 H2.5 Z"></path></svg>Also in Conversation and your session</span><button type="button" style="height: 36px; padding: 0 12px; border-radius: 8px; border: 1px solid #D1D9E0; background: #fff; font: inherit; font-size: 13px"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"><circle cx="8" cy="8" r="6"></circle><path d="M5.2 8.2 L7.2 10.2 L10.8 6"></path></svg>Resolve</button></div></div></div><div style="background: #fff; border: 1px solid #D1D9E0; border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: #59636E">Follow-ups</span>
+<div style="display: flex; flex-direction: column; gap: 6px; padding-bottom: 12px; border-bottom: 1px solid #D1D9E0">
+<span style="font-size: 13px; color: #59636E">Prod passed, via run 5</span>
+<span style="font-size: 14px">Close task [1234]</span>
+<span style="font-size: 14px">Raise the next pull request: [next branch]</span>
+<div style="display: flex; gap: 8px; margin-top: 4px">
+<button type="button" style="height: 44px; padding: 0 16px; border-radius: 8px; border: 0; background: #1F883D; color: #fff; font: inherit; font-size: 14px; font-weight: 600"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"><path d="M3 8.5 L6.5 12 L13 4.5"></path></svg>Confirm both</button>
+<button type="button" style="height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid #D1D9E0; background: #fff; font: inherit; font-size: 14px"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round"><path d="M4 4 L12 12 M12 4 L4 12"></path></svg>Not now</button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 13px; color: #59636E">Infra failed at Dev</span>
+<span style="font-size: 14px">Read the failed log and find the cause</span>
+<span style="align-self: flex-start; background: #F6F8FA; color: #1F2328; border-radius: 6px; padding: 2px 8px; font-size: 12px; font-weight: 600">Agent is on it</span>
+</div>
+</div>
+</section>
+
+</main>
+</div>
+
+
+</body>
+</html>

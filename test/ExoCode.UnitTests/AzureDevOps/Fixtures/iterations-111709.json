@@ -1,0 +1,102 @@
+{
+  "continuation_token": null,
+  "count": 3,
+  "value": [
+    {
+      "author": {
+        "_links": {
+          "avatar": {
+            "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+          }
+        },
+        "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+        "displayName": "Marc Talary",
+        "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+        "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+        "uniqueName": "person.one@example.com",
+        "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+      },
+      "commonRefCommit": {
+        "commitId": "531a4125f17ec21f19895d5b39e28858ce867836"
+      },
+      "createdDate": "2026-10-15T16:44:02.6617249Z",
+      "description": "Sample review text 1.",
+      "hasMoreCommits": false,
+      "id": 1,
+      "reason": "push",
+      "sourceRefCommit": {
+        "commitId": "aa4bb414641b21f64fb77c2d4e074bc29d33c897"
+      },
+      "targetRefCommit": {
+        "commitId": "531a4125f17ec21f19895d5b39e28858ce867836"
+      },
+      "updatedDate": "2026-10-15T16:44:02.6617249Z"
+    },
+    {
+      "author": {
+        "_links": {
+          "avatar": {
+            "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+          }
+        },
+        "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+        "displayName": "Marc Talary",
+        "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+        "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+        "uniqueName": "person.one@example.com",
+        "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+      },
+      "commonRefCommit": {
+        "commitId": "4aa278d823ee2e7f4a823ab226751ab69ccf1361"
+      },
+      "createdDate": "2026-10-15T17:18:10.1354859Z",
+      "description": "Sample review text 2.",
+      "hasMoreCommits": false,
+      "id": 2,
+      "push": {
+        "pushId": 1155323
+      },
+      "reason": "push",
+      "sourceRefCommit": {
+        "commitId": "779a62f82860b6b8d67423f7e743e1e55e352d4e"
+      },
+      "targetRefCommit": {
+        "commitId": "4aa278d823ee2e7f4a823ab226751ab69ccf1361"
+      },
+      "updatedDate": "2026-10-15T17:18:10.1354859Z"
+    },
+    {
+      "author": {
+        "_links": {
+          "avatar": {
+            "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+          }
+        },
+        "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+        "displayName": "Marc Talary",
+        "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+        "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+        "uniqueName": "person.one@example.com",
+        "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+      },
+      "commonRefCommit": {
+        "commitId": "4aa278d823ee2e7f4a823ab226751ab69ccf1361"
+      },
+      "createdDate": "2026-10-15T17:35:00.742535Z",
+      "description": "Sample review text 3.",
+      "hasMoreCommits": false,
+      "id": 3,
+      "push": {
+        "pushId": 1155336
+      },
+      "reason": "push",
+      "sourceRefCommit": {
+        "commitId": "640c063a923937c0a19f83efb9ea123d8222deaf"
+      },
+      "targetRefCommit": {
+        "commitId": "4aa278d823ee2e7f4a823ab226751ab69ccf1361"
+      },
+      "updatedDate": "2026-10-15T17:35:00.742535Z"
+    }
+  ]
+}

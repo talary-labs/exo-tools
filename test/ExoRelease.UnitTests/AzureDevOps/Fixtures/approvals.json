@@ -1,0 +1,161 @@
+{
+  "count": 3,
+  "value": [
+    {
+      "id": "4bc6ee47-5f0b-4abc-8206-1d77915c6f1b",
+      "steps": [
+        {
+          "assignedApprover": {
+            "displayName": "[Contoso Engineering]\\P_ADO_Build_Contributor",
+            "id": "661971be-a0e4-4612-a77a-eb565a6d33a8",
+            "uniqueName": "vstfs:///Classification/TeamProject/11111111-1111-4111-8111-111111111111\\P_ADO_Build_Contributor",
+            "isContainer": true,
+            "descriptor": "vssgp.Uy0xLTktMTU1MTM3NDI0NS0zMDM4MjQ4NDYzLTEyNTUxMzk5MTAtMjc4MjE4ODg5OC0yNjA5ODUzNzUwLTEtMjExMDM5NTYyNS04OTU1MjEzNDgtMjMxMjQ2MTg3NS0xOTgyMzcwNjI5"
+          },
+          "status": "pending",
+          "lastModifiedOn": "2026-10-26T14:41:00.6120468Z",
+          "order": 1,
+          "lastModifiedBy": {
+            "displayName": "A Developer",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "uniqueName": "00000002-0000-8888-8000-000000000000@22222222-2222-4222-8222-222222222222",
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+          },
+          "initiatedOn": "2026-10-26T14:41:00.6120468Z",
+          "history": []
+        }
+      ],
+      "status": "pending",
+      "createdOn": "2026-10-26T14:41:00.613Z",
+      "lastModifiedOn": "2026-10-26T14:41:00.6120468Z",
+      "executionOrder": "anyOrder",
+      "minRequiredApprovers": 1,
+      "blockedApprovers": [],
+      "_links": {
+        "self": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/pipelines/approvals/4bc6ee47-5f0b-4abc-8206-1d77915c6f1b?%24expand=1"
+        }
+      },
+      "pipeline": {
+        "owner": {
+          "_links": {
+            "web": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=886677"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/build/Builds/886677"
+            }
+          },
+          "id": 886677,
+          "name": "Contoso.Fuel.Integration.FuelExpress 1.0.465"
+        },
+        "id": "762",
+        "name": "Contoso.Fuel.FuelRequests.Integration.FuelExpress (single CICD pipeline)"
+      }
+    },
+    {
+      "id": "94a06813-f817-45a7-a5db-6f2aad0b7ba8",
+      "steps": [
+        {
+          "assignedApprover": {
+            "displayName": "[Contoso Engineering]\\P_ADO_Build_Contributor",
+            "id": "661971be-a0e4-4612-a77a-eb565a6d33a8",
+            "uniqueName": "vstfs:///Classification/TeamProject/11111111-1111-4111-8111-111111111111\\P_ADO_Build_Contributor",
+            "isContainer": true,
+            "descriptor": "vssgp.Uy0xLTktMTU1MTM3NDI0NS0zMDM4MjQ4NDYzLTEyNTUxMzk5MTAtMjc4MjE4ODg5OC0yNjA5ODUzNzUwLTEtMjExMDM5NTYyNS04OTU1MjEzNDgtMjMxMjQ2MTg3NS0xOTgyMzcwNjI5"
+          },
+          "status": "pending",
+          "lastModifiedOn": "2026-10-26T14:00:33.9231838Z",
+          "order": 1,
+          "lastModifiedBy": {
+            "displayName": "A Developer",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "uniqueName": "00000002-0000-8888-8000-000000000000@22222222-2222-4222-8222-222222222222",
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+          },
+          "initiatedOn": "2026-10-26T14:00:33.9231838Z",
+          "history": []
+        }
+      ],
+      "status": "pending",
+      "createdOn": "2026-10-26T14:00:33.923Z",
+      "lastModifiedOn": "2026-10-26T14:00:33.9231838Z",
+      "executionOrder": "anyOrder",
+      "minRequiredApprovers": 1,
+      "blockedApprovers": [],
+      "_links": {
+        "self": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/pipelines/approvals/94a06813-f817-45a7-a5db-6f2aad0b7ba8?%24expand=1"
+        }
+      },
+      "pipeline": {
+        "owner": {
+          "_links": {
+            "web": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=886592"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/build/Builds/886592"
+            }
+          },
+          "id": 886592,
+          "name": "Contoso.Fuel.Infrastructure 1.0.231"
+        },
+        "id": "772",
+        "name": "Contoso.Fuel.Infrastructure"
+      }
+    },
+    {
+      "id": "2287e50c-371b-4c41-8d97-dec3e54b3fa5",
+      "steps": [
+        {
+          "assignedApprover": {
+            "displayName": "[Contoso Engineering]\\P_ADO_Build_Contributor",
+            "id": "661971be-a0e4-4612-a77a-eb565a6d33a8",
+            "uniqueName": "vstfs:///Classification/TeamProject/11111111-1111-4111-8111-111111111111\\P_ADO_Build_Contributor",
+            "isContainer": true,
+            "descriptor": "vssgp.Uy0xLTktMTU1MTM3NDI0NS0zMDM4MjQ4NDYzLTEyNTUxMzk5MTAtMjc4MjE4ODg5OC0yNjA5ODUzNzUwLTEtMjExMDM5NTYyNS04OTU1MjEzNDgtMjMxMjQ2MTg3NS0xOTgyMzcwNjI5"
+          },
+          "status": "pending",
+          "lastModifiedOn": "2026-10-26T12:32:43.5522832Z",
+          "order": 1,
+          "lastModifiedBy": {
+            "displayName": "A Developer",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "uniqueName": "00000002-0000-8888-8000-000000000000@22222222-2222-4222-8222-222222222222",
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+          },
+          "initiatedOn": "2026-10-26T12:32:43.5522832Z",
+          "history": []
+        }
+      ],
+      "status": "pending",
+      "createdOn": "2026-10-26T12:32:43.553Z",
+      "lastModifiedOn": "2026-10-26T12:32:43.5522832Z",
+      "executionOrder": "anyOrder",
+      "minRequiredApprovers": 1,
+      "blockedApprovers": [],
+      "_links": {
+        "self": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/pipelines/approvals/2287e50c-371b-4c41-8d97-dec3e54b3fa5?%24expand=1"
+        }
+      },
+      "pipeline": {
+        "owner": {
+          "_links": {
+            "web": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=886415"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/build/Builds/886415"
+            }
+          },
+          "id": 886415,
+          "name": "Contoso.Core.Fleet.HelpDesk 1.0.78"
+        },
+        "id": "1615",
+        "name": "Contoso.Engineering.Tools - CICD"
+      }
+    }
+  ]
+}

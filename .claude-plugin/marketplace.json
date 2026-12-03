@@ -1,0 +1,17 @@
+{
+  "name": "exo",
+  "owner": {
+    "name": "Marc Talary"
+  },
+  "metadata": {
+    "description": "Exo: local tools that run beside a Claude Code session so the engineer and the agent see the same work."
+  },
+  "plugins": [
+    {
+      "name": "exo",
+      "source": "./plugins/exo",
+      "description": "Review a branch, track a change until it is released, and investigate an issue, each in a local page beside Claude.",
+      "version": "0.1.31"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "pullRequestId": 111001,
+    "title": "Older pull request from the same branch",
+    "isDraft": false,
+    "status": "active",
+    "sourceRefName": "refs/heads/254427-remove-application-project",
+    "targetRefName": "refs/heads/release",
+    "creationDate": "2026-10-01T08:00:00.000000+00:00",
+    "createdBy": { "displayName": "Person One", "uniqueName": "person.one@example.com" }
+  },
+  {
+    "pullRequestId": 111750,
+    "title": "Newest pull request from the same branch",
+    "isDraft": true,
+    "status": "active",
+    "sourceRefName": "refs/heads/254427-remove-application-project",
+    "targetRefName": "refs/heads/main",
+    "creationDate": "2026-10-15T17:00:00.000000+00:00",
+    "createdBy": { "displayName": "Person Two", "uniqueName": "person.two@example.com" }
+  },
+  {
+    "pullRequestId": 111500,
+    "title": "Middle pull request from the same branch",
+    "isDraft": false,
+    "status": "active",
+    "sourceRefName": "refs/heads/254427-remove-application-project",
+    "targetRefName": "refs/heads/main",
+    "creationDate": "2026-10-10T08:00:00.000000+00:00",
+    "createdBy": { "displayName": "Person One", "uniqueName": "person.one@example.com" }
+  }
+]

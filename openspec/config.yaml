@@ -1,0 +1,25 @@
+schema: spec-driven
+
+context: |
+  Product: Exo, a suite of local tools that run beside a Claude Code session. The chat stays at the centre; each tool
+  shows the work for one job (ExoCode: review a branch; ExoRelease: make sure a change is released), so the engineer
+  and the agent see the same thing and can start a thread on anything shown.
+  Shared promises: openspec/specs/exo-design-ethos, exo-design-language, exo-conversation, exo-session, exo-local-server.
+  Architecture, tech stack and conventions are in CLAUDE.md. Read it; do not copy it into artifacts.
+  The tools run only on the engineer's machine (Windows and macOS). They only read Azure DevOps.
+  Tasks verify with *UnitTests projects and the web packages' own test and build scripts only.
+  Never write to, push to or comment on any repository, pipeline or pull request used as test data.
+
+rules:
+  specs:
+    - Follow the openspec-authoring-guidance skill.
+    - Describe behaviour the engineer or the agent sees, not technology. Put routes, file names, formats, libraries and
+      algorithms in the design-notes.md beside the spec.
+    - Spec names start with the tool (exo-, exocode-, exorelease-).
+  proposal:
+    - Follow the openspec-authoring-guidance skill.
+    - Name the job the change serves, as the ethos spec asks.
+  design:
+    - Follow the openspec-authoring-guidance skill.
+  tasks:
+    - Follow the openspec-authoring-guidance skill.

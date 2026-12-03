@@ -1,0 +1,2727 @@
+{
+ "records": [
+  {
+   "id": "bbd2f3ba-da2b-5d94-38b8-000a2f126fb6",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Read CrewsBoardingAPI_AvailabilityTest file into a variable",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 16,
+   "startTime": "2026-10-19T09:49:51.48Z",
+   "finishTime": "2026-10-19T09:49:53.0433333Z",
+   "log": {
+    "id": 110
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "65b13b04-fe6c-4de0-83f6-025a0a98a52d",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Post-job: Upgrade Boarding.Subscriber.Private Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 30,
+   "startTime": "2026-10-19T09:45:51.2266667Z",
+   "finishTime": "2026-10-19T09:45:51.3533333Z",
+   "log": {
+    "id": 74
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "caf27e57-dd5a-5805-7de7-047db10ed774",
+   "parentId": "f8610892-c7c8-5ddb-c23e-df126d46cd2a",
+   "type": "Phase",
+   "name": "Deploy",
+   "identifier": "DevelopmentServiceTests.Deploy",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:46:36.9166667Z",
+   "finishTime": "2026-10-19T09:48:32.4566667Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "2d9f7534-e61b-56c2-fda6-08323ddeffd8",
+   "parentId": "70e27f35-f738-5e4b-e12a-66537260be1c",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-19T09:38:02.3033333Z",
+   "finishTime": "2026-10-19T09:38:02.3033333Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "c968b2fa-9faf-5179-dd6b-08c2fae84d9c",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Deploy Infrastructure",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 19,
+   "startTime": "2026-10-19T09:39:37.99Z",
+   "finishTime": "2026-10-19T09:41:00.8Z",
+   "log": {
+    "id": 56
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "13d9b7ed-7af8-4a7a-9997-0ad7479af543",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Initialize job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:48:51.33Z",
+   "finishTime": "2026-10-19T09:49:26.1133333Z",
+   "log": {
+    "id": 95
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "23bdbfb7-5ded-43b1-9c1d-0fd39585f0ae",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Finalize Job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 14,
+   "startTime": "2026-10-19T10:00:08.15Z",
+   "finishTime": "2026-10-19T10:00:08.1633333Z",
+   "log": {
+    "id": 150
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "26f9a11f-06ac-486c-b0f4-10b2e4d01083",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Pre-job: Lint MCP Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 6,
+   "startTime": "2026-10-19T09:49:27.1333333Z",
+   "finishTime": "2026-10-19T09:49:27.37Z",
+   "log": {
+    "id": 100
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "b355091b-b25d-5077-7e2b-10cc3ff23001",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Dependency Scanning (auto-injected)",
+   "identifier": null,
+   "state": "completed",
+   "result": "skipped",
+   "order": 13,
+   "startTime": "2026-10-19T10:00:08.1433333Z",
+   "finishTime": "2026-10-19T10:00:08.1466667Z",
+   "log": {
+    "id": 149
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c67fc460-1c94-568c-6ee6-1245131a6865",
+   "parentId": "01be1986-6cb3-5097-a65d-7373d8da977a",
+   "type": "Phase",
+   "name": "SecurityScan",
+   "identifier": "SecurityScan.SecurityScan",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:38:13.6133333Z",
+   "finishTime": "2026-10-19T09:44:34.3666667Z",
+   "log": {
+    "id": 31
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "cfdc87eb-85c7-5a3e-8573-14c86c49b57a",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "Checkout Contoso.Crews.Boarding@main to s",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-19T09:38:24.5033333Z",
+   "finishTime": "2026-10-19T09:38:26.53Z",
+   "log": {
+    "id": 33
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "1eb4eaa2-f06c-5816-46a8-1a60e6dbedec",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish WebApi Artifacts",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 13,
+   "startTime": "2026-10-19T09:36:31.01Z",
+   "finishTime": "2026-10-19T09:36:32.59Z",
+   "log": {
+    "id": 16
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "bf93a570-daad-5a92-6a22-1eb0ddc0dc98",
+   "parentId": "aada0fd2-f83f-5cd6-99bc-9d91387240f8",
+   "type": "Phase",
+   "name": "Production Deployment Catalog Notification",
+   "identifier": "ProductionDeploymentCatalogNotification.ProductionDeploymentCatalogNotification",
+   "state": "completed",
+   "result": "skipped",
+   "order": 1,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "d9af9bc9-99fd-510d-6831-2158ea1eb071",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Build and push docker MCP",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 22,
+   "startTime": "2026-10-19T09:37:30.41Z",
+   "finishTime": "2026-10-19T09:37:40.37Z",
+   "log": {
+    "id": 25
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "59223aee-5d7d-40d0-825c-217bee53f026",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Post-job: Lint MCP Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 36,
+   "startTime": "2026-10-19T09:57:10.2833333Z",
+   "finishTime": "2026-10-19T09:57:10.4133333Z",
+   "log": {
+    "id": 130
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "2ccc2b6f-f983-50b4-fa68-21dd3dbba979",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Read LUPercentageAutomaticBoardingAlertQuery.txt file into a variable",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 17,
+   "startTime": "2026-10-19T09:39:22.6933333Z",
+   "finishTime": "2026-10-19T09:39:23.6166667Z",
+   "log": {
+    "id": 54
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "f4ace9b2-4de8-5eab-9479-21e93c42931c",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 9,
+   "startTime": "2026-10-19T09:39:06.5266667Z",
+   "finishTime": "2026-10-19T09:39:07.7466667Z",
+   "log": {
+    "id": 45
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "b78486e2-55d4-4fe6-866b-223225a6bad8",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Finalize Job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 14,
+   "startTime": "2026-10-19T09:48:25.8066667Z",
+   "finishTime": "2026-10-19T09:48:25.8233333Z",
+   "log": {
+    "id": 93
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "5b44ed8d-1a2e-5410-6a5e-232efc48679f",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "Advanced Security CodeQL Analyze",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 9,
+   "startTime": "2026-10-19T09:42:57.36Z",
+   "finishTime": "2026-10-19T09:44:15.3866667Z",
+   "log": {
+    "id": 67
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "5c77cb09-cdfb-5c1b-f7fd-27c3e2158d99",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 10,
+   "startTime": "2026-10-19T09:49:41.2733333Z",
+   "finishTime": "2026-10-19T09:49:42.43Z",
+   "log": {
+    "id": 104
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "0834ac38-d29b-5302-5f9e-2902a2e92633",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 7,
+   "startTime": "2026-10-19T09:46:54.9666667Z",
+   "finishTime": "2026-10-19T09:46:58.7866667Z",
+   "log": {
+    "id": 86
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ab0d61e7-6bfd-5594-f0a1-2c4ec105959e",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-19T09:46:51.38Z",
+   "finishTime": "2026-10-19T09:46:52.5733333Z",
+   "log": {
+    "id": 83
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "20eded31-b233-50df-a113-2d2ff62d93a8",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Dependency Scanning (auto-injected)",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 29,
+   "startTime": "2026-10-19T09:45:42.1833333Z",
+   "finishTime": "2026-10-19T09:45:51.2266667Z",
+   "log": {
+    "id": 73
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "1119af7c-eded-58a7-fe4d-2e5f2b0812d1",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Replace Tokens in Boarding.Subscriber.Private Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 27,
+   "startTime": "2026-10-19T09:44:11.4366667Z",
+   "finishTime": "2026-10-19T09:44:11.77Z",
+   "log": {
+    "id": 66
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "54b310e9-ea56-52e0-210f-2f5403da3a3e",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Run Service Tests",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 11,
+   "startTime": "2026-10-19T09:47:02.18Z",
+   "finishTime": "2026-10-19T09:48:14.9666667Z",
+   "log": {
+    "id": 90
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "251e4f01-da1a-426a-8c8f-30e50cdd4b2f",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Post-job: Upgrade Boarding.Cleanup.Processor Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 31,
+   "startTime": "2026-10-19T09:45:51.3533333Z",
+   "finishTime": "2026-10-19T09:45:51.4666667Z",
+   "log": {
+    "id": 75
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "a57dd148-2275-4e89-b573-32638186daa9",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Pre-job: Upgrade MCP Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 7,
+   "startTime": "2026-10-19T09:49:27.37Z",
+   "finishTime": "2026-10-19T09:49:27.6033333Z",
+   "log": {
+    "id": 101
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ed83da3b-c777-532d-22a9-32bf68828479",
+   "parentId": "ebed67fd-051a-5a8a-b2c1-59cdb15a3b5b",
+   "type": "Phase",
+   "name": "Deploy",
+   "identifier": "ProductionDeployment.Deploy",
+   "state": "completed",
+   "result": "skipped",
+   "order": 1,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "2a4b5aa1-b77e-5e2f-15b6-33e8a86872d3",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Staging Deployment",
+   "identifier": "StagingDeployment",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-19T09:48:51.1133333Z",
+   "finishTime": "2026-10-19T09:57:21.93Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "77b85d2f-12f5-5de9-332e-395d642b7ac1",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 11,
+   "startTime": "2026-10-19T09:49:42.47Z",
+   "finishTime": "2026-10-19T09:49:43.58Z",
+   "log": {
+    "id": 105
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "de043b99-ab65-59dc-8a78-3a7ef36707fc",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Dependency Scanning (auto-injected)",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 13,
+   "startTime": "2026-10-19T09:48:15.23Z",
+   "finishTime": "2026-10-19T09:48:25.8033333Z",
+   "log": {
+    "id": 92
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "807afeae-d48e-54ad-ec6a-3a8821828a96",
+   "parentId": "ee9b2b8c-6ec1-5116-1bf9-b032685c177c",
+   "type": "Phase",
+   "name": "Deploy",
+   "identifier": "StagingServiceTests.Deploy",
+   "state": "completed",
+   "result": "failed",
+   "order": 1,
+   "startTime": "2026-10-19T09:57:42.2266667Z",
+   "finishTime": "2026-10-19T10:00:18.43Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "21105288-cb6e-59d6-88f6-3b77f14d6c6c",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Upgrade MCP Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 33,
+   "startTime": "2026-10-19T09:56:06.5666667Z",
+   "finishTime": "2026-10-19T09:57:05.7966667Z",
+   "log": {
+    "id": 127
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "a11efe29-9b58-5a6c-3fa4-3e36996dcbd8",
+   "parentId": "6884a131-87da-5381-61f3-d7acc3b91d76",
+   "type": "Phase",
+   "name": "Build",
+   "identifier": "Build.Build",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:31:16.4333333Z",
+   "finishTime": "2026-10-19T09:38:00.47Z",
+   "log": {
+    "id": 3
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "13861dea-506f-5a1e-f2bf-40170e009088",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Publish Test Results",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 12,
+   "startTime": "2026-10-19T10:00:07.8866667Z",
+   "finishTime": "2026-10-19T10:00:08.1433333Z",
+   "log": {
+    "id": 148
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "4dd4a4cd-4170-593f-330b-413159caa22e",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Lint MCP Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 32,
+   "startTime": "2026-10-19T09:56:06.2733333Z",
+   "finishTime": "2026-10-19T09:56:06.5666667Z",
+   "log": {
+    "id": 126
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c602a5b8-6b53-5b93-a8de-41cb5ed36bd2",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 6,
+   "startTime": "2026-10-19T09:46:53.7633333Z",
+   "finishTime": "2026-10-19T09:46:54.9666667Z",
+   "log": {
+    "id": 85
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "9b42bf25-75b4-51b9-5ec3-430a2bbbed76",
+   "parentId": "f8610892-c7c8-5ddb-c23e-df126d46cd2a",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-19T09:46:05.7966667Z",
+   "finishTime": "2026-10-19T09:46:05.7966667Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "8a54187c-3795-523a-52af-436f21f95983",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 10,
+   "startTime": "2026-10-19T09:39:07.8Z",
+   "finishTime": "2026-10-19T09:39:09.1066667Z",
+   "log": {
+    "id": 47
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "3337ad5b-c4ee-524f-537f-448fa0440b95",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 13,
+   "startTime": "2026-10-19T09:39:14.49Z",
+   "finishTime": "2026-10-19T09:39:15.75Z",
+   "log": {
+    "id": 50
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "fa79c7e2-fa2d-5c02-22de-461cffc2acde",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Build and push docker Boarding.Cleanup.Processor",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 16,
+   "startTime": "2026-10-19T09:36:45.4Z",
+   "finishTime": "2026-10-19T09:36:56.0233333Z",
+   "log": {
+    "id": 19
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "b3bf4ebe-b664-5ac0-d43b-47cd799c5123",
+   "parentId": "6884a131-87da-5381-61f3-d7acc3b91d76",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-19T09:30:32.1166667Z",
+   "finishTime": "2026-10-19T09:30:32.1166667Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "ab5c0435-a888-54c3-7608-48b929873716",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Read ONPercentageAutomaticBoardingAlertQuery.txt file into a variable",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 17,
+   "startTime": "2026-10-19T09:49:53.0433333Z",
+   "finishTime": "2026-10-19T09:49:53.8833333Z",
+   "log": {
+    "id": 111
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "f23a408f-a7d5-4c7a-b009-4bf6b5ba669e",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Initialize job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:57:42.6333333Z",
+   "finishTime": "2026-10-19T09:57:51.92Z",
+   "log": {
+    "id": 137
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "faca7b96-0374-541d-c82f-4e04b2d04d68",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish Contoso.Crews.Boarding.Cleanup.Processor Artifacts",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 17,
+   "startTime": "2026-10-19T09:36:56.0233333Z",
+   "finishTime": "2026-10-19T09:36:57.4133333Z",
+   "log": {
+    "id": 20
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "d03b1bbd-7bee-55c0-e728-4eb21684ca5d",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish Boarding.Subscriber.Private Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 19,
+   "startTime": "2026-10-19T09:37:07.68Z",
+   "finishTime": "2026-10-19T09:37:09.19Z",
+   "log": {
+    "id": 22
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "d170b6ac-5975-5901-4fa6-4fb0028531df",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "NuGet Authenticate",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-19T09:38:51.1833333Z",
+   "finishTime": "2026-10-19T09:38:53.97Z",
+   "log": {
+    "id": 39
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "caaa21c2-29fd-4c03-98f4-501df678ebdc",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Pre-job: Upgrade Boarding.Cleanup.Processor Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-19T09:38:52.3466667Z",
+   "finishTime": "2026-10-19T09:38:52.5666667Z",
+   "log": {
+    "id": 40
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "700db8d9-cc1f-4981-a2a9-516978866586",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Post-job: Upgrade MCP Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 35,
+   "startTime": "2026-10-19T09:57:10.16Z",
+   "finishTime": "2026-10-19T09:57:10.28Z",
+   "log": {
+    "id": 129
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "83343128-2837-53b2-0a96-51da33bcd8d8",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Deploy Infrastructure",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 21,
+   "startTime": "2026-10-19T09:50:07.4766667Z",
+   "finishTime": "2026-10-19T09:51:29.83Z",
+   "log": {
+    "id": 115
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c6335440-30b9-5790-ac36-5265e5ae99b8",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 11,
+   "startTime": "2026-10-19T09:39:09.1066667Z",
+   "finishTime": "2026-10-19T09:39:12.95Z",
+   "log": {
+    "id": 48
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "978f3b51-b8e8-5421-18f0-52f22bb7797b",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 7,
+   "startTime": "2026-10-19T09:39:03.8633333Z",
+   "finishTime": "2026-10-19T09:39:05.04Z",
+   "log": {
+    "id": 43
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "4d38c1fc-9c19-5d95-e1c4-5490d521bf1e",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 15,
+   "startTime": "2026-10-19T09:49:49.9266667Z",
+   "finishTime": "2026-10-19T09:49:51.4266667Z",
+   "log": {
+    "id": 109
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "91fed38c-d899-5416-5ae2-57e3cf0222bd",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "Advanced Security CodeQL Init",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-19T09:38:26.5333333Z",
+   "finishTime": "2026-10-19T09:38:34.64Z",
+   "log": {
+    "id": 34
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "458279b5-357e-5dee-be1a-590cba31a83e",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Upgrade Boarding.Subscriber.Private Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 30,
+   "startTime": "2026-10-19T09:54:40.89Z",
+   "finishTime": "2026-10-19T09:56:05.9633333Z",
+   "log": {
+    "id": 124
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "e9c011fc-c978-5145-a2a2-594168e9fb34",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Install latest Bicep version",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 18,
+   "startTime": "2026-10-19T09:39:23.64Z",
+   "finishTime": "2026-10-19T09:39:37.99Z",
+   "log": {
+    "id": 55
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "4cb41e1c-efda-526c-0b0e-59b835843e1f",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 8,
+   "startTime": "2026-10-19T09:39:05.04Z",
+   "finishTime": "2026-10-19T09:39:06.5266667Z",
+   "log": {
+    "id": 44
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ebed67fd-051a-5a8a-b2c1-59cdb15a3b5b",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Production Deployment",
+   "identifier": "ProductionDeployment",
+   "state": "completed",
+   "result": "skipped",
+   "order": 7,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "526cb169-4442-5378-373a-5a950554349c",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Test",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 7,
+   "startTime": "2026-10-19T09:32:32.6633333Z",
+   "finishTime": "2026-10-19T09:34:11.6233333Z",
+   "log": {
+    "id": 10
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "d3f30dda-9a2f-567c-97fb-5f4d7005b9e3",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Replace Tokens in Boarding.Subscriber.Private Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 29,
+   "startTime": "2026-10-19T09:54:40.5866667Z",
+   "finishTime": "2026-10-19T09:54:40.89Z",
+   "log": {
+    "id": 123
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "parentId": "caf27e57-dd5a-5805-7de7-047db10ed774",
+   "type": "Job",
+   "name": "Deploy",
+   "identifier": "DevelopmentServiceTests.Deploy.Deploy",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-19T09:46:36.9166667Z",
+   "finishTime": "2026-10-19T09:48:25.8366667Z",
+   "log": {
+    "id": 94
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "5d113958-6782-55b0-ea3b-613ccd444e35",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Upgrade Boarding.Subscriber Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 26,
+   "startTime": "2026-10-19T09:53:02.47Z",
+   "finishTime": "2026-10-19T09:54:27.5533333Z",
+   "log": {
+    "id": 120
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "70e27f35-f738-5e4b-e12a-66537260be1c",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Development Deployment",
+   "identifier": "DevelopmentDeployment",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-19T09:38:20.67Z",
+   "finishTime": "2026-10-19T09:46:04.7533333Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "9c171850-6d5e-4825-b1c7-66b43e0cc6d9",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Pre-job: Upgrade Boarding.Subscriber.Private Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-19T09:49:26.89Z",
+   "finishTime": "2026-10-19T09:49:27.1333333Z",
+   "log": {
+    "id": 99
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "4a801546-0518-565b-a27f-6728171607ee",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish Infrastructure Templates Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 21,
+   "startTime": "2026-10-19T09:37:26.25Z",
+   "finishTime": "2026-10-19T09:37:30.41Z",
+   "log": {
+    "id": 24
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "9881dc45-5ca2-5e8f-3083-6957eb2ffc17",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Use .NET SDK 10.0",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 10,
+   "startTime": "2026-10-19T09:47:01.8933333Z",
+   "finishTime": "2026-10-19T09:47:02.18Z",
+   "log": {
+    "id": 89
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "21459f45-e888-5cec-e5a0-6caf3e08a6ca",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "dotnet build Release",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 7,
+   "startTime": "2026-10-19T09:39:08.94Z",
+   "finishTime": "2026-10-19T09:42:46.9533333Z",
+   "log": {
+    "id": 61
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "7837fdf7-f437-5972-c5ba-70641395f499",
+   "parentId": "ee9b2b8c-6ec1-5116-1bf9-b032685c177c",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-19T09:57:23.1733333Z",
+   "finishTime": "2026-10-19T09:57:23.1733333Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "8f4012bb-90ee-5482-78b6-70b22da4367f",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Run Service Tests",
+   "identifier": null,
+   "state": "completed",
+   "result": "failed",
+   "order": 11,
+   "startTime": "2026-10-19T09:58:13.67Z",
+   "finishTime": "2026-10-19T10:00:07.8866667Z",
+   "log": {
+    "id": 147
+   },
+   "errorCount": 1
+  },
+  {
+   "id": "66f028f5-7bcd-588f-0da3-710a6afe2444",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Replace Tokens in Boarding.Cleanup.Processor Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 25,
+   "startTime": "2026-10-19T09:43:58.27Z",
+   "finishTime": "2026-10-19T09:43:58.6133333Z",
+   "log": {
+    "id": 64
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "440a145c-148e-58c1-7881-71912bd6595e",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Build and push docker WebApi",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 12,
+   "startTime": "2026-10-19T09:36:21.71Z",
+   "finishTime": "2026-10-19T09:36:31.0066667Z",
+   "log": {
+    "id": 15
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "baf0d620-26ff-5880-4e4c-71df819d0940",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Build",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 6,
+   "startTime": "2026-10-19T09:31:35.0366667Z",
+   "finishTime": "2026-10-19T09:32:32.6633333Z",
+   "log": {
+    "id": 9
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "598e74a6-9f72-4e8b-a432-732305582349",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Pre-job: Upgrade Boarding.Subscriber Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-19T09:49:26.4266667Z",
+   "finishTime": "2026-10-19T09:49:26.6666667Z",
+   "log": {
+    "id": 97
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "01be1986-6cb3-5097-a65d-7373d8da977a",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Azure Devops Advanced Security Scan",
+   "identifier": "SecurityScan",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-19T09:38:13.6133333Z",
+   "finishTime": "2026-10-19T09:44:34.51Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "df1a253f-f36c-57ef-385d-73be7119b1db",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Upgrade Web Api Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 22,
+   "startTime": "2026-10-19T09:41:02.0033333Z",
+   "finishTime": "2026-10-19T09:42:32.2033333Z",
+   "log": {
+    "id": 59
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "f507712e-8c67-5d9e-f49b-743e871457cb",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "Use .NET SDK 10.0.x",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-19T09:38:34.64Z",
+   "finishTime": "2026-10-19T09:38:51.1833333Z",
+   "log": {
+    "id": 35
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "138573f1-1c81-5936-fd5c-74f32fbb8748",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Build and push docker Subscriber.Private",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 18,
+   "startTime": "2026-10-19T09:36:57.4166667Z",
+   "finishTime": "2026-10-19T09:37:07.68Z",
+   "log": {
+    "id": 21
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "db11e104-93b6-45d3-8d0b-75ce09d79548",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Pre-job: Upgrade Web Api Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-19T09:38:51.7933333Z",
+   "finishTime": "2026-10-19T09:38:52.1033333Z",
+   "log": {
+    "id": 37
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "5d69d7c6-d297-5d20-5eb8-768f69c7b15b",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 6,
+   "startTime": "2026-10-19T09:58:05.93Z",
+   "finishTime": "2026-10-19T09:58:07.05Z",
+   "log": {
+    "id": 142
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "e77055a3-6358-5204-c080-7a2e41553284",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Checkout Contoso.Crews.Boarding@main to s",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-19T09:31:17.9933333Z",
+   "finishTime": "2026-10-19T09:31:20.5266667Z",
+   "log": {
+    "id": 5
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "e05c7f1a-a1e1-5b5c-02b3-7d96b747b23a",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Dependency Scanning (auto-injected)",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 24,
+   "startTime": "2026-10-19T09:37:41.8133333Z",
+   "finishTime": "2026-10-19T09:37:48.1633333Z",
+   "log": {
+    "id": 27
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "2c599162-6004-5c6a-277b-7dc90babe84b",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish Boarding.MCP Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 23,
+   "startTime": "2026-10-19T09:37:40.37Z",
+   "finishTime": "2026-10-19T09:37:41.8133333Z",
+   "log": {
+    "id": 26
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "bc3c88e1-1f1c-5ac5-9cc1-80399e1c12c9",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 8,
+   "startTime": "2026-10-19T09:46:58.79Z",
+   "finishTime": "2026-10-19T09:47:00.65Z",
+   "log": {
+    "id": 87
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "45026fed-b061-599a-630d-81bc7ca822ea",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Authenticate",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-19T09:31:20.5266667Z",
+   "finishTime": "2026-10-19T09:31:21.5433333Z",
+   "log": {
+    "id": 6
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "5f46b973-9479-5800-a640-857fec67c8b9",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 12,
+   "startTime": "2026-10-19T09:49:43.58Z",
+   "finishTime": "2026-10-19T09:49:44.6866667Z",
+   "log": {
+    "id": 106
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "27c8ecd1-77da-4df2-8ad7-86150164ed79",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Finalize Job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 41,
+   "startTime": "2026-10-19T09:57:10.8933333Z",
+   "finishTime": "2026-10-19T09:57:10.9066667Z",
+   "log": {
+    "id": 135
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "189cfd9f-4d2b-5e4b-908d-871ed25a5d5c",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Replace Tokens in Web Api Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 23,
+   "startTime": "2026-10-19T09:51:30.6766667Z",
+   "finishTime": "2026-10-19T09:51:30.9866667Z",
+   "log": {
+    "id": 117
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "675cb173-6ceb-5a50-6b45-89f47484ac26",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 6,
+   "startTime": "2026-10-19T09:38:52.8033333Z",
+   "finishTime": "2026-10-19T09:39:03.8633333Z",
+   "log": {
+    "id": 42
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "4247f6a4-882d-5da8-2b51-8b6a853f7ed9",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Read ONPercentageAutomaticBoardingAlertQuery.txt file into a variable",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 15,
+   "startTime": "2026-10-19T09:39:20.7833333Z",
+   "finishTime": "2026-10-19T09:39:21.66Z",
+   "log": {
+    "id": 52
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "7510ef29-db76-5a4c-4d87-8cd81d6b33b8",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Restore",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-19T09:31:21.8466667Z",
+   "finishTime": "2026-10-19T09:31:35.0366667Z",
+   "log": {
+    "id": 8
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "53d28029-bb84-5ca4-9918-8fd51371a6ad",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 9,
+   "startTime": "2026-10-19T09:47:00.6533333Z",
+   "finishTime": "2026-10-19T09:47:01.8933333Z",
+   "log": {
+    "id": 88
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "2f9e2dfe-2cb6-5420-72c2-923bcdb53df0",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "Dependency Scanning (auto-injected)",
+   "identifier": null,
+   "state": "completed",
+   "result": "skipped",
+   "order": 10,
+   "startTime": "2026-10-19T09:44:15.3866667Z",
+   "finishTime": "2026-10-19T09:44:15.3933333Z",
+   "log": {
+    "id": 68
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "fe79f9f1-c360-5c9c-885f-9247d5ce1a80",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-19T09:58:03.6733333Z",
+   "finishTime": "2026-10-19T09:58:04.7566667Z",
+   "log": {
+    "id": 140
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "0ad1e900-3231-5b26-5eda-92a1e51b8f90",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Read CrewsBoardingAPI_AvailabilityTest file into a variable",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 14,
+   "startTime": "2026-10-19T09:39:15.8Z",
+   "finishTime": "2026-10-19T09:39:20.7833333Z",
+   "log": {
+    "id": 51
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "40943aab-415e-4fa2-9f7a-9573cc78f3ff",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Pre-job: Upgrade Web Api Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-19T09:49:26.1233333Z",
+   "finishTime": "2026-10-19T09:49:26.4233333Z",
+   "log": {
+    "id": 96
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "8fac9f01-f563-5d99-e142-981904cbbb33",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Replace Tokens in Boarding.Cleanup.Processor Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 27,
+   "startTime": "2026-10-19T09:54:27.5533333Z",
+   "finishTime": "2026-10-19T09:54:27.8466667Z",
+   "log": {
+    "id": 121
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c5e3b06a-1901-5fcd-1d39-98600a11e62b",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Upgrade Boarding.Subscriber.Private Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 28,
+   "startTime": "2026-10-19T09:44:11.77Z",
+   "finishTime": "2026-10-19T09:45:42.1833333Z",
+   "log": {
+    "id": 72
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "792300ca-5665-5dee-166d-99888c3aca9e",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish Boarding.Subscriber Artifacts",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 15,
+   "startTime": "2026-10-19T09:36:43.7666667Z",
+   "finishTime": "2026-10-19T09:36:45.4Z",
+   "log": {
+    "id": 18
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "a1aa9649-a94b-5ac4-3f5e-9bb6223edb04",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Build and push docker Subscriber",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 14,
+   "startTime": "2026-10-19T09:36:32.59Z",
+   "finishTime": "2026-10-19T09:36:43.7666667Z",
+   "log": {
+    "id": 17
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ed7cbf5c-e977-49ae-98ec-9c583c88c1fe",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Initialize job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:46:37.12Z",
+   "finishTime": "2026-10-19T09:46:39.4733333Z",
+   "log": {
+    "id": 80
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "aada0fd2-f83f-5cd6-99bc-9d91387240f8",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Production Deployment Catalog Notification",
+   "identifier": "ProductionDeploymentCatalogNotification",
+   "state": "completed",
+   "result": "skipped",
+   "order": 9,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "63c45b71-5933-4cc4-a55e-9efc0ea0d352",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Post-job: Upgrade Boarding.Subscriber.Private Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 37,
+   "startTime": "2026-10-19T09:57:10.4133333Z",
+   "finishTime": "2026-10-19T09:57:10.5366667Z",
+   "log": {
+    "id": 131
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "1f6948a3-8a97-501d-d5e7-a0e592b4fdc2",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "dotnet restore",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 6,
+   "startTime": "2026-10-19T09:38:53.97Z",
+   "finishTime": "2026-10-19T09:39:08.9366667Z",
+   "log": {
+    "id": 46
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "38623822-d55d-5839-9078-a2164c1dcf41",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish Code Coverage",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 10,
+   "startTime": "2026-10-19T09:34:24.6666667Z",
+   "finishTime": "2026-10-19T09:34:53.83Z",
+   "log": {
+    "id": 13
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "89e4513b-1804-508a-84ec-a47a6f98a673",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Upgrade Web Api Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 24,
+   "startTime": "2026-10-19T09:51:30.9866667Z",
+   "finishTime": "2026-10-19T09:53:02.17Z",
+   "log": {
+    "id": 118
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "8ee6b0c5-48a4-51bb-d1f6-a7ad1e52f3d2",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish Test Results",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 8,
+   "startTime": "2026-10-19T09:34:11.6233333Z",
+   "finishTime": "2026-10-19T09:34:18.3566667Z",
+   "log": {
+    "id": 11
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "parentId": "807afeae-d48e-54ad-ec6a-3a8821828a96",
+   "type": "Job",
+   "name": "Deploy",
+   "identifier": "StagingServiceTests.Deploy.Deploy",
+   "state": "completed",
+   "result": "failed",
+   "order": null,
+   "startTime": "2026-10-19T09:57:42.2266667Z",
+   "finishTime": "2026-10-19T10:00:08.1666667Z",
+   "log": {
+    "id": 151
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "f7134fad-d420-5078-268a-a859910d3eb1",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Replace Tokens in Boarding.Subscriber Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 23,
+   "startTime": "2026-10-19T09:42:32.2033333Z",
+   "finishTime": "2026-10-19T09:42:32.5533333Z",
+   "log": {
+    "id": 60
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "b23b036c-4156-53b6-408c-a8b0a6191b9f",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 7,
+   "startTime": "2026-10-19T09:58:07.05Z",
+   "finishTime": "2026-10-19T09:58:10.81Z",
+   "log": {
+    "id": 143
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "9ee82d16-ee37-58ef-5152-a8cf91d90129",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-19T09:58:02.49Z",
+   "finishTime": "2026-10-19T09:58:03.6733333Z",
+   "log": {
+    "id": 139
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ab61e0d2-e624-512b-6b06-a913400a6b08",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 9,
+   "startTime": "2026-10-19T09:58:12.33Z",
+   "finishTime": "2026-10-19T09:58:13.3933333Z",
+   "log": {
+    "id": 145
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "parentId": "c67fc460-1c94-568c-6ee6-1245131a6865",
+   "type": "Job",
+   "name": "SecurityScan",
+   "identifier": "SecurityScan.SecurityScan.__default",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:38:13.6133333Z",
+   "finishTime": "2026-10-19T09:44:15.66Z",
+   "log": {
+    "id": 71
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c223c1a1-3620-5c13-aff6-aafa06c98a7b",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-19T09:57:51.9266667Z",
+   "finishTime": "2026-10-19T09:58:02.49Z",
+   "log": {
+    "id": 138
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ee9b2b8c-6ec1-5116-1bf9-b032685c177c",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Staging Service Tests",
+   "identifier": "StagingServiceTests",
+   "state": "completed",
+   "result": "failed",
+   "order": 6,
+   "startTime": "2026-10-19T09:57:42.2266667Z",
+   "finishTime": "2026-10-19T10:00:18.5633333Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "36ccf409-875c-539f-6875-b1e72616aef3",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Extract output variables from deployment",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 20,
+   "startTime": "2026-10-19T09:41:00.8Z",
+   "finishTime": "2026-10-19T09:41:01.69Z",
+   "log": {
+    "id": 57
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "d83e6abc-d36a-5ea4-992e-b247493a5397",
+   "parentId": "2a4b5aa1-b77e-5e2f-15b6-33e8a86872d3",
+   "type": "Phase",
+   "name": "Deploy",
+   "identifier": "StagingDeployment.Deploy",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:48:51.1133333Z",
+   "finishTime": "2026-10-19T09:57:21.5633333Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "b2ef2d12-c1ff-513f-9203-b2531cd99430",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Dependency Scanning (auto-injected)",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 34,
+   "startTime": "2026-10-19T09:57:05.7966667Z",
+   "finishTime": "2026-10-19T09:57:10.1566667Z",
+   "log": {
+    "id": 128
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "f81497af-0aa4-43d5-89f9-b2be29cd6966",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Pre-job: Upgrade Boarding.Subscriber Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-19T09:38:52.1033333Z",
+   "finishTime": "2026-10-19T09:38:52.3466667Z",
+   "log": {
+    "id": 38
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "3d1f303f-708d-5d8e-f325-b2c01dd6ff91",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "Advanced Security Dependency Scanning",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 8,
+   "startTime": "2026-10-19T09:42:46.9533333Z",
+   "finishTime": "2026-10-19T09:42:57.36Z",
+   "log": {
+    "id": 62
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "parentId": "064ae5aa-148b-5643-8901-bc009ee4e72c",
+   "type": "Job",
+   "name": "Deploy",
+   "identifier": "DevelopmentDeployment.Deploy.Deploy",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-19T09:38:20.67Z",
+   "finishTime": "2026-10-19T09:45:51.7266667Z",
+   "log": {
+    "id": 79
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "d80d6c75-2721-4982-99a7-b451d1cd4664",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Post-job: Checkout Contoso.Crews.Boarding@main to s",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 25,
+   "startTime": "2026-10-19T09:37:48.1633333Z",
+   "finishTime": "2026-10-19T09:37:48.3766667Z",
+   "log": {
+    "id": 28
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "parentId": "d83e6abc-d36a-5ea4-992e-b247493a5397",
+   "type": "Job",
+   "name": "Deploy",
+   "identifier": "StagingDeployment.Deploy.Deploy",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-19T09:48:51.1133333Z",
+   "finishTime": "2026-10-19T09:57:10.9166667Z",
+   "log": {
+    "id": 136
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c81f1467-6cda-5532-8a1e-b9738fe6023e",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 8,
+   "startTime": "2026-10-19T09:49:27.6033333Z",
+   "finishTime": "2026-10-19T09:49:40.0433333Z",
+   "log": {
+    "id": 102
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "4f02d774-eea7-431d-b4e6-baf6bf8a50bb",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Pre-job: Upgrade Boarding.Subscriber.Private Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-19T09:38:52.5666667Z",
+   "finishTime": "2026-10-19T09:38:52.8033333Z",
+   "log": {
+    "id": 41
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "064ae5aa-148b-5643-8901-bc009ee4e72c",
+   "parentId": "70e27f35-f738-5e4b-e12a-66537260be1c",
+   "type": "Phase",
+   "name": "Deploy",
+   "identifier": "DevelopmentDeployment.Deploy",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:38:20.67Z",
+   "finishTime": "2026-10-19T09:46:04.62Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "44e6c678-cb87-52d9-8547-bcdbd0ad6ae4",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Check for dependent package vulnerabilities",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 11,
+   "startTime": "2026-10-19T09:34:53.83Z",
+   "finishTime": "2026-10-19T09:36:21.71Z",
+   "log": {
+    "id": 14
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "dddfcb4e-8a34-568e-9021-beaa4f599fce",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Use .NET SDK 10.0",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-19T09:31:21.5433333Z",
+   "finishTime": "2026-10-19T09:31:21.8466667Z",
+   "log": {
+    "id": 7
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "d2d1255e-513e-58c3-f56e-c0cc09fe1e9e",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Upgrade Boarding.Cleanup.Processor Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 26,
+   "startTime": "2026-10-19T09:43:58.6133333Z",
+   "finishTime": "2026-10-19T09:44:11.4366667Z",
+   "log": {
+    "id": 65
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "1b70a82c-6f33-5038-b1a3-c12abfc83842",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Install latest Bicep version",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 20,
+   "startTime": "2026-10-19T09:49:55.5966667Z",
+   "finishTime": "2026-10-19T09:50:07.4766667Z",
+   "log": {
+    "id": 114
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "04dbcb1e-7b74-599b-9840-c21f7bbf92c2",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-19T09:46:39.48Z",
+   "finishTime": "2026-10-19T09:46:50.2333333Z",
+   "log": {
+    "id": 81
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "5ba3cc7b-4202-5846-76a2-c333a30c5b7b",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Production Service Tests",
+   "identifier": "ProductionServiceTests",
+   "state": "completed",
+   "result": "skipped",
+   "order": 8,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "69470fd4-78cd-5e63-f1b9-c7128eb03f25",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Replace Tokens in MCP Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 31,
+   "startTime": "2026-10-19T09:56:05.9633333Z",
+   "finishTime": "2026-10-19T09:56:06.2733333Z",
+   "log": {
+    "id": 125
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c74f547b-28ac-5324-17eb-c8d1850ec69c",
+   "parentId": "01be1986-6cb3-5097-a65d-7373d8da977a",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-19T09:38:02.2366667Z",
+   "finishTime": "2026-10-19T09:38:02.2366667Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "b5a877ab-5dfd-505b-100d-c97b85807d6b",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 12,
+   "startTime": "2026-10-19T09:39:12.95Z",
+   "finishTime": "2026-10-19T09:39:14.4533333Z",
+   "log": {
+    "id": 49
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "b5139082-b196-4522-8618-cad0a512bd7f",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Finalize Job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 26,
+   "startTime": "2026-10-19T09:37:48.38Z",
+   "finishTime": "2026-10-19T09:37:48.4066667Z",
+   "log": {
+    "id": 29
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ddbceb67-f99f-5766-4c2b-cc0bce87a7b1",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 8,
+   "startTime": "2026-10-19T09:58:10.81Z",
+   "finishTime": "2026-10-19T09:58:12.33Z",
+   "log": {
+    "id": 144
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "6b096d71-e003-5cf4-dc92-cc7e09b947db",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Upgrade Boarding.Cleanup.Processor Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 28,
+   "startTime": "2026-10-19T09:54:27.85Z",
+   "finishTime": "2026-10-19T09:54:40.5866667Z",
+   "log": {
+    "id": 122
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "df8b479b-5ce8-561f-964c-cd852ac803eb",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 14,
+   "startTime": "2026-10-19T09:49:48.4033333Z",
+   "finishTime": "2026-10-19T09:49:49.9266667Z",
+   "log": {
+    "id": 108
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "35e7f86e-30a0-4e8c-9f3d-ce836c2ca497",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Post-job: Upgrade Boarding.Subscriber Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 32,
+   "startTime": "2026-10-19T09:45:51.4666667Z",
+   "finishTime": "2026-10-19T09:45:51.58Z",
+   "log": {
+    "id": 76
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "6febefd8-25f3-4512-b4c8-cf96246e018a",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Initialize job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:38:20.8766667Z",
+   "finishTime": "2026-10-19T09:38:51.7833333Z",
+   "log": {
+    "id": 36
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "78db2542-c627-4140-8a7a-d06178fff4e4",
+   "parentId": "acf23ef4-cae6-4180-a610-e6887e184837",
+   "type": "Task",
+   "name": "Report build status",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2147483647,
+   "startTime": "2026-10-19T10:00:21.2033333Z",
+   "finishTime": "2026-10-19T10:00:21.3266667Z",
+   "log": {
+    "id": 152
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ac9b5818-ffc5-48d6-a850-d16ce1663595",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Post-job: Upgrade Web Api Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 40,
+   "startTime": "2026-10-19T09:57:10.77Z",
+   "finishTime": "2026-10-19T09:57:10.89Z",
+   "log": {
+    "id": 134
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "dda0850f-f171-49bc-bb28-d1a34da47c67",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Post-job: Upgrade Web Api Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 33,
+   "startTime": "2026-10-19T09:45:51.58Z",
+   "finishTime": "2026-10-19T09:45:51.7Z",
+   "log": {
+    "id": 77
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "cafac740-057d-5e42-0fd0-d27c8692cccb",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-19T09:46:50.2333333Z",
+   "finishTime": "2026-10-19T09:46:51.38Z",
+   "log": {
+    "id": 82
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "fc9138b2-a895-5168-a022-d287c09903a5",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Use .NET SDK 10.0",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 10,
+   "startTime": "2026-10-19T09:58:13.3933333Z",
+   "finishTime": "2026-10-19T09:58:13.67Z",
+   "log": {
+    "id": 146
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "parentId": "a11efe29-9b58-5a6c-3fa4-3e36996dcbd8",
+   "type": "Job",
+   "name": "Build",
+   "identifier": "Build.Build.__default",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:31:16.4333333Z",
+   "finishTime": "2026-10-19T09:37:48.42Z",
+   "log": {
+    "id": 30
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "0c8f50d4-ec5c-55ca-86ae-d6262b3b0531",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Replace Tokens in Web Api Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 21,
+   "startTime": "2026-10-19T09:41:01.69Z",
+   "finishTime": "2026-10-19T09:41:02Z",
+   "log": {
+    "id": 58
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "6884a131-87da-5381-61f3-d7acc3b91d76",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Build",
+   "identifier": "Build",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:31:16.4333333Z",
+   "finishTime": "2026-10-19T09:38:00.6533333Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "71f0bbbc-b68c-4f28-9b24-d7d3a17cfa0e",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "Finalize Job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 12,
+   "startTime": "2026-10-19T09:44:15.6233333Z",
+   "finishTime": "2026-10-19T09:44:15.65Z",
+   "log": {
+    "id": 70
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "6cd6f6af-08ea-5011-a1bf-dc78916967f2",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 13,
+   "startTime": "2026-10-19T09:49:44.6866667Z",
+   "finishTime": "2026-10-19T09:49:48.4033333Z",
+   "log": {
+    "id": 107
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "f8610892-c7c8-5ddb-c23e-df126d46cd2a",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Development Service Tests",
+   "identifier": "DevelopmentServiceTests",
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-19T09:46:36.9166667Z",
+   "finishTime": "2026-10-19T09:48:32.5866667Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "b4ee7d98-a321-5fba-df60-e0557d997acb",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Upgrade Boarding.Subscriber Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 24,
+   "startTime": "2026-10-19T09:42:32.5533333Z",
+   "finishTime": "2026-10-19T09:43:58.27Z",
+   "log": {
+    "id": 63
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c06356d1-16ff-520c-8e2c-e49dcf87d11b",
+   "parentId": "5ba3cc7b-4202-5846-76a2-c333a30c5b7b",
+   "type": "Phase",
+   "name": "Deploy",
+   "identifier": "ProductionServiceTests.Deploy",
+   "state": "completed",
+   "result": "skipped",
+   "order": 1,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "acf23ef4-cae6-4180-a610-e6887e184837",
+   "parentId": null,
+   "type": "Job",
+   "name": "Finalize build",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2147483647,
+   "startTime": "2026-10-19T10:00:21.14Z",
+   "finishTime": "2026-10-19T10:00:21.3433333Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "fe21a0f3-a378-5342-b3c1-e689c85d95d7",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-19T09:46:52.5733333Z",
+   "finishTime": "2026-10-19T09:46:53.7633333Z",
+   "log": {
+    "id": 84
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "45862c6e-83c5-515f-73e2-e7009eff9f9b",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Generate Code Coverage Report",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 9,
+   "startTime": "2026-10-19T09:34:18.3566667Z",
+   "finishTime": "2026-10-19T09:34:24.6666667Z",
+   "log": {
+    "id": 12
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "94408be6-c224-501d-f021-e9fc8e1347e1",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish Boarding.ServiceTests Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 20,
+   "startTime": "2026-10-19T09:37:09.1933333Z",
+   "finishTime": "2026-10-19T09:37:26.25Z",
+   "log": {
+    "id": 23
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "6c5e07d7-1aaa-557b-d50f-ea34316f4886",
+   "parentId": "e91645fc-211f-53ea-3dfd-a7fdad3a87b8",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-19T09:58:04.7566667Z",
+   "finishTime": "2026-10-19T09:58:05.9266667Z",
+   "log": {
+    "id": 141
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "5d7c55dd-b2e9-5b09-e589-ea7a9a0bf99b",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Replace Tokens in Boarding.Subscriber Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 25,
+   "startTime": "2026-10-19T09:53:02.1733333Z",
+   "finishTime": "2026-10-19T09:53:02.4666667Z",
+   "log": {
+    "id": 119
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "e1d5e06b-c07e-51c1-0468-eaab47d8dc55",
+   "parentId": "2a4b5aa1-b77e-5e2f-15b6-33e8a86872d3",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-19T09:48:33.46Z",
+   "finishTime": "2026-10-19T09:48:33.46Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "74b9770f-131f-46c5-9ed0-ebe7528f97c8",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "Initialize job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:38:13.81Z",
+   "finishTime": "2026-10-19T09:38:24.4966667Z",
+   "log": {
+    "id": 32
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c6ac0e48-2b3d-40f1-8135-ecf2607f3e38",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Post-job: Upgrade Boarding.Subscriber Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 39,
+   "startTime": "2026-10-19T09:57:10.66Z",
+   "finishTime": "2026-10-19T09:57:10.77Z",
+   "log": {
+    "id": 133
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "0ce66e65-4240-40d0-a5ba-ed34574a560f",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Post-job: Upgrade Boarding.Cleanup.Processor Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 38,
+   "startTime": "2026-10-19T09:57:10.5366667Z",
+   "finishTime": "2026-10-19T09:57:10.66Z",
+   "log": {
+    "id": 132
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "f810e6c6-f292-5e68-f405-ef52d9f4e1f3",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Download Artifact",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 9,
+   "startTime": "2026-10-19T09:49:40.0433333Z",
+   "finishTime": "2026-10-19T09:49:41.24Z",
+   "log": {
+    "id": 103
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "45aae67d-f48a-45b4-892e-ef5611c26e6c",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Finalize Job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 34,
+   "startTime": "2026-10-19T09:45:51.7Z",
+   "finishTime": "2026-10-19T09:45:51.7166667Z",
+   "log": {
+    "id": 78
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "079efcf3-a5e8-54cb-0953-f2bc42b1a591",
+   "parentId": "34c0ff86-7759-5160-b5e7-b37409c62dc1",
+   "type": "Task",
+   "name": "Read OSPercentageAutomaticBoardingAlertQuery.txt file into a variable",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 16,
+   "startTime": "2026-10-19T09:39:21.7Z",
+   "finishTime": "2026-10-19T09:39:22.67Z",
+   "log": {
+    "id": 53
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "db9fe133-e45c-564d-bbe9-f372358eccdc",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Read OSPercentageAutomaticBoardingAlertQuery.txt file into a variable",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 18,
+   "startTime": "2026-10-19T09:49:53.8866667Z",
+   "finishTime": "2026-10-19T09:49:54.75Z",
+   "log": {
+    "id": 112
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "566e6d8d-076f-40bd-9f69-f862ca584670",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Pre-job: Upgrade Boarding.Cleanup.Processor Helm",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-19T09:49:26.6666667Z",
+   "finishTime": "2026-10-19T09:49:26.89Z",
+   "log": {
+    "id": 98
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "421066e5-9e83-47ef-9e70-fac1a127ced8",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Initialize job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-19T09:31:16.6366667Z",
+   "finishTime": "2026-10-19T09:31:17.9866667Z",
+   "log": {
+    "id": 4
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ea4f7f2d-cd63-45ed-9383-fb652f5305e1",
+   "parentId": "af0860ec-d79f-525c-51f7-aaed1aed772c",
+   "type": "Task",
+   "name": "Post-job: Checkout Contoso.Crews.Boarding@main to s",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 11,
+   "startTime": "2026-10-19T09:44:15.3933333Z",
+   "finishTime": "2026-10-19T09:44:15.6233333Z",
+   "log": {
+    "id": 69
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "c4422cb2-623b-5c7e-dcb2-fd5f36a9e6e3",
+   "parentId": "4edb2191-a410-5c68-b58e-5ff070a04c33",
+   "type": "Task",
+   "name": "Publish Test Results",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 12,
+   "startTime": "2026-10-19T09:48:14.9666667Z",
+   "finishTime": "2026-10-19T09:48:15.23Z",
+   "log": {
+    "id": 91
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "5722f146-b024-591b-f0ba-fee3a91a5016",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Extract output variables from deployment",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 22,
+   "startTime": "2026-10-19T09:51:29.83Z",
+   "finishTime": "2026-10-19T09:51:30.6766667Z",
+   "log": {
+    "id": 116
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "aeb6fa4d-3158-55a5-42a9-ffe1a3e9fe9f",
+   "parentId": "9d382bd9-d47f-5095-2c83-b6e7496561f6",
+   "type": "Task",
+   "name": "Read LUPercentageAutomaticBoardingAlertQuery.txt file into a variable",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 19,
+   "startTime": "2026-10-19T09:49:54.75Z",
+   "finishTime": "2026-10-19T09:49:55.5966667Z",
+   "log": {
+    "id": 113
+   },
+   "errorCount": 0
+  }
+ ],
+ "id": "35b768db-b602-4bbf-a054-d469914cf00f"
+}

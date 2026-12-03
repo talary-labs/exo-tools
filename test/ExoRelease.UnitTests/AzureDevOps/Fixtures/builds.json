@@ -1,0 +1,491 @@
+{
+ "count": 18,
+ "value": [
+  {
+   "id": 884372,
+   "buildNumber": "Contoso.Crews.Boarding - PR 2479",
+   "status": "completed",
+   "result": "failed",
+   "reason": "pullRequest",
+   "queueTime": "2026-10-24T02:05:16.0742242Z",
+   "startTime": "2026-10-24T02:08:51.7576676Z",
+   "finishTime": "2026-10-24T02:10:53.234273Z",
+   "sourceBranch": "refs/pull/101601/merge",
+   "sourceVersion": "3300838ac34cf9152992e397b5c5e2f62f5a5d95",
+   "triggerInfo": {
+    "pr.isFork": "False",
+    "pr.number": "101601",
+    "pr.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c",
+    "pr.triggerRepository.Type": "TfsGit"
+   },
+   "definition": {
+    "id": 1414,
+    "name": "Contoso.Crews.Boarding - PR"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=884372"
+    }
+   }
+  },
+  {
+   "id": 884370,
+   "buildNumber": "Contoso.Crews.Boarding - PR 2478",
+   "status": "completed",
+   "result": "failed",
+   "reason": "pullRequest",
+   "queueTime": "2026-10-24T02:05:11.8071801Z",
+   "startTime": "2026-10-24T02:08:45.777383Z",
+   "finishTime": "2026-10-24T02:10:42.8231127Z",
+   "sourceBranch": "refs/pull/101735/merge",
+   "sourceVersion": "93e462496f7915195e53ed3b7d73ba8fb8560901",
+   "triggerInfo": {
+    "pr.isFork": "False",
+    "pr.number": "101735",
+    "pr.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c",
+    "pr.triggerRepository.Type": "TfsGit"
+   },
+   "definition": {
+    "id": 1414,
+    "name": "Contoso.Crews.Boarding - PR"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=884370"
+    }
+   }
+  },
+  {
+   "id": 884001,
+   "buildNumber": "Contoso.Crews.Boarding 1.0.1819",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "individualCI",
+   "queueTime": "2026-10-23T14:31:12.6739651Z",
+   "startTime": "2026-10-23T15:41:44.4346168Z",
+   "finishTime": "2026-10-26T09:27:43.1163012Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "d194a873c082c10cdc9e70c5c46526e805af7ad9",
+   "triggerInfo": {
+    "ci.message": "Merged PR 113043: Complete the Helm helpers labels and the MCP priority class for the service catalog checks",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "d194a873c082c10cdc9e70c5c46526e805af7ad9",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 1409,
+    "name": "Contoso.Crews.Boarding"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=884001"
+    }
+   }
+  },
+  {
+   "id": 883487,
+   "buildNumber": "Contoso.Crews.Boarding - PR 2477",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "pullRequest",
+   "queueTime": "2026-10-23T10:47:33.8303069Z",
+   "startTime": "2026-10-23T10:47:47.6063857Z",
+   "finishTime": "2026-10-23T10:55:51.140649Z",
+   "sourceBranch": "refs/pull/113043/merge",
+   "sourceVersion": "dd48d68843f98955846ea3a0f15b960b8f4f1117",
+   "triggerInfo": {
+    "pr.isFork": "False",
+    "pr.number": "113043",
+    "pr.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c",
+    "pr.triggerRepository.Type": "TfsGit"
+   },
+   "definition": {
+    "id": 1414,
+    "name": "Contoso.Crews.Boarding - PR"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=883487"
+    }
+   }
+  },
+  {
+   "id": 883284,
+   "buildNumber": "Contoso.Crews.Boarding - PR 2476",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "pullRequest",
+   "queueTime": "2026-10-23T09:20:59.4667072Z",
+   "startTime": "2026-10-23T09:21:06.6599666Z",
+   "finishTime": "2026-10-23T09:31:47.65711Z",
+   "sourceBranch": "refs/pull/113043/merge",
+   "sourceVersion": "59de5a0942570026853b15f2c9b7d9a3c42cd71d",
+   "triggerInfo": {
+    "pr.isFork": "False",
+    "pr.number": "113043",
+    "pr.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c",
+    "pr.triggerRepository.Type": "TfsGit"
+   },
+   "definition": {
+    "id": 1414,
+    "name": "Contoso.Crews.Boarding - PR"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=883284"
+    }
+   }
+  },
+  {
+   "id": 883270,
+   "buildNumber": "Contoso.Crews.Boarding - PR 2475",
+   "status": "completed",
+   "result": "canceled",
+   "reason": "pullRequest",
+   "queueTime": "2026-10-23T09:16:16.1621152Z",
+   "startTime": "2026-10-23T09:16:29.777747Z",
+   "finishTime": "2026-10-23T09:21:59.82482Z",
+   "sourceBranch": "refs/pull/113177/merge",
+   "sourceVersion": "3c882f9cf4a78615efbe9409410d6a3bacdde399",
+   "triggerInfo": {
+    "pr.isFork": "False",
+    "pr.number": "113177",
+    "pr.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c",
+    "pr.triggerRepository.Type": "TfsGit"
+   },
+   "definition": {
+    "id": 1414,
+    "name": "Contoso.Crews.Boarding - PR"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=883270"
+    }
+   }
+  },
+  {
+   "id": 883060,
+   "buildNumber": "Contoso.Crews.Boarding 1.0.1818",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "individualCI",
+   "queueTime": "2026-10-23T07:24:14.0175846Z",
+   "startTime": "2026-10-23T07:25:33.4785112Z",
+   "finishTime": "2026-10-23T08:59:37.4809978Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "9f08b88ff50c1965b30123bb5d5f677305910300",
+   "triggerInfo": {
+    "ci.message": "Merged PR 113015: Story 255484: Update Contoso.Launch.Contracts.Events.Public to 16.0.0",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "9f08b88ff50c1965b30123bb5d5f677305910300",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 1409,
+    "name": "Contoso.Crews.Boarding"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=883060"
+    }
+   }
+  },
+  {
+   "id": 882783,
+   "buildNumber": "Contoso.Crews.Boarding - PR 2474",
+   "status": "completed",
+   "result": "failed",
+   "reason": "pullRequest",
+   "queueTime": "2026-10-23T02:06:40.0621707Z",
+   "startTime": "2026-10-23T02:15:24.4261789Z",
+   "finishTime": "2026-10-23T02:17:27.4327307Z",
+   "sourceBranch": "refs/pull/101601/merge",
+   "sourceVersion": "7dc077730aa66278c9b5a2524445652d7bc5800b",
+   "triggerInfo": {
+    "pr.isFork": "False",
+    "pr.number": "101601",
+    "pr.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c",
+    "pr.triggerRepository.Type": "TfsGit"
+   },
+   "definition": {
+    "id": 1414,
+    "name": "Contoso.Crews.Boarding - PR"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=882783"
+    }
+   }
+  },
+  {
+   "id": 881226,
+   "buildNumber": "20261022.1",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "individualCI",
+   "queueTime": "2026-10-22T08:11:22.5246453Z",
+   "startTime": "2026-10-22T08:11:25.9675746Z",
+   "finishTime": "2026-10-22T08:36:07.337382Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "ca9ac683c012d464aa0ce87868024ac43e6e03f3",
+   "triggerInfo": {
+    "ci.message": "Merged PR 112828: Block a second Belt boarding until the first is cleared in production",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "ca9ac683c012d464aa0ce87868024ac43e6e03f3",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 2509,
+    "name": "Contoso.Crews.Boarding - App Config"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=881226"
+    }
+   }
+  },
+  {
+   "id": 880277,
+   "buildNumber": "20261021.1",
+   "status": "inProgress",
+   "result": null,
+   "reason": "individualCI",
+   "queueTime": "2026-10-21T14:54:35.3369969Z",
+   "startTime": "2026-10-21T14:54:38.5175739Z",
+   "finishTime": null,
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "73f434a3be1ca871b59d284ec02ece3774482296",
+   "triggerInfo": {
+    "ci.message": "Merged PR 112796: Block a second Belt boarding until the first is cleared in staging",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "73f434a3be1ca871b59d284ec02ece3774482296",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 2509,
+    "name": "Contoso.Crews.Boarding - App Config"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=880277"
+    }
+   }
+  },
+  {
+   "id": 880255,
+   "buildNumber": "Contoso.Crews.Boarding 1.0.1817",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "individualCI",
+   "queueTime": "2026-10-21T14:45:17.7736359Z",
+   "startTime": "2026-10-21T14:45:28.2160558Z",
+   "finishTime": "2026-10-21T17:51:37.6629264Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "2430db37060ef687e549455b34c6d3216cfa9dd6",
+   "triggerInfo": {
+    "ci.message": "Merged PR 112295: Name the valid values in the MCP tool parameter descriptions",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "2430db37060ef687e549455b34c6d3216cfa9dd6",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 1409,
+    "name": "Contoso.Crews.Boarding"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=880255"
+    }
+   }
+  },
+  {
+   "id": 878449,
+   "buildNumber": "20261020.1",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "individualCI",
+   "queueTime": "2026-10-20T15:33:50.0139824Z",
+   "startTime": "2026-10-20T15:33:53.5056875Z",
+   "finishTime": "2026-10-20T16:05:00.0437618Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "725c98e6b6e651fce8b8fb7f03ceceb46930e0a8",
+   "triggerInfo": {
+    "ci.message": "Merged PR 110996: Reject a submitted boarding when its cargo booking fails pre-launch clearance and extend the duplicate gate per region",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "725c98e6b6e651fce8b8fb7f03ceceb46930e0a8",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 2509,
+    "name": "Contoso.Crews.Boarding - App Config"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=878449"
+    }
+   }
+  },
+  {
+   "id": 878448,
+   "buildNumber": "Contoso.Crews.Boarding 1.0.1816",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "individualCI",
+   "queueTime": "2026-10-20T15:33:48.9502529Z",
+   "startTime": "2026-10-20T15:33:58.1758523Z",
+   "finishTime": "2026-10-20T16:17:33.4095253Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "725c98e6b6e651fce8b8fb7f03ceceb46930e0a8",
+   "triggerInfo": {
+    "ci.message": "Merged PR 110996: Reject a submitted boarding when its cargo booking fails pre-launch clearance and extend the duplicate gate per region",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "725c98e6b6e651fce8b8fb7f03ceceb46930e0a8",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 1409,
+    "name": "Contoso.Crews.Boarding"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=878448"
+    }
+   }
+  },
+  {
+   "id": 876014,
+   "buildNumber": "Contoso.Crews.Boarding 1.0.1815",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "individualCI",
+   "queueTime": "2026-10-19T14:57:49.9362423Z",
+   "startTime": "2026-10-19T14:57:58.1207268Z",
+   "finishTime": "2026-10-19T16:33:37.6334234Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "666032a79e130c6df056c315a92934e7a030a0d2",
+   "triggerInfo": {
+    "ci.message": "Merged PR 112228: Recognise BoardingRejected on replay ahead of the reject behaviour",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "666032a79e130c6df056c315a92934e7a030a0d2",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 1409,
+    "name": "Contoso.Crews.Boarding"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=876014"
+    }
+   }
+  },
+  {
+   "id": 875035,
+   "buildNumber": "Contoso.Crews.Boarding 1.0.1814",
+   "status": "completed",
+   "result": "failed",
+   "reason": "individualCI",
+   "queueTime": "2026-10-19T09:30:30.3196061Z",
+   "startTime": "2026-10-19T09:31:14.081137Z",
+   "finishTime": "2026-10-19T10:00:20.9635137Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "f8ac29ab7431af17deb0cf79549ccadfcef2d6a2",
+   "triggerInfo": {
+    "ci.message": "Merged PR 111929: Describe MCP access by role, not by the engineers group",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "f8ac29ab7431af17deb0cf79549ccadfcef2d6a2",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 1409,
+    "name": "Contoso.Crews.Boarding"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=875035"
+    }
+   }
+  },
+  {
+   "id": 867710,
+   "buildNumber": "20261014.2",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "individualCI",
+   "queueTime": "2026-10-14T13:38:21.0905041Z",
+   "startTime": "2026-10-14T13:38:24.2977651Z",
+   "finishTime": "2026-10-14T13:59:11.7506362Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "f9e1c6839a113a2e09c582475cacf09e1d6fe186",
+   "triggerInfo": {
+    "ci.message": "Merged PR 111168: Align staging roster region switches with production",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "f9e1c6839a113a2e09c582475cacf09e1d6fe186",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 2509,
+    "name": "Contoso.Crews.Boarding - App Config"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=867710"
+    }
+   }
+  },
+  {
+   "id": 867180,
+   "buildNumber": "20261014.1",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "individualCI",
+   "queueTime": "2026-10-14T10:37:37.7143799Z",
+   "startTime": "2026-10-14T10:37:41.1940181Z",
+   "finishTime": "2026-10-14T11:28:40.1961126Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "a9218153c52a71f9f47bc74c9755f97793951b77",
+   "triggerInfo": {
+    "ci.message": "Merged PR 110989: Clarify duplicate boarding message and enable block for Belt",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "a9218153c52a71f9f47bc74c9755f97793951b77",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 2509,
+    "name": "Contoso.Crews.Boarding - App Config"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=867180"
+    }
+   }
+  },
+  {
+   "id": 865070,
+   "buildNumber": "20261013.1",
+   "status": "completed",
+   "result": "succeeded",
+   "reason": "individualCI",
+   "queueTime": "2026-10-13T12:24:04.7650708Z",
+   "startTime": "2026-10-13T12:24:08.2125747Z",
+   "finishTime": "2026-10-13T12:32:24.8958025Z",
+   "sourceBranch": "refs/heads/main",
+   "sourceVersion": "3951a7990c69db87815afde3320caea962ae1635",
+   "triggerInfo": {
+    "ci.message": "Merged PR 110859: Put the Belt region on the roster path for the Vesta trial in production",
+    "ci.sourceBranch": "refs/heads/main",
+    "ci.sourceSha": "3951a7990c69db87815afde3320caea962ae1635",
+    "ci.triggerRepository": "3ee75d43-6b15-4eab-965f-0f07b34d412c"
+   },
+   "definition": {
+    "id": 2509,
+    "name": "Contoso.Crews.Boarding - App Config"
+   },
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=865070"
+    }
+   }
+  }
+ ]
+}

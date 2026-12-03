@@ -1,0 +1,5 @@
+ERROR: 'devops' is misspelled or not recognized by the system.
+If the command is from an extension, please make sure the corresponding extension is installed. To learn more about extensions, please visit 'https://learn.microsoft.com/cli/azure/azure-cli-extensions-overview'
+
+https://aka.ms/cli_ref
+Read more about the command in reference docs

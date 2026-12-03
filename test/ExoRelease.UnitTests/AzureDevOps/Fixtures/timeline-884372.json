@@ -1,0 +1,377 @@
+{
+ "records": [
+  {
+   "id": "db7bb828-60e2-5fa8-048c-06542abd98d2",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish Bicep Artifacts",
+   "identifier": null,
+   "state": "completed",
+   "result": "skipped",
+   "order": 12,
+   "startTime": "2026-10-24T02:10:39.9566667Z",
+   "finishTime": "2026-10-24T02:10:39.96Z",
+   "log": {
+    "id": 15
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "8c40b8d0-6d0c-5aff-154c-0936ead577df",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Test",
+   "identifier": null,
+   "state": "completed",
+   "result": "skipped",
+   "order": 7,
+   "startTime": "2026-10-24T02:10:39.9366667Z",
+   "finishTime": "2026-10-24T02:10:39.94Z",
+   "log": {
+    "id": 10
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "2a4b5aa1-b77e-5e2f-15b6-33e8a86872d3",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Staging What-If",
+   "identifier": "StagingDeployment",
+   "state": "completed",
+   "result": "skipped",
+   "order": 3,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "a11efe29-9b58-5a6c-3fa4-3e36996dcbd8",
+   "parentId": "6884a131-87da-5381-61f3-d7acc3b91d76",
+   "type": "Phase",
+   "name": "Build",
+   "identifier": "Build.Build",
+   "state": "completed",
+   "result": "failed",
+   "order": 1,
+   "startTime": "2026-10-24T02:08:54.29Z",
+   "finishTime": "2026-10-24T02:10:52.37Z",
+   "log": {
+    "id": 3
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "4525b027-d676-4eb6-8bd7-4a215ee74779",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Initialize job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 1,
+   "startTime": "2026-10-24T02:08:54.4833333Z",
+   "finishTime": "2026-10-24T02:09:19.98Z",
+   "log": {
+    "id": 4
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "70e27f35-f738-5e4b-e12a-66537260be1c",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Development What-If",
+   "identifier": "DevelopmentDeployment",
+   "state": "completed",
+   "result": "skipped",
+   "order": 2,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "baf0d620-26ff-5880-4e4c-71df819d0940",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Build",
+   "identifier": null,
+   "state": "completed",
+   "result": "failed",
+   "order": 6,
+   "startTime": "2026-10-24T02:09:36.17Z",
+   "finishTime": "2026-10-24T02:10:39.9366667Z",
+   "log": {
+    "id": 9
+   },
+   "errorCount": 31
+  },
+  {
+   "id": "e77055a3-6358-5204-c080-7a2e41553284",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Checkout Contoso.Crews.Boarding@refs/pull/101601/merge to s",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2,
+   "startTime": "2026-10-24T02:09:19.9866667Z",
+   "finishTime": "2026-10-24T02:09:22.0833333Z",
+   "log": {
+    "id": 5
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "e05c7f1a-a1e1-5b5c-02b3-7d96b747b23a",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Dependency Scanning (auto-injected)",
+   "identifier": null,
+   "state": "completed",
+   "result": "skipped",
+   "order": 13,
+   "startTime": "2026-10-24T02:10:39.96Z",
+   "finishTime": "2026-10-24T02:10:39.9633333Z",
+   "log": {
+    "id": 16
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "45026fed-b061-599a-630d-81bc7ca822ea",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Authenticate",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 3,
+   "startTime": "2026-10-24T02:09:22.0833333Z",
+   "finishTime": "2026-10-24T02:09:23.2033333Z",
+   "log": {
+    "id": 6
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "acfd3504-2f0b-54a9-a52e-8b5f9382a858",
+   "parentId": "6884a131-87da-5381-61f3-d7acc3b91d76",
+   "type": "Checkpoint",
+   "name": "Checkpoint",
+   "identifier": "Checkpoint",
+   "state": "completed",
+   "result": "succeeded",
+   "order": null,
+   "startTime": "2026-10-24T02:05:17.6566667Z",
+   "finishTime": "2026-10-24T02:05:17.6566667Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "7510ef29-db76-5a4c-4d87-8cd81d6b33b8",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Restore",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 5,
+   "startTime": "2026-10-24T02:09:23.5Z",
+   "finishTime": "2026-10-24T02:09:36.17Z",
+   "log": {
+    "id": 8
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "f91c0606-395a-4180-9e49-8e6daa491c23",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Post-job: Checkout Contoso.Crews.Boarding@refs/pull/101601/merge to s",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 14,
+   "startTime": "2026-10-24T02:10:39.9633333Z",
+   "finishTime": "2026-10-24T02:10:40.2233333Z",
+   "log": {
+    "id": 17
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "38623822-d55d-5839-9078-a2164c1dcf41",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Publish Code Coverage",
+   "identifier": null,
+   "state": "completed",
+   "result": "skipped",
+   "order": 10,
+   "startTime": "2026-10-24T02:10:39.95Z",
+   "finishTime": "2026-10-24T02:10:39.9533333Z",
+   "log": {
+    "id": 13
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "ea19c0aa-58b2-5445-2dbc-a6c4c7667ed8",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Validate Bicep Templates",
+   "identifier": null,
+   "state": "completed",
+   "result": "skipped",
+   "order": 8,
+   "startTime": "2026-10-24T02:10:39.94Z",
+   "finishTime": "2026-10-24T02:10:39.9466667Z",
+   "log": {
+    "id": 11
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "f4d37336-aea3-46d4-87b3-ad2d444f7766",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Finalize Job",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 15,
+   "startTime": "2026-10-24T02:10:40.2266667Z",
+   "finishTime": "2026-10-24T02:10:40.2666667Z",
+   "log": {
+    "id": 18
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "d83e6abc-d36a-5ea4-992e-b247493a5397",
+   "parentId": "2a4b5aa1-b77e-5e2f-15b6-33e8a86872d3",
+   "type": "Phase",
+   "name": "Bicep What-If",
+   "identifier": "StagingDeployment.Deploy",
+   "state": "completed",
+   "result": "skipped",
+   "order": 1,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "064ae5aa-148b-5643-8901-bc009ee4e72c",
+   "parentId": "70e27f35-f738-5e4b-e12a-66537260be1c",
+   "type": "Phase",
+   "name": "Bicep What-If",
+   "identifier": "DevelopmentDeployment.Deploy",
+   "state": "completed",
+   "result": "skipped",
+   "order": 1,
+   "startTime": null,
+   "finishTime": null,
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "44e6c678-cb87-52d9-8547-bcdbd0ad6ae4",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Check for dependent package vulnerabilities",
+   "identifier": null,
+   "state": "completed",
+   "result": "skipped",
+   "order": 11,
+   "startTime": "2026-10-24T02:10:39.9533333Z",
+   "finishTime": "2026-10-24T02:10:39.9566667Z",
+   "log": {
+    "id": 14
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "dddfcb4e-8a34-568e-9021-beaa4f599fce",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Use .NET SDK 10.0.x",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 4,
+   "startTime": "2026-10-24T02:09:23.2033333Z",
+   "finishTime": "2026-10-24T02:09:23.5Z",
+   "log": {
+    "id": 7
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "78db2542-c627-4140-8a7a-d06178fff4e4",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Report build status",
+   "identifier": null,
+   "state": "completed",
+   "result": "succeeded",
+   "order": 2147483647,
+   "startTime": "2026-10-24T02:10:53.3033333Z",
+   "finishTime": "2026-10-24T02:10:53.55Z",
+   "log": {
+    "id": 20
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "parentId": "a11efe29-9b58-5a6c-3fa4-3e36996dcbd8",
+   "type": "Job",
+   "name": "Build",
+   "identifier": "Build.Build.__default",
+   "state": "completed",
+   "result": "failed",
+   "order": 1,
+   "startTime": "2026-10-24T02:08:54.29Z",
+   "finishTime": "2026-10-24T02:10:40.2866667Z",
+   "log": {
+    "id": 19
+   },
+   "errorCount": 0
+  },
+  {
+   "id": "6884a131-87da-5381-61f3-d7acc3b91d76",
+   "parentId": null,
+   "type": "Stage",
+   "name": "Build",
+   "identifier": "Build",
+   "state": "completed",
+   "result": "failed",
+   "order": 1,
+   "startTime": "2026-10-24T02:08:54.29Z",
+   "finishTime": "2026-10-24T02:10:52.5466667Z",
+   "log": null,
+   "errorCount": 0
+  },
+  {
+   "id": "45862c6e-83c5-515f-73e2-e7009eff9f9b",
+   "parentId": "3dc8fd7e-4368-5a92-293e-d53cefc8c4b3",
+   "type": "Task",
+   "name": "Generate Code Coverage Report",
+   "identifier": null,
+   "state": "completed",
+   "result": "skipped",
+   "order": 9,
+   "startTime": "2026-10-24T02:10:39.9466667Z",
+   "finishTime": "2026-10-24T02:10:39.95Z",
+   "log": {
+    "id": 12
+   },
+   "errorCount": 0
+  }
+ ],
+ "id": "7c88c585-4d5e-4fd7-9757-2dc298d62f0f"
+}

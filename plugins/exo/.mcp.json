@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "exocode": {
+      "command": "exocode",
+      "args": []
+    },
+    "exorelease": {
+      "command": "exorelease",
+      "args": []
+    },
+    "exoinvestigate": {
+      "command": "exoinvestigate",
+      "args": []
+    }
+  }
+}

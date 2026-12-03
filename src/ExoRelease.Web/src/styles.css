@@ -1,0 +1,868 @@
+/* ExoRelease: the release map, the overview table and the follow-ups, on the shared Exo colours. */
+
+.release-main {
+  flex: 1;
+  overflow: auto;
+  padding: 16px 24px 48px;
+}
+
+
+.banners {
+  padding: 8px 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Overview */
+
+.pipelines-head,
+.watch-nav,
+.map-head,
+.follow-ups-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pipelines-head h2,
+.map-head h2,
+.follow-ups-head h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.pipelines-head p {
+  margin: 2px 0 0;
+}
+
+.pipeline-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.pipeline-table th {
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--fg-muted);
+}
+
+.pipeline-table td {
+  padding: 12px;
+  border-top: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.pipeline-table tr.pipeline-extras td {
+  border-top: 0;
+  padding: 0 12px;
+}
+
+.pipeline-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-left: 34px !important;
+}
+
+.pipeline-cell > .thread-button {
+  position: absolute;
+  left: 6px;
+  top: 12px;
+}
+
+.pipeline-name {
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.pipeline-kind {
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+.row-state.level-needs-you {
+  color: var(--level-needs-you);
+  font-weight: 600;
+}
+
+.row-state.level-waiting {
+  color: var(--warning-fg);
+  font-weight: 600;
+}
+
+.stage-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.stage-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 13px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  color: var(--fg-muted);
+}
+
+.stage-chip .icon {
+  width: 12px;
+  height: 12px;
+}
+
+.stage-chip.state-passed {
+  background: var(--bg-subtle);
+  border-color: transparent;
+  color: var(--fg);
+}
+
+.stage-chip.state-passed .icon {
+  color: var(--success);
+}
+
+.stage-chip.state-failed {
+  background: var(--error-bg);
+  border-color: transparent;
+  color: var(--error-fg);
+  font-weight: 600;
+}
+
+.stage-chip.state-covered {
+  border-style: dashed;
+  border-color: var(--level-waiting);
+  background: var(--level-waiting-bg);
+  color: var(--warning-fg);
+}
+
+.stage-chip:is(.state-waiting, .state-stuck) {
+  border-style: dashed;
+  border-color: var(--fg);
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.stage-chip.state-running {
+  border-color: var(--fg);
+  color: var(--fg);
+}
+
+.stage-chip.env-dev { box-shadow: inset 0 0 0 2px var(--env-dev); }
+.stage-chip.env-stg { box-shadow: inset 0 0 0 2px var(--env-stg); }
+.stage-chip.env-prd { box-shadow: inset 0 0 0 2px var(--env-prd); }
+
+/* The Change tab: one watch on the map, the repo's other watches beside it. */
+.change-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 20px;
+  align-items: start;
+}
+
+@media (max-width: 1100px) {
+  .change-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.change-main {
+  min-width: 0;
+}
+
+.change-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: sticky;
+  top: 0;
+}
+
+.change-aside h2 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.watch-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.watch-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.watch-item:hover {
+  background: var(--bg-subtle);
+}
+
+.watch-item.selected {
+  border-color: var(--accent);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.watch-item .level-dot {
+  margin-top: 5px;
+  flex: none;
+}
+
+.watch-item-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  font-size: 12px;
+}
+
+.watch-item-text strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.watch-form {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+.watch-form-row {
+  display: flex;
+  gap: 6px;
+}
+
+.watch-form input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  padding: 4px 6px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.earlier-watches h3 {
+  margin: 8px 0 4px;
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+.earlier-watch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+}
+
+.earlier-watch .watch-item-text {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Watch view */
+
+.watch-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 1400px;
+}
+
+.status-banner {
+  position: relative;
+  align-items: center;
+  margin-bottom: 0;
+  padding-left: 40px;
+}
+
+.status-banner-icon.stage-node {
+  width: 52px;
+  height: 52px;
+  flex: none;
+  border-width: 3px;
+  cursor: default;
+}
+
+.status-banner-icon.stage-node .icon {
+  width: 26px;
+  height: 26px;
+}
+
+.status-banner > .thread-button {
+  position: absolute;
+  left: 10px;
+  top: 14px;
+}
+
+.status-banner-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 260px;
+}
+
+.status-banner-main strong {
+  font-size: 20px;
+}
+
+.status-banner-detail {
+  color: var(--fg-muted);
+}
+
+.env-chips {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.env-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 13px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--bg);
+  border: 2px solid var(--border);
+  color: var(--fg);
+}
+
+.env-chip.env-dev { border-color: var(--env-dev); }
+.env-chip.env-stg { border-color: var(--env-stg); }
+.env-chip.env-prd { border-color: var(--env-prd); }
+.env-chip.state-passed { background: var(--success); border-color: var(--success); color: #ffffff; }
+.env-chip.state-failed { background: var(--deleted); border-color: var(--deleted); color: #ffffff; }
+.env-chip:is(.state-waiting, .state-stuck) { border-style: dashed; }
+
+.attention-strip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: var(--level-needs-you-bg);
+  border-left: 6px solid var(--level-needs-you);
+  color: var(--error-fg);
+  font-weight: 600;
+}
+
+/* The release map: one grid, so the environment bands line up across every pipeline. */
+
+.release-map {
+  display: grid;
+  align-items: stretch;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow-x: auto;
+  background: var(--bg);
+}
+
+.map-corner,
+.map-band-head {
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+  border-bottom: 1px solid var(--border);
+}
+
+/* One blue for every band, deepening toward Prod, so no band reads as grey or turned off. */
+.map-band-head.band-dev,
+.map-cell.band-dev {
+  background: color-mix(in srgb, var(--env-stg) 5%, transparent);
+}
+
+.map-band-head.band-stg,
+.map-cell.band-stg {
+  background: color-mix(in srgb, var(--env-stg) 9%, transparent);
+}
+
+.map-band-head.band-prd,
+.map-cell.band-prd {
+  background: color-mix(in srgb, var(--env-stg) 14%, transparent);
+}
+
+.map-band-head.band-dev { color: var(--env-dev); }
+.map-band-head.band-stg { color: var(--env-stg); }
+.map-band-head.band-prd { color: var(--env-prd); }
+
+.map-row-label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  padding: 14px 12px;
+  border-top: 1px solid var(--border-muted);
+}
+
+.map-row-label.later,
+.map-cell.later {
+  background-image: linear-gradient(color-mix(in srgb, var(--accent) 6%, transparent), color-mix(in srgb, var(--accent) 6%, transparent));
+}
+
+.also-in {
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+.run-link {
+  font-size: 12px;
+}
+
+.run-link .icon {
+  width: 12px;
+  height: 12px;
+}
+
+.map-cell {
+  display: flex;
+  align-items: center;
+  padding: 14px 10px;
+  border-top: 1px solid var(--border-muted);
+  min-height: 96px;
+}
+
+.merge-in {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--fg-muted);
+  white-space: nowrap;
+}
+
+.merge-in .icon {
+  color: var(--success);
+}
+
+.map-row-extras {
+  grid-column: 1 / -1;
+  padding: 0 12px 12px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stage-column {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.connector {
+  flex: 1 0 18px;
+  min-width: 18px;
+  height: 0;
+  align-self: center;
+  margin: 0 2px 22px;
+}
+
+.connector.solid {
+  border-top: 4px solid var(--success);
+  border-radius: 3px;
+}
+
+.connector.dashed {
+  border-top: 4px dashed var(--fg-subtle);
+}
+
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 104px;
+  padding-top: 4px;
+}
+
+.stage > .thread-button {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 1;
+}
+
+.stage-node {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: var(--bg);
+  color: #ffffff;
+  cursor: pointer;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.stage-node.small {
+  width: 22px;
+  height: 22px;
+}
+
+.stage-node.large {
+  width: 40px;
+  height: 40px;
+  border-width: 3px;
+}
+
+.stage-node.small .icon {
+  width: 12px;
+  height: 12px;
+}
+
+.stage-node.env-dev { border-color: var(--env-dev); }
+.stage-node.env-stg { border-color: var(--env-stg); }
+.stage-node.env-prd { border-color: var(--env-prd); }
+
+.stage-node.state-passed {
+  background: var(--success);
+  border-color: var(--success);
+}
+
+
+.stage-node.state-failed {
+  background: var(--deleted);
+  border-color: var(--deleted);
+}
+
+.stage-node.state-covered {
+  border-color: var(--level-waiting);
+  color: var(--level-waiting);
+  outline: 2px dashed var(--level-waiting);
+  outline-offset: 3px;
+}
+
+.stage-node.state-running {
+  border-color: var(--fg);
+  color: var(--fg);
+}
+
+.stage-node:is(.state-waiting, .state-stuck) {
+  color: var(--fg);
+  outline: 2px dashed var(--fg);
+  outline-offset: 3px;
+}
+
+.stage-node:is(.state-notStarted, .state-notRun):not([class*="env-"]) {
+  border-color: var(--border);
+}
+
+/* The selected stage is marked by its name, so a ring always means a dashed state or a deploy still to run. */
+.stage.selected .stage-label {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.spinner {
+  width: 50%;
+  height: 50%;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.stage-label {
+  font-size: 12px;
+  line-height: 15px;
+  text-align: center;
+  color: var(--fg);
+}
+
+.stage-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1px 7px;
+  border-radius: 10px;
+  white-space: nowrap;
+  background: var(--bg-inset);
+  color: var(--fg);
+}
+
+.stage-pill.state-covered {
+  background: var(--level-waiting-bg);
+  color: var(--warning-fg);
+}
+
+.stage-pill:is(.state-waiting, .state-stuck) {
+  background: var(--level-waiting-bg);
+  color: var(--warning-fg);
+}
+
+.stage-pill.classification {
+  background: var(--agent-bg);
+  color: var(--agent);
+}
+
+.merged-chip.pending {
+  border-style: dashed;
+  color: var(--fg-muted);
+}
+
+.merged-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.stage-details {
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  padding: 10px 14px;
+  background: var(--bg-subtle);
+}
+
+.stage-details.state-failed { border-left-color: var(--deleted); }
+.stage-details.state-covered { border-left-color: var(--level-waiting); }
+.stage-details.state-passed { border-left-color: var(--success); }
+.stage-details:is(.state-waiting, .state-stuck) { border-left-color: var(--level-waiting); }
+
+.stage-details-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.stage-details-head h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 16px;
+  margin: 8px 0;
+}
+
+.facts > div {
+  display: contents;
+}
+
+.facts dt {
+  color: var(--fg-muted);
+}
+
+.facts dd {
+  margin: 0;
+}
+
+.stage-details-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.map-head > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.map-key {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 12px 12px;
+  align-items: center;
+}
+
+.map-key li {
+  display: contents;
+}
+
+.map-key-icon {
+  display: inline-flex;
+  justify-content: center;
+}
+
+.map-key-icon .stage-node {
+  cursor: default;
+}
+
+.map-key-line {
+  display: inline-block;
+  width: 36px;
+  flex: none;
+  margin: 0;
+}
+
+.map-key-meaning {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Follow-ups */
+
+.follow-ups {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.follow-up-group h3 {
+  margin: 12px 0 6px;
+  font-size: 13px;
+  color: var(--fg-muted);
+}
+
+.follow-up-group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.follow-up {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--bg-subtle);
+}
+
+.follow-up.status-done .follow-up-text {
+  text-decoration: line-through;
+  color: var(--fg-muted);
+}
+
+.follow-up-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 1px 8px;
+  border-radius: 10px;
+}
+
+.follow-up-status.needs-confirm { background: var(--level-waiting-bg); color: var(--warning-fg); }
+.follow-up-status.on-its-own { background: var(--bg-inset); color: var(--fg-muted); }
+.follow-up-status.confirmed,
+.follow-up-status.done { background: var(--level-done-bg); color: var(--level-done); }
+
+.follow-up-input,
+.new-follow-up input:not([type="checkbox"]),
+.new-follow-up select {
+  font: inherit;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.follow-up-input {
+  flex: 1;
+}
+
+.new-follow-up {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.new-follow-up input:not([type="checkbox"]) {
+  flex: 1;
+  min-width: 240px;
+}
+
+/* Session tab */
+
+.session-watches {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.session-watches li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--bg-subtle);
+}
+
+.session-watch-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+
+.log-dialog {
+  width: min(1100px, 92vw);
+}
+
+.log-lines {
+  max-height: 60vh;
+  overflow: auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  background: var(--bg-inset);
+  padding: 10px;
+  border-radius: 6px;
+  white-space: pre-wrap;
+}
+
+.stage-extras-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--fg-muted);
+  margin-bottom: 4px;
+}

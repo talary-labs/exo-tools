@@ -1,0 +1,1653 @@
+/* Layout */
+
+.workspace {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.sidebar {
+  flex: none;
+  width: 320px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.splitter {
+  flex: none;
+  width: 5px;
+  cursor: col-resize;
+  touch-action: none;
+  background: linear-gradient(var(--border), var(--border)) center / 1px 100%
+    no-repeat;
+}
+
+.splitter:hover,
+.splitter:focus-visible {
+  outline: none;
+  background: var(--accent);
+}
+
+.sidebar[hidden] {
+  display: none;
+}
+
+.sidebar-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sidebar-hidden {
+  flex: none;
+  display: flex;
+  justify-content: center;
+  width: 36px;
+  padding-top: 8px;
+  border-right: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.sidebar-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  border-bottom: 1px solid var(--border-muted);
+}
+
+.filter {
+  width: 100%;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-subtle);
+  color: var(--fg);
+  font: inherit;
+}
+
+.filter:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: -1px;
+  background: var(--bg);
+}
+
+/* Tree */
+
+.tree {
+  overflow: auto;
+  flex: 1;
+}
+
+.tree-rows {
+  position: relative;
+  margin: 4px 0 16px;
+}
+
+.tree-row {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 26px;
+}
+
+.tree-row > .row {
+  height: 100%;
+}
+
+.tree-empty {
+  padding: 16px;
+  color: var(--fg-muted);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 26px;
+  padding-right: 8px;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.row:hover {
+  background: var(--bg-hover);
+}
+
+.row .name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+  min-width: 0;
+}
+
+.folder-icon,
+.file-icon {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+.folder-icon {
+  background: var(--fg-subtle);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1.75 1A1.75 1.75 0 0 0 0 2.75v10.5C0 14.216.784 15 1.75 15h12.5A1.75 1.75 0 0 0 16 13.25v-8.5A1.75 1.75 0 0 0 14.25 3H7.5a.25.25 0 0 1-.2-.1l-.9-1.2C6.07 1.26 5.55 1 5 1H1.75Z'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
+.file-icon {
+  background: var(--fg-subtle);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 1.75C2 .784 2.784 0 3.75 0h6.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0 1 13.25 16h-9.5A1.75 1.75 0 0 1 2 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h9.5a.25.25 0 0 0 .25-.25V6h-2.75A1.75 1.75 0 0 1 9 4.25V1.5Zm6.75.062V4.25c0 .138.112.25.25.25h2.688l-.011-.013-2.914-2.914-.013-.011Z'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
+.folder-row .name {
+  color: var(--fg);
+}
+
+.folder-row.has-changes .name {
+  font-weight: 600;
+}
+
+.folder-row.has-changes .folder-icon {
+  background: var(--accent);
+}
+
+.count {
+  flex: none;
+  font-size: 11px;
+  color: var(--fg-muted);
+  background: var(--bg-inset);
+  border-radius: 10px;
+  padding: 0 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.count.done {
+  color: var(--success);
+}
+
+.file-row.selected,
+.all-changes-row.selected {
+  background: var(--bg-selected);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.file-row.unchanged .name {
+  color: var(--fg-muted);
+}
+
+.file-row.changed .name {
+  font-weight: 500;
+}
+
+.file-row.viewed .name {
+  color: var(--fg-muted);
+}
+
+.file-row.status-deleted .name {
+  text-decoration: line-through;
+}
+
+.viewed-tick {
+  margin: 0;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  accent-color: var(--success);
+  cursor: pointer;
+}
+
+.badge {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  border: 1px solid currentColor;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 14px;
+  text-align: center;
+  font-family: var(--font-mono);
+}
+
+.badge-added {
+  color: var(--added);
+}
+
+.badge-modified {
+  color: var(--modified);
+}
+
+.badge-deleted {
+  color: var(--deleted);
+}
+
+.badge-renamed {
+  color: var(--renamed);
+}
+
+/* File pane */
+
+.file-pane {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.file-view {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.file-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-subtle);
+  flex: none;
+  min-height: 40px;
+  height: 40px;
+}
+
+.file-path {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.old-path {
+  color: var(--fg-muted);
+  font-weight: 400;
+}
+
+.unchanged-tag {
+  font-size: 11px;
+  color: var(--fg-muted);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0 6px;
+}
+
+.viewed-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 2px 10px;
+  cursor: pointer;
+  background: var(--bg);
+  flex: none;
+}
+
+.viewed-toggle input {
+  margin: 0;
+  accent-color: var(--success);
+}
+
+.viewed-toggle.checked {
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.file-body {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+}
+
+.all-changes {
+  --all-changes-padding: 16px;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: var(--all-changes-padding);
+  background: var(--bg-inset);
+}
+
+/* Sticky parts stop at the scroller's padding, so they reach past it to sit on the very edge. */
+.all-changes .diff-scrollbars {
+  bottom: calc(-1 * var(--all-changes-padding));
+}
+
+/* Each file is a card with a gap, so its top and bottom are plain to see. Clip keeps the sticky header working. */
+.all-changes-file {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: clip;
+  background: var(--bg);
+}
+
+.all-changes-file + .all-changes-file {
+  margin-top: 16px;
+}
+
+.all-changes .file-view {
+  height: auto;
+}
+
+.all-changes .file-header {
+  position: sticky;
+  top: calc(-1 * var(--all-changes-padding));
+  z-index: 3;
+}
+
+.all-changes .file-body {
+  flex: none;
+  overflow: visible;
+}
+
+.all-changes-placeholder {
+  overflow: hidden;
+}
+
+.muted {
+  color: var(--fg-subtle);
+}
+
+/* Diff */
+
+/* Stays in view while the lines scroll; in All changes it sits under the file's sticky header. */
+.diff-tools {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  padding: 4px 12px;
+  font-size: 12px;
+  border-bottom: 1px solid var(--border-muted);
+  background: var(--bg);
+}
+
+.all-changes .diff-tools {
+  top: 40px;
+}
+
+/* Markdown preview */
+
+.markdown-preview {
+  max-width: 900px;
+  padding: 16px 24px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.markdown-preview code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+/* Image files: before and after, side by side, on a checkerboard so transparent parts show. */
+
+.image-compare {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+}
+
+.image-side {
+  flex: 1 1 280px;
+  min-width: 0;
+  margin: 0;
+}
+
+.image-side figcaption {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+.image-side-label {
+  font-weight: 600;
+}
+
+.image-side-base .image-side-label {
+  color: var(--deleted);
+}
+
+.image-side-head .image-side-label {
+  color: var(--added);
+}
+
+.image-side img {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: var(--bg);
+  background-image: conic-gradient(var(--bg-subtle) 25%, transparent 0 50%, var(--bg-subtle) 0 75%, transparent 0);
+  background-size: 16px 16px;
+}
+
+/* Read-only code */
+
+.code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.code-table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 8px 0;
+  tab-size: 4;
+}
+
+.code-num {
+  width: 1%;
+  min-width: 56px;
+  padding: 0 16px 0 8px;
+  text-align: right;
+  vertical-align: top;
+  color: var(--fg-subtle);
+  user-select: none;
+}
+
+.code-line {
+  white-space: pre;
+  padding-right: 16px;
+}
+
+/* The diff in VS Code Dark; Azure DevOps Dark shares its code colours. */
+:root[data-theme="vscode-dark"]
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-style-root {
+  --diff-border--: #3c3c3c;
+  --diff-add-content--: #373d29;
+  --diff-del-content--: #4b1818;
+  --diff-add-lineNumber--: #373d29;
+  --diff-del-lineNumber--: #4b1818;
+  --diff-plain-content--: #1e1e1e;
+  --diff-expand-content--: #252526;
+  --diff-plain-lineNumber--: #1e1e1e;
+  --diff-expand-lineNumber--: #252526;
+  --diff-plain-lineNumber-color--: #858585;
+  --diff-expand-lineNumber-color--: #858585;
+  --diff-hunk-content--: #252526;
+  --diff-hunk-lineNumber--: #264f78;
+  --diff-hunk-lineNumber-hover--: #0078d4;
+  --diff-add-content-highlight--: #4b5d27;
+  --diff-del-content-highlight--: #6f2222;
+  --diff-add-widget--: #0078d4;
+  --diff-empty-content--: #252526;
+  --diff-hunk-content-color--: #a0a0a0;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  [data-state="diff"],
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  [data-state="plain"],
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  [data-state="hunk"] {
+  color: #d4d4d4;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs {
+  color: #d4d4d4;
+  background: #1e1e1e;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-doctag,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-keyword,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-meta
+  .hljs-keyword,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-template-tag,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-literal,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-variable.language_,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-name,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-selector-tag,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-section {
+  color: #569cd6;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-type,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-built_in,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-title.class_,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-title.class_.inherited__ {
+  color: #4ec9b0;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-title,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-title.function_ {
+  color: #dcdcaa;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-attr,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-attribute,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-variable,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-template-variable,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-property,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-params,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-selector-attr,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-selector-class,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-selector-id {
+  color: #9cdcfe;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-number,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-symbol,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-addition {
+  color: #b5cea8;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-string,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-meta
+  .hljs-string,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-quote,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-deletion {
+  color: #ce9178;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-regexp {
+  color: #d16969;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-comment,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-code,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-formula {
+  color: #6a9955;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-meta,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-selector-pseudo {
+  color: #c586c0;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-bullet {
+  color: #6796e6;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-operator,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-punctuation,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-subst,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-emphasis,
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-strong {
+  color: #d4d4d4;
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"])
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-line-syntax-raw
+  .hljs-tag {
+  color: #808080;
+}
+
+/* The diff in VS Code Light; Azure DevOps Light shares its code colours. */
+:root[data-theme="vscode-light"]
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-style-root {
+  --diff-border--: #e5e5e5;
+  --diff-add-content--: #ebf1dd;
+  --diff-del-content--: #ffe0e0;
+  --diff-add-lineNumber--: #ebf1dd;
+  --diff-del-lineNumber--: #ffe0e0;
+  --diff-plain-content--: #ffffff;
+  --diff-expand-content--: #f3f3f3;
+  --diff-plain-lineNumber--: #ffffff;
+  --diff-expand-lineNumber--: #f3f3f3;
+  --diff-plain-lineNumber-color--: #237893;
+  --diff-expand-lineNumber-color--: #237893;
+  --diff-hunk-content--: #f3f3f3;
+  --diff-hunk-lineNumber--: #dbe9f9;
+  --diff-hunk-lineNumber-hover--: #007acc;
+  --diff-add-content-highlight--: #d2e5b0;
+  --diff-del-content-highlight--: #ffb8b8;
+  --diff-add-widget--: #007acc;
+  --diff-empty-content--: #f3f3f3;
+  --diff-hunk-content-color--: #616161;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs {
+  color: #000000;
+  background: #ffffff;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-doctag,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-keyword,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-meta
+  .hljs-keyword,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-template-tag,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-literal,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-variable.language_,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-section {
+  color: #0000ff;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-type,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-built_in,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-title.class_,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-title.class_.inherited__ {
+  color: #267f99;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-title,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-title.function_ {
+  color: #795e26;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-attr,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-attribute,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-variable,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-template-variable,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-property,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-params,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-selector-attr,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-selector-class,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-selector-id {
+  color: #001080;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-number,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-symbol,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-addition {
+  color: #098658;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-string,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-meta
+  .hljs-string,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-quote,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-deletion {
+  color: #a31515;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-regexp {
+  color: #811f3f;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-comment,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-code,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-formula {
+  color: #008000;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-meta,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-selector-pseudo {
+  color: #af00db;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-bullet {
+  color: #0451a5;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-name,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-selector-tag,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-tag {
+  color: #800000;
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-operator,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-punctuation,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-subst,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-emphasis,
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-line-syntax-raw
+  .hljs-strong {
+  color: #000000;
+}
+
+/* The diff backgrounds in Azure DevOps colours. */
+:root[data-theme="ado-light"]
+  .diff-tailwindcss-wrapper[data-theme="light"]
+  .diff-style-root {
+  --diff-border--: #edebe9;
+  --diff-add-content--: #e7f2e7;
+  --diff-del-content--: #fbe9e9;
+  --diff-add-lineNumber--: #e7f2e7;
+  --diff-del-lineNumber--: #fbe9e9;
+  --diff-plain-content--: #ffffff;
+  --diff-expand-content--: #f8f8f8;
+  --diff-plain-lineNumber--: #ffffff;
+  --diff-expand-lineNumber--: #f8f8f8;
+  --diff-plain-lineNumber-color--: #605e5c;
+  --diff-expand-lineNumber-color--: #605e5c;
+  --diff-hunk-content--: #f8f8f8;
+  --diff-hunk-lineNumber--: #deecf9;
+  --diff-hunk-lineNumber-hover--: #0078d4;
+  --diff-add-content-highlight--: #c3dec3;
+  --diff-del-content-highlight--: #f3c1c0;
+  --diff-add-widget--: #0078d4;
+  --diff-empty-content--: #f8f8f8;
+  --diff-hunk-content-color--: #605e5c;
+}
+
+:root[data-theme="ado-dark"]
+  .diff-tailwindcss-wrapper[data-theme="dark"]
+  .diff-style-root {
+  --diff-border--: #3b3a39;
+  --diff-add-content--: #1f331f;
+  --diff-del-content--: #3d2322;
+  --diff-add-lineNumber--: #1f331f;
+  --diff-del-lineNumber--: #3d2322;
+  --diff-plain-content--: #201f1e;
+  --diff-expand-content--: #292827;
+  --diff-plain-lineNumber--: #201f1e;
+  --diff-expand-lineNumber--: #292827;
+  --diff-plain-lineNumber-color--: #a19f9d;
+  --diff-expand-lineNumber-color--: #a19f9d;
+  --diff-hunk-content--: #292827;
+  --diff-hunk-lineNumber--: #1f3a57;
+  --diff-hunk-lineNumber-hover--: #0078d4;
+  --diff-add-content-highlight--: #2e5a2c;
+  --diff-del-content-highlight--: #6a2c2b;
+  --diff-add-widget--: #0078d4;
+  --diff-empty-content--: #292827;
+  --diff-hunk-content-color--: #a19f9d;
+}
+
+.code-line span {
+  color: var(--shiki-github-light);
+}
+
+.code-line span.plain {
+  color: var(--fg);
+}
+
+:root[data-theme="github-dark"] .code-line span {
+  color: var(--shiki-github-dark);
+}
+
+:root:is([data-theme="vscode-light"], [data-theme="ado-light"])
+  .code-line
+  span {
+  color: var(--shiki-light-plus);
+}
+
+:root:is([data-theme="vscode-dark"], [data-theme="ado-dark"]) .code-line span {
+  color: var(--shiki-dark-plus);
+}
+
+.code-extend > td {
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+/* The base side takes the share the developer dragged the centre line to; the branch side takes the rest. */
+.diff .split-diff-view-normal > .old-diff-table-wrapper {
+  flex: 0 0 var(--split-base, 50%);
+  min-width: 0;
+}
+
+.diff .split-diff-view-normal > .new-diff-table-wrapper {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.diff .split-diff-view-normal > .diff-split-line {
+  position: relative;
+  flex: none;
+  cursor: col-resize;
+}
+
+/* A wider area than the line itself to grab. */
+.diff .split-diff-view-normal > .diff-split-line::after {
+  content: "";
+  position: absolute;
+  inset: 0 -4px;
+  z-index: 1;
+}
+
+.diff .split-diff-view-normal > .diff-split-line:hover {
+  background-color: var(--accent) !important;
+}
+
+/* The sides' own bars sit under the last line, so the bars that stay at the bottom of the view take their place. */
+.diff .diff-table-scroll-container {
+  scrollbar-width: none;
+}
+
+.diff-scrollbars {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  gap: 1.5px;
+  background: var(--bg);
+}
+
+.diff-scrollbar {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.diff-scrollbar > div {
+  height: 1px;
+}
+
+.diff-scrollbars > .diff-scrollbar:first-child:not(:last-child) {
+  flex: 0 0 var(--split-base, 50%);
+}
+
+/* Commenting */
+
+.commentable td.diff-line-old-num,
+.commentable td.diff-line-new-num,
+.commentable td.diff-line-num {
+  cursor: pointer;
+}
+
+.commentable td.diff-line-old-num:hover,
+.commentable td.diff-line-new-num:hover,
+.commentable td.diff-line-num:hover {
+  box-shadow: inset 0 0 0 9999px var(--line-highlight);
+}
+
+.diff-tools .hint,
+.editor-actions .hint {
+  color: var(--fg-subtle);
+  font-size: 12px;
+}
+
+/* A toggle on its own: plain while off, marked in the accent colour while on. */
+.preview-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: none;
+  color: var(--fg);
+}
+
+.preview-toggle[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.draft-marker {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--draft-border);
+}
+
+.unsaved-marker {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 2px solid var(--draft-border);
+}
+
+.uncommitted-dot {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+}
+
+.folder-row .uncommitted-dot {
+  border-color: var(--fg-subtle);
+}
+
+/* Review mode */
+
+.review-mode {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.review-mode .segmented button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.review-mode .segmented button:disabled:hover {
+  background: var(--bg-subtle);
+}
+
+.review-mode .segmented button[aria-pressed="true"]:disabled:hover {
+  background: var(--bg);
+}
+
+/* Azure DevOps */
+
+.pr {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.pr-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  max-width: 520px;
+  color: var(--ado);
+  text-decoration: none;
+}
+
+.pr-link:hover .pr-title {
+  text-decoration: underline;
+}
+
+.pr-id {
+  flex: none;
+  font-weight: 600;
+}
+
+.pr-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.bot-tag,
+.ado-status {
+  flex: none;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0 7px;
+  border: 1px solid currentColor;
+  color: var(--fg-muted);
+}
+
+.ado-status-active,
+.ado-status-pending {
+  color: var(--ado);
+}
+
+.ado-status-fixed {
+  color: var(--success);
+}
+
+.pr-refresh {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.refresh-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.refresh-icon {
+  display: inline-block;
+}
+
+.refresh-icon.spinning {
+  animation: spin 1s linear infinite;
+}
+
+.fetched-at {
+  color: var(--fg-subtle);
+  font-size: 12px;
+}
+
+.ado-link {
+  color: var(--ado);
+  font-size: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ado-link:hover {
+  text-decoration: underline;
+}
+
+.ado-notice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ado-bg);
+  color: var(--fg);
+}
+
+.ado-notice-error {
+  background: var(--error-bg);
+}
+
+.pr-description {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pr-description-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ado);
+  text-decoration: none;
+}
+
+.pr-description-title:hover {
+  text-decoration: underline;
+}
+
+.pr-count {
+  color: var(--ado);
+}
+
+.sidebar-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.search-status {
+  margin: 0;
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+.search-status.error {
+  color: var(--error-fg);
+}
+
+kbd {
+  display: inline-block;
+  min-width: 18px;
+  padding: 0 5px;
+  border: 1px solid var(--border);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  color: var(--fg);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 16px;
+  text-align: center;
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  z-index: 30;
+  transform: translateX(-50%);
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: var(--fg);
+  color: var(--bg);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 25%);
+}
+
+/* Agent pointers and explanations */
+
+.step-note {
+  border-color: var(--pointer-edge);
+  box-shadow: inset 3px 0 0 var(--pointer-edge);
+}
+
+.step-title {
+  font-weight: 600;
+}
+
+.agent-pointer-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 16px;
+  border-bottom: 1px solid var(--border);
+  box-shadow: inset 3px 0 0 var(--pointer-edge);
+  background: var(--agent-bg);
+}
+
+.note-badge {
+  display: inline-block;
+  border-radius: 10px;
+  padding: 0 8px;
+  font-weight: 600;
+  color: var(--agent);
+  background: var(--agent-bg);
+}
+
+.note-code {
+  margin-top: 6px;
+  font-size: 12px;
+}
+
+.note-code summary {
+  cursor: pointer;
+  color: var(--fg-muted);
+}
+
+.pointer-missing {
+  margin: 0;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--warning-fg);
+}
+
+.quick-start p {
+  margin: 0 0 8px;
+}
+
+.quick-start ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.quick-start li {
+  margin: 6px 0;
+  line-height: 1.45;
+}
+
+.quick-start-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.quick-start-heading {
+  margin: 14px 0 6px;
+  font-size: 13px;
+}
+
+.quick-start-controls {
+  margin: 0;
+}
+
+.quick-start-controls > div {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 10px;
+  align-items: start;
+  padding: 6px 0;
+  border-top: 1px solid var(--border-muted);
+}
+
+.quick-start-controls dd {
+  margin: 0;
+  padding-top: 4px;
+}
+
+/* Pictures of page controls: drawn with the page's own classes, but they do nothing. */
+.quick-start-controls dt button {
+  pointer-events: none;
+}
+
+.quick-start-tabs {
+  display: inline-flex;
+  border-bottom: 1px solid var(--border);
+}
+
+.quick-start-tabs .tab {
+  margin-bottom: -1px;
+}
+
+.quick-start-sections {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+/* Commits tab: the list, then one commit's changes in the All changes layout. */
+.commits-page {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.commits {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+}
+
+.commit-list {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 1100px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.commit-list li + li {
+  border-top: 1px solid var(--border-muted);
+}
+
+.commit-row {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr) auto auto;
+  gap: 12px;
+  align-items: baseline;
+  width: 100%;
+  padding: 10px 14px;
+  border: 0;
+  background: none;
+  color: var(--fg);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.commit-row:hover {
+  background: var(--bg-hover);
+}
+
+.commit-row.new {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.commit-sha {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--fg-muted);
+}
+
+.commit-subject {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.commit-row.uncommitted .commit-subject {
+  font-style: italic;
+}
+
+.commit-meta,
+.commit-files,
+.commit-hint {
+  color: var(--fg-muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.new-tag {
+  margin-left: 8px;
+  padding: 0 6px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.commit-view {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.commit-view-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-subtle);
+}
+
+.commit-view-header .spacer {
+  flex: 1;
+}
+
+@media (max-width: 700px) {
+  .commit-row {
+    grid-template-columns: 64px minmax(0, 1fr);
+  }
+
+  .commit-meta,
+  .commit-files {
+    grid-column: 2;
+  }
+
+  .commit-hint {
+    display: none;
+  }
+}
+
+/* Finish review dialog */
+
+.finish-dialog {
+  width: min(440px, 100%);
+}
+
+.finish-dialog p {
+  margin: 0 0 12px;
+}
+
+.finish-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.finish-option input {
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.finish-outcomes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.finish-outcomes legend {
+  margin-bottom: 6px;
+  padding: 0;
+  color: var(--fg-muted);
+  font-size: 12px;
+}
+
+.finish-dialog .finish-option-hint {
+  margin: 4px 0 16px 24px;
+  color: var(--fg-muted);
+  font-size: 12px;
+}
+
+.finish-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

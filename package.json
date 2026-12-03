@@ -1,0 +1,14 @@
+{
+  "name": "exo-tools",
+  "private": true,
+  "workspaces": [
+    "packages/exo-ui",
+    "src/ExoCode.Web",
+    "src/ExoRelease.Web",
+    "src/ExoInvestigate.Web"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present"
+  }
+}

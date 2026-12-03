@@ -1,0 +1,67 @@
+{
+  "count": 2,
+  "value": [
+    {
+      "id": 892484,
+      "buildNumber": "Contoso.Launch.Clearance - DataFactory tests",
+      "status": "completed",
+      "result": "succeeded",
+      "queueTime": "2026-10-29T14:25:03.3258967Z",
+      "startTime": "2026-10-29T14:25:10.8203816Z",
+      "finishTime": "2026-10-29T14:34:03.0551992Z",
+      "reason": "resourceTrigger",
+      "sourceBranch": "refs/heads/main",
+      "sourceVersion": "0a86da93ee96c0075236f9e623f7daf04049ba25",
+      "triggerInfo": {
+        "alias": "DataFactoryPublishPipeline",
+        "artifactType": "Pipeline",
+        "branch": "refs/heads/master",
+        "pipelineId": "892482",
+        "pipelineTriggerType": "PipelineCompletion",
+        "projectId": "11111111-1111-4111-8111-111111111111",
+        "source": "Contoso.Insight.Pipeworks.Deploy",
+        "version": "20261029.1"
+      },
+      "definition": {
+        "id": 2181,
+        "name": "Contoso.Launch.Clearance - DataFactory tests"
+      },
+      "_links": {
+        "web": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=892484"
+        }
+      }
+    },
+    {
+      "id": 892482,
+      "buildNumber": "20261029.1",
+      "status": "completed",
+      "result": "succeeded",
+      "queueTime": "2026-10-29T14:23:40.7351478Z",
+      "startTime": "2026-10-29T14:23:48.3423681Z",
+      "finishTime": "2026-10-29T14:25:00.7234171Z",
+      "reason": "resourceTrigger",
+      "sourceBranch": "refs/heads/master",
+      "sourceVersion": "31446bdae28310281175bc4efdc13f655a8a834d",
+      "triggerInfo": {
+        "alias": "Contoso.Insight.Pipeworks",
+        "artifactType": "Pipeline",
+        "branch": "refs/heads/master",
+        "pipelineId": "892481",
+        "pipelineTriggerType": "PipelineCompletion",
+        "projectId": "11111111-1111-4111-8111-111111111111",
+        "source": "Contoso.Insight.Pipeworks",
+        "version": "20261029.1"
+      },
+      "definition": {
+        "id": 1703,
+        "name": "Contoso.Insight.Pipeworks.Deploy"
+      },
+      "_links": {
+        "web": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=892482"
+        }
+      }
+    }
+  ]
+}

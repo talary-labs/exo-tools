@@ -1,0 +1,93 @@
+{
+ "count": 8,
+ "value": [
+  {
+   "id": 1409,
+   "name": "Contoso.Crews.Boarding",
+   "path": "\\Contoso.Crews.Boarding",
+   "queueStatus": "enabled",
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/definition?definitionId=1409"
+    }
+   }
+  },
+  {
+   "id": 1414,
+   "name": "Contoso.Crews.Boarding - PR",
+   "path": "\\Contoso.Crews.Boarding",
+   "queueStatus": "enabled",
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/definition?definitionId=1414"
+    }
+   }
+  },
+  {
+   "id": 1415,
+   "name": "Contoso.Crews.Boarding.Events",
+   "path": "\\Contoso.Crews.Boarding",
+   "queueStatus": "enabled",
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/definition?definitionId=1415"
+    }
+   }
+  },
+  {
+   "id": 2116,
+   "name": "Contoso.Crews.Boarding.CrewMatchJob (2116)",
+   "path": "\\Contoso.Crews.Boarding",
+   "queueStatus": "enabled",
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/definition?definitionId=2116"
+    }
+   }
+  },
+  {
+   "id": 2509,
+   "name": "Contoso.Crews.Boarding - App Config",
+   "path": "\\Contoso.Crews.Boarding",
+   "queueStatus": "enabled",
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/definition?definitionId=2509"
+    }
+   }
+  },
+  {
+   "id": 2976,
+   "name": "Contoso.Crews.Boarding - Renovate Bot",
+   "path": "\\Contoso.Crews.Boarding",
+   "queueStatus": "enabled",
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/definition?definitionId=2976"
+    }
+   }
+  },
+  {
+   "id": 5324,
+   "name": "Contoso.Crews.Boarding - App Settings PR",
+   "path": "\\Contoso.Crews.Boarding",
+   "queueStatus": "enabled",
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/definition?definitionId=5324"
+    }
+   }
+  },
+  {
+   "id": 5332,
+   "name": "Contoso.Crews.Boarding - App Settings",
+   "path": "\\Contoso.Crews.Boarding",
+   "queueStatus": "enabled",
+   "_links": {
+    "web": {
+     "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/definition?definitionId=5332"
+    }
+   }
+  }
+ ]
+}

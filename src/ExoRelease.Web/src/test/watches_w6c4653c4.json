@@ -1,0 +1,311 @@
+{
+  "id": "w6c4653c4",
+  "repoId": "e01af0780ac0",
+  "commit": "d194a873c082c10cdc9e70c5c46526e805af7ad9",
+  "title": "d194a87",
+  "pullRequestId": null,
+  "pullRequestStatus": null,
+  "stopped": false,
+  "released": true,
+  "banner": {
+    "level": "done",
+    "state": "passed",
+    "text": "Released to Prod",
+    "detail": "Contoso.Crews.Boarding · run 1.0.1819",
+    "since": "2026-10-26T09:24:23.7733333+00:00",
+    "environments": [
+      {
+        "environment": "dev",
+        "state": "passed"
+      },
+      {
+        "environment": "stg",
+        "state": "passed"
+      },
+      {
+        "environment": "prd",
+        "state": "passed"
+      }
+    ],
+    "action": null
+  },
+  "strips": [],
+  "rows": [
+    {
+      "runId": 884001,
+      "definitionId": 1409,
+      "pipelineName": "Contoso.Crews.Boarding",
+      "kind": "CI/CD",
+      "buildNumber": "1.0.1819",
+      "commit": "d194a873c082c10cdc9e70c5c46526e805af7ad9",
+      "url": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=884001",
+      "later": false,
+      "pullRequest": false,
+      "stages": [
+        {
+          "key": "884001/Build",
+          "id": "Build",
+          "name": "Build",
+          "column": 0,
+          "environment": null,
+          "isEnvironment": false,
+          "state": "passed",
+          "startedAt": "2026-10-23T14:31:26.6366667+00:00",
+          "finishedAt": "2026-10-23T14:41:12.4566667+00:00",
+          "waitingSince": null,
+          "usualMinutes": 9,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        },
+        {
+          "key": "884001/DevelopmentDeployment",
+          "id": "DevelopmentDeployment",
+          "name": "Development Deployment",
+          "column": 1,
+          "environment": "dev",
+          "isEnvironment": true,
+          "state": "passed",
+          "startedAt": "2026-10-23T14:42:04.24+00:00",
+          "finishedAt": "2026-10-23T14:49:26.8766667+00:00",
+          "waitingSince": null,
+          "usualMinutes": 8,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        },
+        {
+          "key": "884001/SecurityScan",
+          "id": "SecurityScan",
+          "name": "Azure Devops Advanced Security Scan",
+          "column": 1,
+          "environment": null,
+          "isEnvironment": false,
+          "state": "passed",
+          "startedAt": "2026-10-23T14:42:01.32+00:00",
+          "finishedAt": "2026-10-23T14:47:29.6+00:00",
+          "waitingSince": null,
+          "usualMinutes": 5,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        },
+        {
+          "key": "884001/DevelopmentServiceTests",
+          "id": "DevelopmentServiceTests",
+          "name": "Development Service Tests",
+          "column": 2,
+          "environment": "dev",
+          "isEnvironment": false,
+          "state": "passed",
+          "startedAt": "2026-10-23T15:41:46.5833333+00:00",
+          "finishedAt": "2026-10-23T15:43:52.0733333+00:00",
+          "waitingSince": null,
+          "usualMinutes": 2,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        },
+        {
+          "key": "884001/StagingDeployment",
+          "id": "StagingDeployment",
+          "name": "Staging Deployment",
+          "column": 3,
+          "environment": "stg",
+          "isEnvironment": true,
+          "state": "passed",
+          "startedAt": "2026-10-23T15:44:20.1733333+00:00",
+          "finishedAt": "2026-10-23T15:54:05.3066667+00:00",
+          "waitingSince": null,
+          "usualMinutes": 9,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        },
+        {
+          "key": "884001/StagingServiceTests",
+          "id": "StagingServiceTests",
+          "name": "Staging Service Tests",
+          "column": 4,
+          "environment": "stg",
+          "isEnvironment": false,
+          "state": "passed",
+          "startedAt": "2026-10-23T15:54:18.5333333+00:00",
+          "finishedAt": "2026-10-23T15:57:08.1533333+00:00",
+          "waitingSince": null,
+          "usualMinutes": 3,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        },
+        {
+          "key": "884001/ProductionDeployment",
+          "id": "ProductionDeployment",
+          "name": "Production Deployment",
+          "column": 5,
+          "environment": "prd",
+          "isEnvironment": true,
+          "state": "passed",
+          "startedAt": "2026-10-26T09:12:15.62+00:00",
+          "finishedAt": "2026-10-26T09:24:23.7733333+00:00",
+          "waitingSince": null,
+          "usualMinutes": 10,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        },
+        {
+          "key": "884001/ProductionServiceTests",
+          "id": "ProductionServiceTests",
+          "name": "Production Service Tests",
+          "column": 6,
+          "environment": "prd",
+          "isEnvironment": false,
+          "state": "passed",
+          "startedAt": "2026-10-26T09:26:54.25+00:00",
+          "finishedAt": "2026-10-26T09:27:42.3+00:00",
+          "waitingSince": null,
+          "usualMinutes": 1,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        },
+        {
+          "key": "884001/ProductionDeploymentCatalogNotification",
+          "id": "ProductionDeploymentCatalogNotification",
+          "name": "Production Deployment Catalog Notification",
+          "column": 6,
+          "environment": "prd",
+          "isEnvironment": true,
+          "state": "passed",
+          "startedAt": "2026-10-26T09:26:39.15+00:00",
+          "finishedAt": "2026-10-26T09:26:57.1033333+00:00",
+          "waitingSince": null,
+          "usualMinutes": 1,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        }
+      ],
+      "alsoIn": []
+    },
+    {
+      "runId": 884355,
+      "definitionId": 2976,
+      "pipelineName": "Contoso.Crews.Boarding - Renovate Bot",
+      "kind": "CI/CD",
+      "buildNumber": "20261024.1",
+      "commit": "d194a873c082c10cdc9e70c5c46526e805af7ad9",
+      "url": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=884355",
+      "later": false,
+      "pullRequest": false,
+      "stages": [
+        {
+          "key": "884355/__default",
+          "id": "__default",
+          "name": "__default",
+          "column": 0,
+          "environment": null,
+          "isEnvironment": false,
+          "state": "passed",
+          "startedAt": "2026-10-24T02:03:47.48+00:00",
+          "finishedAt": "2026-10-24T02:07:29.4833333+00:00",
+          "waitingSince": null,
+          "usualMinutes": 4,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        }
+      ],
+      "alsoIn": [
+        {
+          "runId": 884585,
+          "buildNumber": "20261025.1",
+          "commit": "d194a873c082c10cdc9e70c5c46526e805af7ad9",
+          "url": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=884585",
+          "status": "Passed"
+        },
+        {
+          "runId": 885014,
+          "buildNumber": "20261026.1",
+          "commit": "d194a873c082c10cdc9e70c5c46526e805af7ad9",
+          "url": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=885014",
+          "status": "Passed"
+        }
+      ]
+    },
+    {
+      "runId": 884585,
+      "definitionId": 2976,
+      "pipelineName": "Contoso.Crews.Boarding - Renovate Bot",
+      "kind": "CI/CD",
+      "buildNumber": "20261025.1",
+      "commit": "d194a873c082c10cdc9e70c5c46526e805af7ad9",
+      "url": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=884585",
+      "later": true,
+      "pullRequest": false,
+      "stages": [
+        {
+          "key": "884585/__default",
+          "id": "__default",
+          "name": "__default",
+          "column": 0,
+          "environment": null,
+          "isEnvironment": false,
+          "state": "passed",
+          "startedAt": "2026-10-25T02:00:20.7066667+00:00",
+          "finishedAt": "2026-10-25T02:04:31.31+00:00",
+          "waitingSince": null,
+          "usualMinutes": 4,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        }
+      ],
+      "alsoIn": []
+    },
+    {
+      "runId": 885014,
+      "definitionId": 2976,
+      "pipelineName": "Contoso.Crews.Boarding - Renovate Bot",
+      "kind": "CI/CD",
+      "buildNumber": "20261026.1",
+      "commit": "d194a873c082c10cdc9e70c5c46526e805af7ad9",
+      "url": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_build/results?buildId=885014",
+      "later": true,
+      "pullRequest": false,
+      "stages": [
+        {
+          "key": "885014/__default",
+          "id": "__default",
+          "name": "__default",
+          "column": 0,
+          "environment": null,
+          "isEnvironment": false,
+          "state": "passed",
+          "startedAt": "2026-10-26T02:05:57.2433333+00:00",
+          "finishedAt": "2026-10-26T02:09:48.59+00:00",
+          "waitingSince": null,
+          "usualMinutes": 4,
+          "approvers": [],
+          "coveredBy": null,
+          "classification": null,
+          "reopened": false
+        }
+      ],
+      "alsoIn": []
+    }
+  ],
+  "followUps": []
+}

@@ -1,0 +1,127 @@
+{
+  "continuation_token": null,
+  "count": 9,
+  "value": [
+    {
+      "id": 2001,
+      "isDeleted": false,
+      "status": "active",
+      "threadContext": null,
+      "pullRequestThreadContext": null,
+      "comments": [
+        { "id": 1, "parentCommentId": 0, "commentType": "text", "content": "Overview remark", "publishedDate": "2026-10-10T09:00:00Z",
+          "author": { "displayName": "Person One", "uniqueName": "person.one@example.com", "descriptor": "aad.AAAA" } }
+      ]
+    },
+    {
+      "id": 2002,
+      "isDeleted": false,
+      "status": "wontFix",
+      "threadContext": {
+        "filePath": "/src/Bar.cs",
+        "leftFileStart": { "line": 20, "offset": 1 },
+        "leftFileEnd": { "line": 22, "offset": 4 },
+        "rightFileStart": null,
+        "rightFileEnd": null
+      },
+      "pullRequestThreadContext": { "changeTrackingId": 1, "iterationContext": { "firstComparingIteration": 2, "secondComparingIteration": 2 } },
+      "comments": [
+        { "id": 1, "parentCommentId": 0, "commentType": "text", "content": "Left side comment", "publishedDate": "2026-10-10T09:01:00Z",
+          "author": { "displayName": "Person Two", "uniqueName": "person.two@example.com", "descriptor": "aad.BBBB" } }
+      ]
+    },
+    {
+      "id": 2003,
+      "isDeleted": false,
+      "status": "byDesign",
+      "threadContext": {
+        "filePath": "/src/Baz.cs",
+        "leftFileStart": { "line": 7, "offset": 1 },
+        "leftFileEnd": null
+      },
+      "pullRequestThreadContext": { "changeTrackingId": 2, "iterationContext": { "firstComparingIteration": 1, "secondComparingIteration": 3 } },
+      "comments": [
+        { "id": 1, "parentCommentId": 0, "commentType": "text", "content": "Left side of an iteration to iteration diff", "publishedDate": "2026-10-10T09:02:00Z",
+          "author": { "displayName": "renovate[bot]", "uniqueName": "renovate@example.com", "descriptor": "aad.CCCC" } }
+      ]
+    },
+    {
+      "id": 2004,
+      "isDeleted": false,
+      "status": "pending",
+      "threadContext": { "filePath": "/docs/Readme.md" },
+      "pullRequestThreadContext": null,
+      "comments": [
+        { "id": 1, "parentCommentId": 0, "commentType": "text", "content": "File level comment", "publishedDate": "2026-10-10T09:03:00Z",
+          "author": { "displayName": "Person One", "uniqueName": "person.one@example.com", "descriptor": "aad.AAAA" } }
+      ]
+    },
+    {
+      "id": 2005,
+      "isDeleted": true,
+      "status": "active",
+      "threadContext": null,
+      "comments": [
+        { "id": 1, "parentCommentId": 0, "commentType": "text", "content": "Deleted thread", "publishedDate": "2026-10-10T09:04:00Z",
+          "author": { "displayName": "Person One", "uniqueName": "person.one@example.com", "descriptor": "aad.AAAA" } }
+      ]
+    },
+    {
+      "id": 2006,
+      "isDeleted": false,
+      "status": "closed",
+      "threadContext": {
+        "filePath": "/test/Foo.cs",
+        "rightFileStart": { "line": 108, "offset": 1 },
+        "rightFileEnd": null
+      },
+      "pullRequestThreadContext": { "changeTrackingId": 3, "iterationContext": { "firstComparingIteration": 3, "secondComparingIteration": 3 } },
+      "comments": [
+        { "id": 3, "parentCommentId": 1, "commentType": "text", "content": "Third, published first", "publishedDate": "2026-10-10T09:05:00Z",
+          "author": { "displayName": "Person Two", "uniqueName": "person.two@example.com", "descriptor": "aad.BBBB" } },
+        { "id": 1, "parentCommentId": 0, "commentType": "text", "content": "First", "publishedDate": "2026-10-10T09:06:00Z",
+          "author": { "displayName": "Person One", "uniqueName": "person.one@example.com", "descriptor": "aad.AAAA" } },
+        { "id": 2, "parentCommentId": 1, "commentType": "text", "content": "", "isDeleted": true, "publishedDate": "2026-10-10T09:07:00Z",
+          "author": { "displayName": "Person Two", "uniqueName": "person.two@example.com", "descriptor": "aad.BBBB" } }
+      ]
+    },
+    {
+      "id": 2007,
+      "isDeleted": false,
+      "threadContext": null,
+      "comments": [
+        { "id": 1, "parentCommentId": 0, "commentType": "text", "content": "Only deleted text", "isDeleted": true, "publishedDate": "2026-10-10T09:08:00Z",
+          "author": { "displayName": "Person One", "uniqueName": "person.one@example.com", "descriptor": "aad.AAAA" } },
+        { "id": 2, "parentCommentId": 0, "commentType": "system", "content": "Person One voted 10", "publishedDate": "2026-10-10T09:09:00Z",
+          "author": { "displayName": "Person One", "uniqueName": "person.one@example.com", "descriptor": "aad.AAAA" } }
+      ]
+    },
+    {
+      "id": 2008,
+      "isDeleted": false,
+      "status": "somethingNew",
+      "threadContext": null,
+      "comments": [
+        { "id": 1, "parentCommentId": 0, "commentType": "codeChange", "content": "Suggested change", "publishedDate": "2026-10-10T09:10:00Z",
+          "author": { "displayName": "Person One", "uniqueName": "person.one@example.com", "descriptor": "aad.AAAA" } },
+        { "id": 2, "parentCommentId": 0, "commentType": "text", "content": "Status Azure DevOps added later", "publishedDate": "2026-10-10T09:11:00Z",
+          "author": { "displayName": "Person One", "uniqueName": "person.one@example.com", "descriptor": "aad.AAAA" } }
+      ]
+    },
+    {
+      "id": 2009,
+      "isDeleted": false,
+      "status": "fixed",
+      "threadContext": {
+        "filePath": "/src/Gone.cs",
+        "rightFileStart": { "line": 5, "offset": 1 },
+        "rightFileEnd": { "line": 9, "offset": 1 }
+      },
+      "pullRequestThreadContext": { "changeTrackingId": 4, "iterationContext": { "firstComparingIteration": 99, "secondComparingIteration": 99 } },
+      "comments": [
+        { "id": 1, "parentCommentId": 0, "commentType": "text", "content": "Iteration not in the list", "publishedDate": "2026-10-10T09:12:00Z",
+          "author": { "displayName": "Person One", "uniqueName": "person.one@example.com", "descriptor": "aad.AAAA" } }
+      ]
+    }
+  ]
+}

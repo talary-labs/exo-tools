@@ -1,0 +1,3349 @@
+{
+  "continuation_token": null,
+  "count": 31,
+  "value": [
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010661"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010661/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010661"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "system",
+          "content": "Policy status has been updated",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-08T18:00:31.563Z",
+          "lastUpdatedDate": "2026-10-08T18:00:31.563Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-08T18:00:31.563Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1010661,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/vssgp.Uy0xLTktMTU1MTM3NDI0NS0yNDg2NzQzMjkyLTIwNzc3ODIwOTQtMjkyNDMyMDY1Ni0zODgzOTA2Njk1LTEtMzkxODAyMTIzMi05NDc0NTA2OTAtMjQ3OTM4NTAzOC0xMzQ0MTExNTUy"
+            }
+          },
+          "descriptor": "vssgp.Uy0xLTktMTU1MTM3NDI0NS0yNDg2NzQzMjkyLTIwNzc3ODIwOTQtMjkyNDMyMDY1Ni0zODgzOTA2Njk1LTEtMzkxODAyMTIzMi05NDc0NTA2OTAtMjQ3OTM4NTAzOC0xMzQ0MTExNTUy",
+          "displayName": "[Contoso Engineering]\\Team - PRs",
+          "id": "9255baae-6a47-48a5-9b50-ca7964d6d1bf",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/vssgp.Uy0xLTktMTU1MTM3NDI0NS0yNDg2NzQzMjkyLTIwNzc3ODIwOTQtMjkyNDMyMDY1Ni0zODgzOTA2Njk1LTEtMzkxODAyMTIzMi05NDc0NTA2OTAtMjQ3OTM4NTAzOC0xMzQ0MTExNTUy",
+          "isContainer": true,
+          "uniqueName": "vstfs:///Classification/TeamProject/11111111-1111-4111-8111-111111111111\\Team - PRs",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/9255baae-6a47-48a5-9b50-ca7964d6d1bf"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-08T18:00:31.563Z",
+      "properties": {
+        "CodeReviewPolicyType": {
+          "$type": "System.String",
+          "$value": "fd2167ab-b0be-447a-8ec8-39368250530e"
+        },
+        "CodeReviewRequiredReviewerExamplePathThatTriggered": {
+          "$type": "System.String",
+          "$value": ""
+        },
+        "CodeReviewRequiredReviewerExampleReviewerIdentities": {
+          "$type": "System.String",
+          "$value": "[\"1\"]"
+        },
+        "CodeReviewRequiredReviewerIsRequired": {
+          "$type": "System.String",
+          "$value": "True"
+        },
+        "CodeReviewRequiredReviewerNumFilesThatTriggered": {
+          "$type": "System.Int32",
+          "$value": 0
+        },
+        "CodeReviewRequiredReviewerNumReviewers": {
+          "$type": "System.Int32",
+          "$value": 0
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "PolicyStatusUpdate"
+        }
+      },
+      "publishedDate": "2026-10-08T18:00:31.563Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010665"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010665/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010665"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw"
+              }
+            },
+            "descriptor": "svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "displayName": "Project Collection Build Service (contoso)",
+            "id": "1922a70a-f300-4c99-a659-710788aeb5c3",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/1922a70a-f300-4c99-a659-710788aeb5c3"
+          },
+          "commentType": "text",
+          "content": "Sample review text 1.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:45:54.86Z",
+          "lastUpdatedDate": "2026-10-12T14:45:54.86Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-08T18:07:07.913Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010665/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010665"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 2.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-09T07:12:35.013Z",
+          "lastUpdatedDate": "2026-10-09T07:12:35.013Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-09T07:12:35.013Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010665/comments/3"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010665"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 3.",
+          "id": 3,
+          "lastContentUpdatedDate": "2026-10-09T07:53:07.653Z",
+          "lastUpdatedDate": "2026-10-09T07:53:07.653Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-09T07:53:07.653Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1010665,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T14:45:54.86Z",
+      "properties": null,
+      "publishedDate": "2026-10-08T18:07:07.913Z",
+      "pullRequestThreadContext": null,
+      "status": "fixed",
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010666"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010666/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010666"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw"
+              }
+            },
+            "descriptor": "svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "displayName": "Project Collection Build Service (contoso)",
+            "id": "1922a70a-f300-4c99-a659-710788aeb5c3",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/1922a70a-f300-4c99-a659-710788aeb5c3"
+          },
+          "commentType": "text",
+          "content": "Sample review text 4.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-08T18:07:10.527Z",
+          "lastUpdatedDate": "2026-10-08T18:07:10.527Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-08T18:07:10.527Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010666/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010666"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 5.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-08T18:10:32.123Z",
+          "lastUpdatedDate": "2026-10-08T18:10:32.123Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-08T18:10:32.123Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1010666,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-08T18:10:34.157Z",
+      "properties": {
+        "Microsoft.TeamFoundation.Discussion.UniqueID": {
+          "$type": "System.String",
+          "$value": "86e9fe0dc61b46788dfd3a5b55249923"
+        }
+      },
+      "publishedDate": "2026-10-08T18:07:10.527Z",
+      "pullRequestThreadContext": {
+        "changeTrackingId": 23,
+        "iterationContext": {
+          "firstComparingIteration": 1,
+          "secondComparingIteration": 1
+        }
+      },
+      "status": "fixed",
+      "threadContext": {
+        "filePath": "/src/Contoso.Cargo.Inspection.Domain/CargoApplicationAggregate.cs",
+        "rightFileEnd": {
+          "line": 314,
+          "offset": 1
+        },
+        "rightFileStart": {
+          "line": 314,
+          "offset": 1
+        }
+      }
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010667"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010667/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010667"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw"
+              }
+            },
+            "descriptor": "svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "displayName": "Project Collection Build Service (contoso)",
+            "id": "1922a70a-f300-4c99-a659-710788aeb5c3",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/1922a70a-f300-4c99-a659-710788aeb5c3"
+          },
+          "commentType": "text",
+          "content": "Sample review text 6.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-08T18:07:11.07Z",
+          "lastUpdatedDate": "2026-10-08T18:07:11.07Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-08T18:07:11.07Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010667/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010667"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 7.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-08T18:10:36.197Z",
+          "lastUpdatedDate": "2026-10-08T18:10:36.197Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-08T18:10:36.197Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010667/comments/3"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010667"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 8.",
+          "id": 3,
+          "lastContentUpdatedDate": "2026-10-09T07:26:22.43Z",
+          "lastUpdatedDate": "2026-10-09T07:26:22.43Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-09T07:26:22.43Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1010667,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-09T07:26:24.457Z",
+      "properties": {
+        "Microsoft.TeamFoundation.Discussion.UniqueID": {
+          "$type": "System.String",
+          "$value": "d411e4d41307494c8c7f06da4d175921"
+        }
+      },
+      "publishedDate": "2026-10-08T18:07:11.07Z",
+      "pullRequestThreadContext": {
+        "changeTrackingId": 23,
+        "iterationContext": {
+          "firstComparingIteration": 1,
+          "secondComparingIteration": 1
+        }
+      },
+      "status": "closed",
+      "threadContext": {
+        "filePath": "/src/Contoso.Cargo.Inspection.Domain/CargoApplicationAggregate.cs",
+        "rightFileEnd": {
+          "line": 326,
+          "offset": 1
+        },
+        "rightFileStart": {
+          "line": 326,
+          "offset": 1
+        }
+      }
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010668"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010668/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010668"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw"
+              }
+            },
+            "descriptor": "svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "displayName": "Project Collection Build Service (contoso)",
+            "id": "1922a70a-f300-4c99-a659-710788aeb5c3",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/1922a70a-f300-4c99-a659-710788aeb5c3"
+          },
+          "commentType": "text",
+          "content": "Sample review text 9.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-08T18:07:11.58Z",
+          "lastUpdatedDate": "2026-10-08T18:07:11.58Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-08T18:07:11.58Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010668/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010668"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 10.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-09T07:12:37.053Z",
+          "lastUpdatedDate": "2026-10-09T07:12:37.053Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-09T07:12:37.053Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1010668,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T13:04:52.077Z",
+      "properties": {
+        "Microsoft.TeamFoundation.Discussion.UniqueID": {
+          "$type": "System.String",
+          "$value": "538971c101644708887c9c3b151d79ec"
+        }
+      },
+      "publishedDate": "2026-10-08T18:07:11.58Z",
+      "pullRequestThreadContext": {
+        "changeTrackingId": 2,
+        "iterationContext": {
+          "firstComparingIteration": 1,
+          "secondComparingIteration": 1
+        }
+      },
+      "status": "fixed",
+      "threadContext": {
+        "filePath": "/src/Contoso.Cargo.Inspection.AsbSubscriber/Configuration/RenamedEventTypeMap.cs",
+        "rightFileEnd": {
+          "line": 25,
+          "offset": 1
+        },
+        "rightFileStart": {
+          "line": 25,
+          "offset": 1
+        }
+      }
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010669"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010669/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010669"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw"
+              }
+            },
+            "descriptor": "svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "displayName": "Project Collection Build Service (contoso)",
+            "id": "1922a70a-f300-4c99-a659-710788aeb5c3",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/1922a70a-f300-4c99-a659-710788aeb5c3"
+          },
+          "commentType": "text",
+          "content": "Sample review text 11.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-08T18:07:12.097Z",
+          "lastUpdatedDate": "2026-10-08T18:07:12.097Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-08T18:07:12.097Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010669/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010669"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 12.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-09T07:12:38.87Z",
+          "lastUpdatedDate": "2026-10-09T07:12:38.87Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-09T07:12:38.87Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1010669,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T13:04:37.53Z",
+      "properties": {
+        "Microsoft.TeamFoundation.Discussion.UniqueID": {
+          "$type": "System.String",
+          "$value": "066e81c7e2ce4a86a5e268bd9f573597"
+        }
+      },
+      "publishedDate": "2026-10-08T18:07:12.097Z",
+      "pullRequestThreadContext": {
+        "changeTrackingId": 23,
+        "iterationContext": {
+          "firstComparingIteration": 1,
+          "secondComparingIteration": 1
+        }
+      },
+      "status": "fixed",
+      "threadContext": {
+        "filePath": "/src/Contoso.Cargo.Inspection.Domain/CargoApplicationAggregate.cs",
+        "rightFileEnd": {
+          "line": 329,
+          "offset": 1
+        },
+        "rightFileStart": {
+          "line": 329,
+          "offset": 1
+        }
+      }
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010670"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010670/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010670"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw"
+              }
+            },
+            "descriptor": "svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "displayName": "Project Collection Build Service (contoso)",
+            "id": "1922a70a-f300-4c99-a659-710788aeb5c3",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/1922a70a-f300-4c99-a659-710788aeb5c3"
+          },
+          "commentType": "text",
+          "content": "🟡 **Important** Sample review text 13.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-08T18:07:12.607Z",
+          "lastUpdatedDate": "2026-10-08T18:07:12.607Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-08T18:07:12.607Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010670/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010670"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 14.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-09T07:12:40.847Z",
+          "lastUpdatedDate": "2026-10-09T07:12:40.847Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-09T07:12:40.847Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010670/comments/3"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010670"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw"
+              }
+            },
+            "descriptor": "svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "displayName": "Project Collection Build Service (contoso)",
+            "id": "1922a70a-f300-4c99-a659-710788aeb5c3",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/1922a70a-f300-4c99-a659-710788aeb5c3"
+          },
+          "commentType": "text",
+          "content": "Sample review text 15.",
+          "id": 3,
+          "lastContentUpdatedDate": "2026-10-09T07:27:48.53Z",
+          "lastUpdatedDate": "2026-10-09T07:27:48.53Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-09T07:27:48.53Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1010670,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-09T07:27:48.53Z",
+      "properties": {
+        "Microsoft.TeamFoundation.Discussion.UniqueID": {
+          "$type": "System.String",
+          "$value": "b59290d50a5a4a90bca4ef5117a5b5a9"
+        }
+      },
+      "publishedDate": "2026-10-08T18:07:12.607Z",
+      "pullRequestThreadContext": {
+        "changeTrackingId": 13,
+        "iterationContext": {
+          "firstComparingIteration": 1,
+          "secondComparingIteration": 1
+        }
+      },
+      "status": "closed",
+      "threadContext": {
+        "filePath": "/src/Contoso.Cargo.Inspection.Bicep/main.bicep",
+        "rightFileEnd": {
+          "line": 123,
+          "offset": 1
+        },
+        "rightFileStart": {
+          "line": 123,
+          "offset": 1
+        }
+      }
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010671"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010671/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010671"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw"
+              }
+            },
+            "descriptor": "svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "displayName": "Project Collection Build Service (contoso)",
+            "id": "1922a70a-f300-4c99-a659-710788aeb5c3",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/1922a70a-f300-4c99-a659-710788aeb5c3"
+          },
+          "commentType": "text",
+          "content": "Sample review text 16.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-08T18:07:13.107Z",
+          "lastUpdatedDate": "2026-10-08T18:07:13.107Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-08T18:07:13.107Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010671/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010671"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 17.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-09T07:12:42.627Z",
+          "lastUpdatedDate": "2026-10-09T07:12:42.627Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-09T07:12:42.627Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010671/comments/3"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010671"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw"
+              }
+            },
+            "descriptor": "svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "displayName": "Project Collection Build Service (contoso)",
+            "id": "1922a70a-f300-4c99-a659-710788aeb5c3",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/1922a70a-f300-4c99-a659-710788aeb5c3"
+          },
+          "commentType": "text",
+          "content": "Sample review text 18.",
+          "id": 3,
+          "lastContentUpdatedDate": "2026-10-09T07:27:49.453Z",
+          "lastUpdatedDate": "2026-10-09T07:27:49.453Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-09T07:27:49.453Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1010671,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-09T07:27:49.453Z",
+      "properties": {
+        "Microsoft.TeamFoundation.Discussion.UniqueID": {
+          "$type": "System.String",
+          "$value": "59c03aed635c4aad9f4c1de7db51ad28"
+        }
+      },
+      "publishedDate": "2026-10-08T18:07:13.107Z",
+      "pullRequestThreadContext": {
+        "changeTrackingId": 3,
+        "iterationContext": {
+          "firstComparingIteration": 1,
+          "secondComparingIteration": 1
+        }
+      },
+      "status": "closed",
+      "threadContext": {
+        "filePath": "/src/Contoso.Cargo.Inspection.AsbSubscriber/Features/Dispatcher/DomainToApplicationEventBatchMapper.cs",
+        "rightFileEnd": {
+          "line": 67,
+          "offset": 1
+        },
+        "rightFileStart": {
+          "line": 67,
+          "offset": 1
+        }
+      }
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010672"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010672/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010672"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw"
+              }
+            },
+            "descriptor": "svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "displayName": "Project Collection Build Service (contoso)",
+            "id": "1922a70a-f300-4c99-a659-710788aeb5c3",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/svc.ZGQ2YjM2OGItOTJjZC00ZWZlLWFkMGMtNWFjMWM2YjQwNzEwOkJ1aWxkOjMwYjRiOGZhLTZjNjMtNGJlNy05YTIxLTNmM2U3MWI0OTk5Nw",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/1922a70a-f300-4c99-a659-710788aeb5c3"
+          },
+          "commentType": "text",
+          "content": "Sample review text 19.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-08T18:07:13.62Z",
+          "lastUpdatedDate": "2026-10-08T18:07:13.62Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-08T18:07:13.62Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010672/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010672"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 20.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-08T18:10:40.343Z",
+          "lastUpdatedDate": "2026-10-08T18:10:40.343Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-08T18:10:40.343Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1010672,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-08T18:10:42.157Z",
+      "properties": {
+        "Microsoft.TeamFoundation.Discussion.UniqueID": {
+          "$type": "System.String",
+          "$value": "a19bb9318b5747b3bfeb42a66aea3f40"
+        }
+      },
+      "publishedDate": "2026-10-08T18:07:13.62Z",
+      "pullRequestThreadContext": {
+        "changeTrackingId": 1,
+        "iterationContext": {
+          "firstComparingIteration": 1,
+          "secondComparingIteration": 1
+        }
+      },
+      "status": "fixed",
+      "threadContext": {
+        "filePath": "/src/Contoso.Cargo.Inspection.AsbSubscriber/Configuration/HostApplicationBuilderExtensions.cs",
+        "rightFileEnd": {
+          "line": 96,
+          "offset": 1
+        },
+        "rightFileStart": {
+          "line": 96,
+          "offset": 1
+        }
+      }
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010675"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010675/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1010675"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-08T18:10:17.77Z",
+          "lastUpdatedDate": "2026-10-08T18:10:17.77Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-08T18:10:17.77Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1010675,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-08T18:10:17.77Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "0ae47dce0c5a9469b82220441cc8ffa76b071095"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "0ae47dce0c5a9469b82220441cc8ffa76b071095"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-08T18:10:17.77Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011053"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011053/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011053"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-09T07:12:18.637Z",
+          "lastUpdatedDate": "2026-10-09T07:12:18.637Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-09T07:12:18.637Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1011053,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-09T07:12:18.637Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "48d634577b99f96de5fd940d70f70871aa7a8d61"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "48d634577b99f96de5fd940d70f70871aa7a8d61"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-09T07:12:18.637Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011075"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011075/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011075"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-09T07:26:02.15Z",
+          "lastUpdatedDate": "2026-10-09T07:26:02.15Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-09T07:26:02.15Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1011075,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-09T07:26:02.15Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "93f8b57a2b095d388b2eaa1befcb171d7d40d5bc"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "93f8b57a2b095d388b2eaa1befcb171d7d40d5bc"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-09T07:26:02.15Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011118"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011118/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011118"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-09T07:49:18.97Z",
+          "lastUpdatedDate": "2026-10-09T07:49:18.97Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-09T07:49:18.97Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1011118,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-09T07:49:18.97Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "804cc52fdd4c7a2511b5ffc098ac01663f398cd9"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "804cc52fdd4c7a2511b5ffc098ac01663f398cd9"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-09T07:49:18.97Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011755"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011755/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011755"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-09T11:03:59.497Z",
+          "lastUpdatedDate": "2026-10-09T11:03:59.497Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-09T11:03:59.497Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1011755,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-09T11:03:59.497Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "aec81eafaed4caf619d8757fe85cdfc917568f20"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "aec81eafaed4caf619d8757fe85cdfc917568f20"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-09T11:03:59.497Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011853"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011853/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011853"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-09T11:14:57.99Z",
+          "lastUpdatedDate": "2026-10-09T11:14:57.99Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-09T11:14:57.99Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1011853,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-09T11:14:57.99Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "015cf93805b248367577d59dbda988f2345d1ee5"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "015cf93805b248367577d59dbda988f2345d1ee5"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-09T11:14:57.99Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011862"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011862/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011862"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-09T11:17:49.19Z",
+          "lastUpdatedDate": "2026-10-09T11:17:49.19Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-09T11:17:49.19Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1011862,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-09T11:17:49.19Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "7dda42997c0905cb66c4a8ba3b39532b02a3b651"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "7dda42997c0905cb66c4a8ba3b39532b02a3b651"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-09T11:17:49.19Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011929"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011929/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1011929"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-09T11:36:12.813Z",
+          "lastUpdatedDate": "2026-10-09T11:36:12.813Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-09T11:36:12.813Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1011929,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-09T11:36:12.813Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "d40534b1b97d37504efc97281fe7ad88e7e812c5"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "d40534b1b97d37504efc97281fe7ad88e7e812c5"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-09T11:36:12.813Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1014965"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1014965/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1014965"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+              }
+            },
+            "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+            "displayName": "Alex Reviewer",
+            "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+            "imageUrl": "https://dev.azure.com/contoso/_api/_common/identityImage?id=5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+            "uniqueName": "person.two@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+          },
+          "commentType": "text",
+          "content": "Sample review text 21.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:01:05.367Z",
+          "lastUpdatedDate": "2026-10-12T14:01:05.367Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T14:01:05.367Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1014965/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1014965"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 22.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-12T14:27:53.72Z",
+          "lastUpdatedDate": "2026-10-12T16:07:41.957Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-12T14:27:53.72Z",
+          "usersLiked": [
+            {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+                }
+              },
+              "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+              "displayName": "Alex Reviewer",
+              "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+              "imageUrl": "https://dev.azure.com/contoso/_api/_common/identityImage?id=5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+              "uniqueName": "person.two@example.com",
+              "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+            }
+          ]
+        }
+      ],
+      "id": 1014965,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T16:07:42.55Z",
+      "properties": {
+        "Microsoft.TeamFoundation.Discussion.SupportsMarkdown": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "Microsoft.TeamFoundation.Discussion.UniqueID": {
+          "$type": "System.String",
+          "$value": "f7fbf122-0510-4cab-8323-c498e8967e69"
+        }
+      },
+      "publishedDate": "2026-10-12T14:01:05.367Z",
+      "pullRequestThreadContext": {
+        "changeTrackingId": 3,
+        "iterationContext": {
+          "firstComparingIteration": 9,
+          "secondComparingIteration": 9
+        }
+      },
+      "status": "fixed",
+      "threadContext": {
+        "filePath": "/src/Contoso.Cargo.Inspection.AsbSubscriber/Features/Dispatcher/DomainToApplicationEventBatchMapper.cs",
+        "rightFileEnd": {
+          "line": 61,
+          "offset": 83
+        },
+        "rightFileStart": {
+          "line": 61,
+          "offset": 70
+        }
+      }
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015017"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015017/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015017"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+              }
+            },
+            "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+            "displayName": "Alex Reviewer",
+            "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+            "imageUrl": "https://dev.azure.com/contoso/_api/_common/identityImage?id=5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+            "uniqueName": "person.two@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+          },
+          "commentType": "text",
+          "content": "Sample review text 23.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:15:14.67Z",
+          "lastUpdatedDate": "2026-10-12T14:15:14.67Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T14:15:14.67Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015017/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015017"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 24.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-12T14:23:18.337Z",
+          "lastUpdatedDate": "2026-10-12T16:07:34.37Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-12T14:23:18.337Z",
+          "usersLiked": [
+            {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+                }
+              },
+              "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+              "displayName": "Alex Reviewer",
+              "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+              "imageUrl": "https://dev.azure.com/contoso/_api/_common/identityImage?id=5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+              "uniqueName": "person.two@example.com",
+              "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+            }
+          ]
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015017/comments/3"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015017"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 25.",
+          "id": 3,
+          "lastContentUpdatedDate": "2026-10-12T14:25:45.217Z",
+          "lastUpdatedDate": "2026-10-12T14:25:45.217Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-12T14:25:45.217Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015017,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T16:07:35.243Z",
+      "properties": {
+        "Microsoft.TeamFoundation.Discussion.SupportsMarkdown": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "Microsoft.TeamFoundation.Discussion.UniqueID": {
+          "$type": "System.String",
+          "$value": "9b765643-225e-415e-bb51-11a1a11d2466"
+        }
+      },
+      "publishedDate": "2026-10-12T14:15:14.67Z",
+      "pullRequestThreadContext": {
+        "changeTrackingId": 9,
+        "iterationContext": {
+          "firstComparingIteration": 9,
+          "secondComparingIteration": 9
+        }
+      },
+      "status": "fixed",
+      "threadContext": {
+        "filePath": "/src/Contoso.Cargo.Inspection.AsbSubscriber/CargoApplications/ProcessApprovalRequest/LaunchOfferV3Builder.cs",
+        "rightFileEnd": {
+          "line": 116,
+          "offset": 51
+        },
+        "rightFileStart": {
+          "line": 116,
+          "offset": 43
+        }
+      }
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015062"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015062/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015062"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:25:43.417Z",
+          "lastUpdatedDate": "2026-10-12T14:25:43.417Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T14:25:43.417Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015062,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T14:25:43.417Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "0aaf061804d9067168784983323e6f9336a2045d"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "0aaf061804d9067168784983323e6f9336a2045d"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-12T14:25:43.417Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015063"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015063/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015063"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+              }
+            },
+            "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+            "displayName": "Alex Reviewer",
+            "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+            "imageUrl": "https://dev.azure.com/contoso/_api/_common/identityImage?id=5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+            "uniqueName": "person.two@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+          },
+          "commentType": "text",
+          "content": "Sample review text 26.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:25:51.29Z",
+          "lastUpdatedDate": "2026-10-12T14:25:51.29Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T14:25:51.29Z",
+          "usersLiked": []
+        },
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015063/comments/2"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015063"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "text",
+          "content": "Sample review text 27.",
+          "id": 2,
+          "lastContentUpdatedDate": "2026-10-12T14:43:18.573Z",
+          "lastUpdatedDate": "2026-10-12T16:07:20.123Z",
+          "parentCommentId": 1,
+          "publishedDate": "2026-10-12T14:43:18.573Z",
+          "usersLiked": [
+            {
+              "_links": {
+                "avatar": {
+                  "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+                }
+              },
+              "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+              "displayName": "Alex Reviewer",
+              "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+              "imageUrl": "https://dev.azure.com/contoso/_api/_common/identityImage?id=5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+              "uniqueName": "person.two@example.com",
+              "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+            }
+          ]
+        }
+      ],
+      "id": 1015063,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T16:07:20.913Z",
+      "properties": {
+        "Microsoft.TeamFoundation.Discussion.SupportsMarkdown": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "Microsoft.TeamFoundation.Discussion.UniqueID": {
+          "$type": "System.String",
+          "$value": "9577ae2f-65f9-477d-8cec-0cdc8c21e344"
+        }
+      },
+      "publishedDate": "2026-10-12T14:25:51.29Z",
+      "pullRequestThreadContext": {
+        "changeTrackingId": 11,
+        "iterationContext": {
+          "firstComparingIteration": 9,
+          "secondComparingIteration": 9
+        }
+      },
+      "status": "fixed",
+      "threadContext": {
+        "filePath": "/src/Contoso.Cargo.Inspection.AsbSubscriber/CargoApplications/PublishApproval/HandleInspectionDecisionApproved.cs",
+        "rightFileEnd": {
+          "line": 49,
+          "offset": 10
+        },
+        "rightFileStart": {
+          "line": 35,
+          "offset": 9
+        }
+      }
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015065"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015065/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015065"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:27:52.137Z",
+          "lastUpdatedDate": "2026-10-12T14:27:52.137Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T14:27:52.137Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015065,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T14:27:52.137Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "49c5695c14373ec5f6dd8ac527c59c63bc1cf108"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "49c5695c14373ec5f6dd8ac527c59c63bc1cf108"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-12T14:27:52.137Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015067"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015067/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015067"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:28:35.183Z",
+          "lastUpdatedDate": "2026-10-12T14:28:35.183Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T14:28:35.183Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015067,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T14:28:35.183Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "77f4913256fd91730a3deef99b3410ac20413672"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "77f4913256fd91730a3deef99b3410ac20413672"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-12T14:28:35.183Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015085"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015085/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015085"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "Sample review text 28.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:32:23.897Z",
+          "lastUpdatedDate": "2026-10-12T14:32:23.897Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T14:32:23.897Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015085,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+            }
+          },
+          "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+          "displayName": "Alex Reviewer",
+          "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+          "uniqueName": "person.two@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T14:32:23.897Z",
+      "properties": {
+        "CodeReviewReviewersUpdatedAddedBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewReviewersUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewReviewersUpdatedNumAdded": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewReviewersUpdatedNumChanged": {
+          "$type": "System.Int32",
+          "$value": 0
+        },
+        "CodeReviewReviewersUpdatedNumDeclined": {
+          "$type": "System.Int32",
+          "$value": 0
+        },
+        "CodeReviewReviewersUpdatedNumRemoved": {
+          "$type": "System.Int32",
+          "$value": 0
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "ReviewersUpdate"
+        }
+      },
+      "publishedDate": "2026-10-12T14:32:23.897Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015086"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015086/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015086"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+              }
+            },
+            "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+            "displayName": "Alex Reviewer",
+            "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+            "imageUrl": "https://dev.azure.com/contoso/_api/_common/identityImage?id=5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+            "uniqueName": "person.two@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+          },
+          "commentType": "system",
+          "content": "Alex Reviewer voted 5",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:32:23.923Z",
+          "lastUpdatedDate": "2026-10-12T14:32:23.923Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T14:32:23.923Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015086,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+            }
+          },
+          "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+          "displayName": "Alex Reviewer",
+          "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+          "uniqueName": "person.two@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T14:32:23.923Z",
+      "properties": {
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "VoteUpdate"
+        },
+        "CodeReviewVoteResult": {
+          "$type": "System.String",
+          "$value": "5"
+        },
+        "CodeReviewVotedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewVotedByInitiatorBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        }
+      },
+      "publishedDate": "2026-10-12T14:32:23.923Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015133"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015133/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015133"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "The reference refs/heads/253147-launch-terms-design was updated.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:42:52.497Z",
+          "lastUpdatedDate": "2026-10-12T14:42:52.497Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T14:42:52.497Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015133,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T14:42:52.497Z",
+      "properties": {
+        "CodeReviewRefName": {
+          "$type": "System.String",
+          "$value": "refs/heads/253147-launch-terms-design"
+        },
+        "CodeReviewRefNewCommits": {
+          "$type": "System.String",
+          "$value": "099c6f01b6237999c78e175c63669daf355fcd24"
+        },
+        "CodeReviewRefNewCommitsCount": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewRefNewHeadCommit": {
+          "$type": "System.String",
+          "$value": "099c6f01b6237999c78e175c63669daf355fcd24"
+        },
+        "CodeReviewRefUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "RefUpdate"
+        }
+      },
+      "publishedDate": "2026-10-12T14:42:52.497Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015134"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015134/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015134"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA"
+              }
+            },
+            "descriptor": "s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "displayName": "Microsoft.VisualStudio.Services.TFS",
+            "id": "00000002-0000-8888-8000-000000000000",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/s2s.MDAwMDAwMDItMDAwMC04ODg4LTgwMDAtMDAwMDAwMDAwMDAwQDJjODk1OTA4LTA0ZTAtNDk1Mi04OWZkLTU0YjAwNDZkNjI4OA",
+            "uniqueName": "",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/00000002-0000-8888-8000-000000000000"
+          },
+          "commentType": "system",
+          "content": "Sample review text 29.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T14:42:52.73Z",
+          "lastUpdatedDate": "2026-10-12T14:42:52.73Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T14:42:52.73Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015134,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+            }
+          },
+          "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+          "displayName": "Alex Reviewer",
+          "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+          "uniqueName": "person.two@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T14:42:52.73Z",
+      "properties": {
+        "CodeReviewResetMultipleVotesExampleVoterIdentities": {
+          "$type": "System.String",
+          "$value": "[\"1\"]"
+        },
+        "CodeReviewResetMultipleVotesNumVoters": {
+          "$type": "System.Int32",
+          "$value": 1
+        },
+        "CodeReviewResetMultipleVotesReason": {
+          "$type": "System.String",
+          "$value": "Changes pushed to source branch"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "ResetMultipleVotes"
+        }
+      },
+      "publishedDate": "2026-10-12T14:42:52.73Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015479"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015479/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015479"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+              }
+            },
+            "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+            "displayName": "Alex Reviewer",
+            "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+            "imageUrl": "https://dev.azure.com/contoso/_api/_common/identityImage?id=5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+            "uniqueName": "person.two@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+          },
+          "commentType": "system",
+          "content": "Alex Reviewer voted 10",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T16:07:48.443Z",
+          "lastUpdatedDate": "2026-10-12T16:07:48.443Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T16:07:48.443Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015479,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw"
+            }
+          },
+          "descriptor": "aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+          "displayName": "Alex Reviewer",
+          "id": "5def6a5c-c095-66e4-a1c0-ad37a6612b40",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NWRlZjZhNWMtYzA5NS03NmU0LWExYzAtYWQzN2E2NjEyYjQw",
+          "uniqueName": "person.two@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/5def6a5c-c095-66e4-a1c0-ad37a6612b40"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T16:07:48.443Z",
+      "properties": {
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "VoteUpdate"
+        },
+        "CodeReviewVoteResult": {
+          "$type": "System.String",
+          "$value": "10"
+        },
+        "CodeReviewVotedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewVotedByInitiatorBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        }
+      },
+      "publishedDate": "2026-10-12T16:07:48.443Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015544"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015544/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015544"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "system",
+          "content": "Policy status has been updated",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T16:46:07.03Z",
+          "lastUpdatedDate": "2026-10-12T16:46:07.03Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T16:46:07.03Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015544,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T16:46:07.03Z",
+      "properties": {
+        "CodeReviewPolicyType": {
+          "$type": "System.String",
+          "$value": "40e92b44-2fe1-4dd6-b3d8-74a9c21d0c6e"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "PolicyStatusUpdate"
+        },
+        "LinkedWorkItems": {
+          "$type": "System.String",
+          "$value": "[253147]"
+        }
+      },
+      "publishedDate": "2026-10-12T16:46:07.03Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015545"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015545/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015545"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "system",
+          "content": "Policy status has been updated",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T16:46:07.063Z",
+          "lastUpdatedDate": "2026-10-12T16:46:07.063Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T16:46:07.063Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015545,
+      "identities": null,
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T16:46:07.063Z",
+      "properties": {
+        "CodeReviewPolicyType": {
+          "$type": "System.String",
+          "$value": "40e92b44-2fe1-4dd6-b3d8-74a9c21d0c6e"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "PolicyStatusUpdate"
+        },
+        "LinkedWorkItems": {
+          "$type": "System.String",
+          "$value": "[253147]"
+        }
+      },
+      "publishedDate": "2026-10-12T16:46:07.063Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    },
+    {
+      "_links": {
+        "repository": {
+          "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+        },
+        "self": {
+          "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015546"
+        }
+      },
+      "comments": [
+        {
+          "_links": {
+            "pullRequests": {
+              "href": "https://dev.azure.com/contoso/_apis/git/pullRequests/110096"
+            },
+            "repository": {
+              "href": "https://dev.azure.com/contoso/11111111-1111-4111-8111-111111111111/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11"
+            },
+            "self": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015546/comments/1"
+            },
+            "threads": {
+              "href": "https://dev.azure.com/contoso/_apis/git/repositories/0cff8855-aeec-4e4e-aa73-91b921edbe11/pullRequests/110096/threads/1015546"
+            }
+          },
+          "author": {
+            "_links": {
+              "avatar": {
+                "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+              }
+            },
+            "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "displayName": "Marc Talary",
+            "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+            "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+            "uniqueName": "person.one@example.com",
+            "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+          },
+          "commentType": "system",
+          "content": "Sample review text 30.",
+          "id": 1,
+          "lastContentUpdatedDate": "2026-10-12T16:46:07.207Z",
+          "lastUpdatedDate": "2026-10-12T16:46:07.207Z",
+          "parentCommentId": 0,
+          "publishedDate": "2026-10-12T16:46:07.207Z",
+          "usersLiked": []
+        }
+      ],
+      "id": 1015546,
+      "identities": {
+        "1": {
+          "_links": {
+            "avatar": {
+              "href": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh"
+            }
+          },
+          "descriptor": "aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "displayName": "Marc Talary",
+          "id": "4305c4ed-3ad4-6332-b81e-71e74889ed2a",
+          "imageUrl": "https://dev.azure.com/contoso/_apis/GraphProfile/MemberAvatars/aad.NDMwNWM0ZWQtM2FkNC03MzMyLWI4MWUtNzFlNzQ4ODllZDJh",
+          "uniqueName": "person.one@example.com",
+          "url": "https://spsprodeus21.vssps.visualstudio.com/Add6b368b-92cd-4efe-ad0c-5ac1c6b40710/_apis/Identities/4305c4ed-3ad4-6332-b81e-71e74889ed2a"
+        }
+      },
+      "isDeleted": false,
+      "lastUpdatedDate": "2026-10-12T16:46:07.207Z",
+      "properties": {
+        "BypassPolicy": {
+          "$type": "System.String",
+          "$value": "False"
+        },
+        "CodeReviewStatus": {
+          "$type": "System.String",
+          "$value": "Completed"
+        },
+        "CodeReviewStatusUpdateAssociatedCommit": {
+          "$type": "System.String",
+          "$value": "d85f4a879814bb9ae587d1e0951023d61669f890"
+        },
+        "CodeReviewStatusUpdatedByBadge": {
+          "$type": "System.String",
+          "$value": "1"
+        },
+        "CodeReviewThreadType": {
+          "$type": "System.String",
+          "$value": "StatusUpdate"
+        }
+      },
+      "publishedDate": "2026-10-12T16:46:07.207Z",
+      "pullRequestThreadContext": null,
+      "threadContext": null
+    }
+  ]
+}

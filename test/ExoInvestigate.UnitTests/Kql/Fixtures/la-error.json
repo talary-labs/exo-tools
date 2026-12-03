@@ -1,0 +1,1 @@
+{"error":{"message":"The request had some invalid properties","code":"BadArgumentError","correlationId":"703395dd-3cdc-4d5c-b52e-44bc243c4888","innererror":{"code":"SemanticError","message":"A semantic error occurred.","innererror":{"code":"SEM0100","message":"'where' operator: Failed to resolve column or scalar expression named 'NoSuchColumn'"}}}}
