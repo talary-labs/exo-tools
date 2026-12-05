@@ -36,8 +36,16 @@ dotnet test --project test/ExoRelease.UnitTests
 dotnet test --project test/ExoInvestigate.UnitTests
 ./build.ps1                                  # web tests and builds, unit tests, pack every tool into ./artifacts
 pwsh plugins/exo/skills/open/update-exo.ps1 -Source ./artifacts -StopRunning   # install the build as global tools
+pwsh plugins/exo/skills/open/update-exo.ps1                                     # install the newest GitHub release
 openspec validate --specs
 ```
+
+## How work is delivered
+
+- Work on a feature branch named `change/<name>`, then squash merge it into `main`. Pull requests are allowed, not
+  required.
+- The CI workflow (`.github/workflows/ci.yml`) runs `build.ps1` on every push to `main` and every pull request. On
+  `main` it also makes a GitHub release `v<version>` with the packages.
 
 ## Architecture rules
 

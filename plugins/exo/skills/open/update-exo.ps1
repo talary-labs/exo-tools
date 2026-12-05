@@ -1,5 +1,6 @@
 #!/usr/bin/env pwsh
-# Installs or updates the three Exo tools to the newest version in the package source.
+# Installs or updates the three Exo tools to the newest version in the package source, or in the newest GitHub
+# release when no source is given.
 # Windows locks a running tool's files, so running Exo tools stop the update unless -StopRunning stops them first.
 [CmdletBinding()]
 param(
@@ -11,10 +12,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-if (-not $Source) {
-    Write-Host 'Give -Source: the artifacts folder that ./build.ps1 writes, or set EXO_PACKAGE_SOURCE.' -ForegroundColor Yellow
-    exit 2
-}
+$repo = 'talary-labs/exo-tools'
 $tools = [ordered]@{
     exocode        = 'Talary.ExoCode'
     exorelease     = 'Talary.ExoRelease'
@@ -28,6 +26,33 @@ if ($running.Count -gt 0) {
         Write-Host "Running now: $named. Run again with -StopRunning to stop them, or close the Claude sessions that use them." -ForegroundColor Yellow
         exit 2
     }
+}
+
+$download = $null
+if (-not $Source) {
+    if (-not (Get-Command gh -ErrorAction SilentlyContinue)) {
+        Write-Host 'The GitHub CLI (gh) is not installed. Install it from https://cli.github.com and run gh auth login, or give -Source.' -ForegroundColor Yellow
+        exit 2
+    }
+    gh auth status --hostname github.com *> $null
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host 'The GitHub CLI is not logged in. Run gh auth login, or give -Source.' -ForegroundColor Yellow
+        exit 2
+    }
+
+    $download = Join-Path ([System.IO.Path]::GetTempPath()) "exo-release-$([guid]::NewGuid().ToString('N'))"
+    New-Item -ItemType Directory -Path $download | Out-Null
+    Write-Host "Downloading the newest release of $repo"
+    gh release download --repo $repo --pattern '*.nupkg' --dir $download
+    if ($LASTEXITCODE -ne 0) {
+        Remove-Item $download -Recurse -Force -ErrorAction SilentlyContinue
+        Write-Host "Could not download the newest release of $repo. Check that your GitHub account can read the repo." -ForegroundColor Red
+        exit 1
+    }
+    $Source = $download
+}
+
+if ($running.Count -gt 0) {
     Write-Host "Stopping $named."
     $running | Stop-Process -Force
     Start-Sleep -Seconds 1
@@ -77,6 +102,7 @@ foreach ($command in $tools.Keys) {
     if ($LASTEXITCODE -ne 0) { $failed += $command }
 }
 Remove-Item $config -ErrorAction SilentlyContinue
+if ($download) { Remove-Item $download -Recurse -Force -ErrorAction SilentlyContinue }
 
 if ($failed.Count -gt 0) {
     Write-Host "Could not install or update: $($failed -join ', ')." -ForegroundColor Red

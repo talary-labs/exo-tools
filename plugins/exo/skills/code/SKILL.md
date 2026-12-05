@@ -238,8 +238,9 @@ installed on this machine.
 
 1. Run `dotnet tool list --global` and look for `talary.exocode`.
 2. If it is missing, offer to install the Exo tools. Only with the developer's yes, run the `update-exo.ps1` script
-   beside the `open` skill with PowerShell (add `-StopRunning` if other Exo tools run). Then ask them to run
-   `/reload-plugins`.
+   beside the `open` skill with PowerShell (add `-StopRunning` if other Exo tools run). Without `-Source` or
+   `EXO_PACKAGE_SOURCE` it installs the newest GitHub release, which needs the GitHub CLI (`gh`) logged in; if the
+   script says `gh` is missing or not logged in, tell the developer that. Then ask them to run `/reload-plugins`.
 3. If it is installed, run `exocode doctor` in the repo and show the developer what it says. It checks git, the Azure
    CLI and its login, the repo and the Claude Code setup.
 

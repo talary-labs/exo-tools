@@ -27,8 +27,9 @@ thread can go on in the page or in this chat; it stays one conversation.
 ## Update Exo
 
 When the developer asks to update Exo, or a page says "Update available", run the update script that sits beside this
-skill, `update-exo.ps1`, with PowerShell and `-StopRunning`. When `EXO_PACKAGE_SOURCE` is not set, also pass `-Source`
-with the folder of built packages (the `artifacts` folder of the developer's exo-tools clone). It stops the Exo tools of every Claude session (Windows
+skill, `update-exo.ps1`, with PowerShell and `-StopRunning`. Without `-Source` or `EXO_PACKAGE_SOURCE` it installs the
+newest GitHub release with the GitHub CLI (`gh`, logged in). To install a local build instead, pass `-Source` with the
+`artifacts` folder of the developer's exo-tools clone. It stops the Exo tools of every Claude session (Windows
 locks a running tool), installs the newest version of all three and says to run `/reload-plugins`. Tell the developer
 to run `/reload-plugins` in each Claude session that uses Exo, this one included, and that until then the Exo tools in
 those sessions do not answer. Never run it while the developer is in the middle of a review, a watch or an

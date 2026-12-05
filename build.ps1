@@ -28,7 +28,7 @@ try {
     }
     # The plugin carries the tools' version, so a copied plugin updates when the tools do. Neither file counts towards
     # the version (version.json), so committing the stamp does not move it on.
-    $version = (dotnet msbuild (Join-Path $root 'src/Exo.Platform') -nologo -t:GetBuildVersion -getProperty:NuGetPackageVersion -p:SkipWebBuild=true | Select-Object -Last 1).Trim()
+    $version = (dotnet msbuild (Join-Path $root 'src/Exo.Platform') -nologo -restore -t:GetBuildVersion -getProperty:NuGetPackageVersion -p:SkipWebBuild=true | Select-Object -Last 1).Trim()
     if ($LASTEXITCODE -ne 0 -or $version -notmatch '^\d+\.\d+\.\d+') {
         throw "Could not read the version: $version"
     }

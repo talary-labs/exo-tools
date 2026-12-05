@@ -54,8 +54,8 @@ that version and how to update. A tool whose page never opens SHALL NOT check.
 
 ### Requirement: One update for all tools
 
-An update script SHALL install or update all three tools to the newest version in the package source. When any of them
-is running, it SHALL name them and stop, unless asked to stop them first. It SHALL end by saying to run
+An update script SHALL install or update all three tools to the newest version in the package source, or, when no
+package source is given, in the newest release of the repo. When any of them is running, it SHALL name them and stop, unless asked to stop them first. It SHALL end by saying to run
 `/reload-plugins` in every Claude session that uses Exo.
 
 #### Scenario: Tools running
@@ -68,3 +68,9 @@ is running, it SHALL name them and stop, unless asked to stop them first. It SHA
 
 - **WHEN** the agent runs the update script and asks it to stop running tools
 - **THEN** all three tools are at the newest version and the script says to run `/reload-plugins` in each session
+
+#### Scenario: Install from the newest release
+
+- **GIVEN** no package source is set and the engineer can read the repo
+- **WHEN** the engineer runs the update script
+- **THEN** all three tools are at the version of the newest release, and nothing it downloaded is left behind

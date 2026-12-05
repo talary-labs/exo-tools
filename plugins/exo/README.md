@@ -15,8 +15,9 @@ The tools' source, tests and specs are in this repo: [src](../../src) and [opens
 
 ## What you need
 
-- .NET 10 SDK and Node.js, to build the tools. The three tools are .NET tools, installed once (see Install); the
-  plugin starts them directly.
+- .NET 10 SDK. The three tools are .NET tools, installed once (see Install); the plugin starts them directly.
+- The GitHub CLI (`gh`), logged in with an account that can read `talary-labs/exo-tools`, to install from a release.
+  Node.js too, only to build the tools yourself.
 - git 2.30 or later.
 - The Azure CLI, signed in with `az login`: ExoCode reads pull request threads with it, ExoRelease reads
   pipelines, ExoInvestigate runs KQL on Log Analytics, App Insights and ADX.
@@ -25,16 +26,16 @@ Windows and macOS are supported.
 
 ## Install
 
-Build the tools, then install them once, from this repo:
+Install the tools once, from this repo:
 
 ```powershell
-./build.ps1
-pwsh plugins/exo/skills/open/update-exo.ps1 -Source C:\dev\exo-tools\artifacts
+pwsh plugins/exo/skills/open/update-exo.ps1
 ```
 
-It installs `exocode`, `exorelease` and `exoinvestigate` as global .NET tools from the packages `./build.ps1` writes.
-Set `EXO_PACKAGE_SOURCE` to that folder once for your user, so `-Source` can be left out and the update check reads
-it too.
+It installs `exocode`, `exorelease` and `exoinvestigate` as global .NET tools from the newest GitHub release. To
+install your own build instead, run `./build.ps1`, then the script with `-Source C:\dev\exo-tools\artifacts`. Set
+`EXO_PACKAGE_SOURCE` to that folder once for your user, so `-Source` can be left out and the update check reads it
+too.
 
 Then, in Claude Code, with this repo added as a marketplace:
 
@@ -50,13 +51,15 @@ If you used BranchView before the plugin, remove your own setup, or a review too
 
 ## Update
 
-Every build of Exo has its own version, `0.1.<commits that changed Exo>`. When a newer one is in the package source,
-a tool's page header says "Update available" with the version. Pull, build, and run the script again:
+Every build of Exo has its own version, `0.2.<commits that changed Exo>`. Run the script again to install the newest
+release:
 
 ```powershell
-./build.ps1
-pwsh plugins/exo/skills/open/update-exo.ps1 -Source C:\dev\exo-tools\artifacts -StopRunning
+pwsh plugins/exo/skills/open/update-exo.ps1 -StopRunning
 ```
+
+With a package source set, a tool's page header says "Update available" when a newer build is in it. Pull, run
+`./build.ps1`, and run the script with `-Source` as above, adding `-StopRunning`.
 
 Windows locks a running tool, so `-StopRunning` stops the Exo tools of every Claude session first. Then run
 `/reload-plugins` in each Claude session that uses Exo. Update the plugin's skills as usual (`/plugin marketplace

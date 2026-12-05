@@ -21,19 +21,56 @@ anything in the view. A thread can go on in the page or in the chat; it stays on
 
 ## Use
 
-In Claude Code, add this repo's marketplace and install the one plugin:
+### Install the tools
+
+You need:
+
+- The .NET 10 SDK (`global.json`).
+- The GitHub CLI (`gh`), logged in (`gh auth login`) with an account that can read `talary-labs/exo-tools`.
+
+Then, from a clone of this repo, run:
+
+```powershell
+pwsh plugins/exo/skills/open/update-exo.ps1
+```
+
+With no `-Source`, it downloads the packages from the newest GitHub release and installs `exocode`, `exorelease` and
+`exoinvestigate` as global .NET tools. Run it again to update; add `-StopRunning` if Exo tools are running.
+
+### Add the Claude Code plugin
+
+In Claude Code, add this repo as a marketplace and install the one plugin:
 
 ```
-/plugin marketplace add C:\dev\exo-tools
+/plugin marketplace add talary-labs/exo-tools
 /plugin install exo@exo
 ```
 
-First install the three tools once: `pwsh plugins/exo/skills/open/update-exo.ps1 -Source C:\dev\exo-tools\artifacts`
-after `./build.ps1`. The plugin starts the
-installed tools directly. The commands are `/exo:code`, `/exo:release`, `/exo:investigate` and `/exo:open`. Or just
-ask Claude to "review this branch", "track this change until it is released" or "investigate this in ExoInvestigate".
-Each build has its own version (`version.json`, counted from commits); a page says "Update available" when a newer
-build is in the package source.
+Claude Code adds the marketplace straight from GitHub, so no clone is needed for the plugin. The repo is private, so
+Claude Code clones it with your own git credentials: if `git clone https://github.com/talary-labs/exo-tools` works,
+this works. `gh auth setup-git` makes git use your `gh` login. From a clone you can also give its folder instead:
+`/plugin marketplace add C:\dev\exo-tools`.
+
+The plugin starts the installed tools directly. The commands are `/exo:code`, `/exo:release`, `/exo:investigate` and
+`/exo:open`. Or just ask Claude to "review this branch", "track this change until it is released" or "investigate this
+in ExoInvestigate".
+
+### Releases
+
+Every push to `main` runs the CI workflow (`.github/workflows/ci.yml`). When the build and tests pass, it makes a GitHub
+release `v<version>` with the packages. Each build has its own version (`version.json`, counted from commits).
+
+### Install a local build
+
+To try work that is not released yet, build and install from `./artifacts`:
+
+```powershell
+./build.ps1
+pwsh plugins/exo/skills/open/update-exo.ps1 -Source ./artifacts
+```
+
+Set `EXO_PACKAGE_SOURCE` to that folder to leave out `-Source`. A page then says "Update available" when a newer build
+is in that folder.
 
 To try a tool by hand: `dotnet run --project src/ExoRelease -- open --repo <a repo folder>`, or
 `dotnet run --project src/ExoInvestigate -- open` for the investigations saved on this machine.
