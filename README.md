@@ -74,3 +74,7 @@ is in that folder.
 
 To try a tool by hand: `dotnet run --project src/ExoRelease -- open --repo <a repo folder>`, or
 `dotnet run --project src/ExoInvestigate -- open` for the investigations saved on this machine.
+
+## License
+
+[MIT](LICENSE).

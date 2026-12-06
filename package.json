@@ -1,5 +1,6 @@
 {
   "name": "exo-tools",
+  "license": "MIT",
   "private": true,
   "workspaces": [
     "packages/exo-ui",
