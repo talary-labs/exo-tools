@@ -98,6 +98,81 @@ describe("the Markdown preview", () => {
     expect(screen.getByTestId("diff")).toBeTruthy();
   });
 
+  it("lets the developer comment on a piece of the preview, on the lines it comes from", async () => {
+    window.history.replaceState(null, "", "/reviews/abc?file=docs%2Fguide.md");
+    render(<ReviewPage reviewId="abc" />);
+    await screen.findByTestId("diff");
+    fireEvent.click(screen.getByRole("button", { name: "Preview" }));
+
+    expect(screen.getByRole("button", { name: "Comment on line 1" })).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Comment on line 3" }));
+
+    expect(screen.getByText("New comment on branch line 3")).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "head title" })).toBeTruthy();
+  });
+
+  it("gives each heading, paragraph, list item, code block and table row its own lines", async () => {
+    const content = [
+      "# Title",
+      "",
+      "A paragraph on",
+      "two lines.",
+      "",
+      "- Outer item",
+      "  - Inner item",
+      "",
+      "```",
+      "code",
+      "```",
+      "",
+      "| A | B |",
+      "| - | - |",
+      "| 1 | 2 |",
+    ].join("\n");
+    api.getContent.mockImplementation((_: string, path: string, side: Side) =>
+      Promise.resolve({ path, side, binary: false, large: false, size: 10, content: side === "head" ? content : "# Old" }),
+    );
+    window.history.replaceState(null, "", "/reviews/abc?file=docs%2Fguide.md");
+    render(<ReviewPage reviewId="abc" />);
+    await screen.findByTestId("diff");
+    fireEvent.click(screen.getByRole("button", { name: "Preview" }));
+
+    const labels = screen.getAllByRole("button", { name: /^Comment on / }).map((button) => button.getAttribute("aria-label"));
+
+    expect(labels).toEqual([
+      "Comment on line 1",
+      "Comment on lines 3-4",
+      "Comment on line 6",
+      "Comment on line 7",
+      "Comment on lines 9-11",
+      "Comment on line 13",
+      "Comment on line 15",
+    ]);
+  });
+
+  const previewOf = async (content: string) => {
+    api.getContent.mockImplementation((_: string, path: string, side: Side) =>
+      Promise.resolve({ path, side, binary: false, large: false, size: 10, content: side === "head" ? content : "# Old" }),
+    );
+    window.history.replaceState(null, "", "/reviews/abc?file=docs%2Fguide.md");
+    render(<ReviewPage reviewId="abc" />);
+    await screen.findByTestId("diff");
+    fireEvent.click(screen.getByRole("button", { name: "Preview" }));
+    return screen.getAllByRole("button", { name: /^Comment on / }).map((button) => button.getAttribute("aria-label"));
+  };
+
+  it("keeps a footnote on the lines it was written on", async () => {
+    const labels = await previewOf("Text[^1]\n\n[^1]: Note.\n\nMore text.\n");
+
+    expect(labels).toEqual(["Comment on line 1", "Comment on line 5", "Comment on line 3"]);
+  });
+
+  it("still takes a comment on a file with nothing to draw", async () => {
+    const labels = await previewOf("<div>\nhi\n</div>\n");
+
+    expect(labels).toEqual(["Comment on line 1"]);
+  });
+
   it("is not offered for other files", async () => {
     window.history.replaceState(null, "", "/reviews/abc?file=src%2Fa.cs");
     render(<ReviewPage reviewId="abc" />);

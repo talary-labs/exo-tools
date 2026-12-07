@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useReducer, useRef, useState, type ReactNode } from "react";
-import { RichText } from "../lib/RichText";
 import { contentCache, contentRequests, type ContentRequest } from "../api/contentCache";
 import type { FileContent, ReviewFile, Side, Thread } from "../api/types";
 import { ListedThreads } from "../comments/ThreadView";
@@ -12,6 +11,7 @@ import { lineNumberSelector, useShownPointer } from "../pointers/pointer";
 import { CodeView } from "./CodeView";
 import { DiffPane } from "./DiffPane";
 import { ImageCompare, isImage, isSvg } from "./ImageCompare";
+import { MarkdownPreview } from "./MarkdownPreview";
 import { StatusBadge } from "./FileTree";
 import { BookIcon, WrapIcon } from "./icons";
 
@@ -153,9 +153,7 @@ export function FilePane(props: FilePaneProps) {
         ) : previewing && svg ? (
           image
         ) : previewing ? (
-          <div className="markdown-preview comment-body">
-            <RichText text={view.head} />
-          </div>
+          <MarkdownPreview path={path} text={view.head} placed={placement.placed} />
         ) : view.kind === "code" ? (
           <CodeView path={path} code={view.head} placed={placement.placed} highlights={highlights} pointer={pointerRange} />
         ) : (
@@ -244,7 +242,7 @@ function FileHeader({
           type="button"
           className="secondary preview-toggle"
           aria-pressed={preview.on}
-          title={preview.on ? "Show the lines, to comment on them" : preview.title}
+          title={preview.on ? "Show the lines of the file" : preview.title}
           onClick={preview.toggle}
         >
           <BookIcon />

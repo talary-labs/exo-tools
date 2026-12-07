@@ -76,3 +76,11 @@ Implementation facts moved out of spec.md. Code is the source of truth; these ar
   sides' shares go on its two code columns as percentages from `--split-base`; a share that mixes a percentage and a
   length is ignored on a table column.
 - `styles.css` overrides the library's `word-break: break-all`, so wrapped lines break between words.
+
+## Requirement: Comments in the Markdown preview
+
+- `MarkdownPreview.tsx` gives `RichText` a rehype plugin that marks each `h1` to `h6`, `p`, `li`, `pre` and `tr` with
+  its source lines. A piece that starts on the line of the piece around it, such as the paragraph of a list item, is
+  left to the outer one.
+- A piece owns its lines and the lines after it up to the next piece, so every branch line belongs to one piece.
+- A table clips what is outside it, so a row's comment control has a cell of its own.

@@ -1,5 +1,5 @@
 import { createContext, useContext, type ReactNode } from "react";
-import Markdown, { type Components } from "react-markdown";
+import Markdown, { type Components, type Options } from "react-markdown";
 import remarkGfm from "remark-gfm";
 
 const plugins = [remarkGfm];
@@ -21,10 +21,17 @@ export function CodeLinksProvider({ value, children }: { value: CodeLinker; chil
   return <CodeLinks.Provider value={value}>{children}</CodeLinks.Provider>;
 }
 
+interface RichTextProps {
+  text: string;
+  /** How a tool draws some elements itself, such as blocks it adds controls to. */
+  components?: Components;
+  rehypePlugins?: Options["rehypePlugins"];
+}
+
 /** Markdown as Azure DevOps renders it in pull requests: GitHub's rules (tables, task lists, strikethrough, bare links), no raw HTML. */
-export function RichText({ text }: { text: string }) {
+export function RichText({ text, components: own, rehypePlugins }: RichTextProps) {
   const linker = useContext(CodeLinks);
-  const components: Components | undefined = linker
+  const links: Components | undefined = linker
     ? {
         code: ({ className, children }) => {
           const code = typeof children === "string" ? children : null;
@@ -48,7 +55,7 @@ export function RichText({ text }: { text: string }) {
       }
     : undefined;
   return (
-    <Markdown remarkPlugins={plugins} skipHtml components={components}>
+    <Markdown remarkPlugins={plugins} rehypePlugins={rehypePlugins} skipHtml components={own ? { ...links, ...own } : links}>
       {text}
     </Markdown>
   );

@@ -394,6 +394,78 @@
   font-size: 12px;
 }
 
+.preview-hint {
+  margin: 8px 24px 0;
+}
+
+/* Room at the left for the comment buttons. */
+.markdown-preview.commentable {
+  padding-left: 44px;
+}
+
+.preview-block {
+  position: relative;
+}
+
+.preview-block > .line-extras,
+.preview-row-extras .line-extras {
+  margin: 4px 0 12px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.preview-comment {
+  position: absolute;
+  top: 2px;
+  left: -30px;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+  line-height: 20px;
+  cursor: pointer;
+  opacity: 0;
+}
+
+/* A list item's button sits left of its bullet. */
+li.preview-block > .preview-comment {
+  left: -52px;
+}
+
+/* Only the piece under the pointer shows its button, not the pieces around it. */
+.preview-block:hover:not(:has(.preview-block:hover)) > .preview-comment,
+tr:hover > .preview-row-gutter > .preview-comment,
+.preview-comment:focus-visible {
+  opacity: 1;
+}
+
+/* A table clips what is outside it, so each row's button has a cell of its own, in the room at the left. */
+.markdown-preview.commentable table {
+  margin-left: -30px;
+}
+
+.markdown-preview td.preview-row-gutter {
+  width: 30px;
+  padding: 0;
+  border: none;
+  background: var(--bg);
+  vertical-align: middle;
+}
+
+.preview-row-gutter > .preview-comment {
+  position: static;
+  display: block;
+}
+
+.markdown-preview .preview-row-extras > td {
+  padding: 0;
+  border: none;
+}
+
 /* Image files: before and after, side by side, on a checkerboard so transparent parts show. */
 
 .image-compare {
