@@ -469,6 +469,26 @@
   padding-right: 16px;
 }
 
+.code.wrap .code-line {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* The library breaks a wrapped line anywhere; break between words where it can. */
+.diff.wrap .diff-line-content-item {
+  word-break: normal !important;
+  overflow-wrap: anywhere;
+}
+
+/* Wrapped side by side is one table, so the sides' shares go on its code columns. */
+.diff.wrap .split-diff-view-wrap .diff-table-old-content-col {
+  width: var(--split-base, 50%);
+}
+
+.diff.wrap .split-diff-view-wrap .diff-table-new-content-col {
+  width: calc(100% - var(--split-base, 50%));
+}
+
 /* The diff in VS Code Dark; Azure DevOps Dark shares its code colours. */
 :root[data-theme="vscode-dark"]
   .diff-tailwindcss-wrapper[data-theme="dark"]
@@ -1132,7 +1152,8 @@
 }
 
 /* A toggle on its own: plain while off, marked in the accent colour while on. */
-.preview-toggle {
+.preview-toggle,
+.wrap-toggle {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -1140,7 +1161,8 @@
   color: var(--fg);
 }
 
-.preview-toggle[aria-pressed="true"] {
+.preview-toggle[aria-pressed="true"],
+.wrap-toggle[aria-pressed="true"] {
   border-color: var(--accent);
   color: var(--accent);
   font-weight: 600;

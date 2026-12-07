@@ -1,7 +1,7 @@
 {
   "name": "exo",
   "description": "Exo: local tools that run beside Claude Code so you and Claude see the same work. /exo:code reviews a branch before it merges, /exo:release tracks a change until it is released, /exo:investigate investigates an issue with evidence and findings, /exo:open lists the open tools.",
-  "version": "0.2.1",
+  "version": "0.2.4-g1e4343191b",
   "author": {
     "name": "Marc Talary"
   },

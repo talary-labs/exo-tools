@@ -8,6 +8,7 @@ import { lineKey, type LineRange } from "../comments/threads";
 import { useLineSelection } from "../comments/useLineSelection";
 import { languageFor } from "../lib/languages";
 import { shikiLanguageLoaders } from "../lib/shikiLanguages";
+import { useWrapLines } from "../lib/useWrapLines";
 import { useStepsOf } from "../explanations/explanations";
 
 let highlighter: Promise<HighlighterCore> | null = null;
@@ -69,6 +70,7 @@ export function CodeView({ path, code: content, placed, highlights, pointer = nu
   const lines = code.split("\n");
   const [tokens, setTokens] = useState<ThemedToken[][] | null>(null);
   const comments = useComments();
+  const [wrap] = useWrapLines();
   const scopeId = `code-${useId().replace(/[^a-zA-Z0-9_-]/g, "")}`;
 
   useEffect(() => {
@@ -95,7 +97,7 @@ export function CodeView({ path, code: content, placed, highlights, pointer = nu
   const headRows = (ranges: LineRange[]) => highlightRows(ranges, (side, line) => (side === "head" ? { row: line, side: null } : null));
 
   return (
-    <div className={`code${comments.readOnly ? "" : " commentable"}`} id={scopeId}>
+    <div className={`code${comments.readOnly ? "" : " commentable"}${wrap ? " wrap" : ""}`} id={scopeId}>
       {/* Later rules win: the lines being selected show over the pointed lines, which show over threads. */}
       <style>{highlightCss(scopeId, headRows(highlights))}</style>
       <style>{highlightCss(scopeId, pointerRows, "pointer-highlight")}</style>

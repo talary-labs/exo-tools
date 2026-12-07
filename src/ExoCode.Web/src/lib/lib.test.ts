@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { isHelmTemplate, knownLanguages, languageFor } from "./languages";
 import { shikiLanguageLoaders } from "./shikiLanguages";
 import { allChangesFromSearch, reviewIdFromPath, selectedFileFromSearch, withAllChanges, withSelectedFile } from "./location";
-import { defaultSidebarWidth, loadDiffLayout, loadSidebarWidth, loadTheme, prefsCookie, saveDiffLayout, saveSidebarWidth, saveTheme } from "./prefs";
+import { defaultSidebarWidth, loadDiffLayout, loadSidebarWidth, loadTheme, loadWrapLines, prefsCookie, saveDiffLayout, saveSidebarWidth, saveTheme, saveWrapLines } from "./prefs";
 import { formatSize } from "./format";
 
 describe("location", () => {
@@ -65,6 +65,15 @@ describe("page settings", () => {
   it("defaults to side-by-side and the system theme", () => {
     expect(loadDiffLayout(cookies())).toBe("split");
     expect(loadTheme(cookies())).toBe("system");
+  });
+
+  it("keeps lines on one row until wrapping is turned on, and remembers it", () => {
+    const jar = cookies();
+    expect(loadWrapLines(jar)).toBe(false);
+
+    saveWrapLines(true, jar);
+
+    expect(loadWrapLines(jar)).toBe(true);
   });
 
   it("keeps both settings in one cookie for the whole host", () => {

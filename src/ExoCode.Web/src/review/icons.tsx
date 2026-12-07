@@ -20,4 +20,5 @@ export {
   RepoIcon,
   SearchIcon,
   SidebarIcon,
+  WrapIcon,
 } from "@exo/ui";

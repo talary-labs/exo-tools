@@ -68,3 +68,11 @@ Implementation facts moved out of spec.md. Code is the source of truth; these ar
   therefore sends `Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox` and
   `X-Content-Type-Options: nosniff`, so such a tab runs nothing and the browser never guesses another type.
 - Images over 10 MB answer 404 and show "Could not show this image."
+
+## Requirement: Long lines can wrap
+
+- The choice is `wrapLines` in the preferences cookie, shared on the page through `useWrapLines`.
+- A wrapped side by side diff is one table in the diff library, with no scrolling sides and no centre line element. The
+  sides' shares go on its two code columns as percentages from `--split-base`; a share that mixes a percentage and a
+  length is ignored on a table column.
+- `styles.css` overrides the library's `word-break: break-all`, so wrapped lines break between words.

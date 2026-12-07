@@ -15,6 +15,15 @@ export function saveDiffLayout(layout: DiffLayout, jar: CookieJar = documentCook
   writePrefs({ diffLayout: layout }, jar);
 }
 
+/** Whether lines wider than the view wrap; off shows each line on one row. */
+export function loadWrapLines(jar: CookieJar = documentCookies): boolean {
+  return readPrefs(jar).wrapLines === true;
+}
+
+export function saveWrapLines(wrap: boolean, jar: CookieJar = documentCookies): void {
+  writePrefs({ wrapLines: wrap }, jar);
+}
+
 export const defaultSidebarWidth = 320;
 
 export function loadSidebarWidth(jar: CookieJar = documentCookies): number {

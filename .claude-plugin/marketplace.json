@@ -11,7 +11,7 @@
       "name": "exo",
       "source": "./plugins/exo",
       "description": "Review a branch, track a change until it is released, and investigate an issue, each in a local page beside Claude.",
-      "version": "0.2.1"
+      "version": "0.2.4-g1e4343191b"
     }
   ]
 }

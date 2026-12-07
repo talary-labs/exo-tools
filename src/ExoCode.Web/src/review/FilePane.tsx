@@ -7,12 +7,13 @@ import { highlightRanges, lineCount, placeThreads, type LineRange } from "../com
 import { formatSize } from "../lib/format";
 import type { DiffLayout } from "../lib/prefs";
 import type { ColorScheme } from "../lib/useColorScheme";
+import { useWrapLines } from "../lib/useWrapLines";
 import { lineNumberSelector, useShownPointer } from "../pointers/pointer";
 import { CodeView } from "./CodeView";
 import { DiffPane } from "./DiffPane";
 import { ImageCompare, isImage, isSvg } from "./ImageCompare";
 import { StatusBadge } from "./FileTree";
-import { BookIcon } from "./icons";
+import { BookIcon, WrapIcon } from "./icons";
 
 interface FilePaneProps {
   reviewId: string;
@@ -129,12 +130,14 @@ export function FilePane(props: FilePaneProps) {
   const svg = isSvg(path) && view.kind !== "message";
   const canPreview = svg || (isMarkdown(path) && headText !== null && headText !== "");
   const previewing = canPreview && preview && pointer === null;
+  const showsLines = view.kind !== "message" && !previewing;
 
   return (
     <div className="file-view">
       <FileHeader
         {...props}
         preview={canPreview ? { on: previewing, toggle: () => setPreview(!previewing), title: svg ? "Show the SVG as a picture" : "Show the Markdown as rendered text" } : null}
+        wrapToggle={showsLines}
       />
       <div className="file-body">
         {pointerMissing && (
@@ -217,7 +220,9 @@ function FileHeader({
   onToggleViewed,
   viewedTicks = true,
   preview,
-}: FilePaneProps & { preview: PreviewToggle | null }) {
+  wrapToggle,
+}: FilePaneProps & { preview: PreviewToggle | null; wrapToggle: boolean }) {
+  const [wrap, setWrap] = useWrapLines();
   return (
     <div className="file-header">
       {change && <StatusBadge status={change.status} />}
@@ -244,6 +249,18 @@ function FileHeader({
         >
           <BookIcon />
           Preview
+        </button>
+      )}
+      {wrapToggle && (
+        <button
+          type="button"
+          className="secondary wrap-toggle"
+          aria-pressed={wrap}
+          title={wrap ? "Keep each line on one row, and scroll sideways" : "Wrap lines wider than the view onto more rows"}
+          onClick={() => setWrap(!wrap)}
+        >
+          <WrapIcon />
+          Wrap
         </button>
       )}
       {change && (

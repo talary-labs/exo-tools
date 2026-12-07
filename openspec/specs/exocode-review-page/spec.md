@@ -461,7 +461,7 @@ The page SHALL offer a Theme list with System and six named themes: GitHub Light
 
 ### Requirement: Remembered page settings
 
-The page SHALL remember the theme, the diff layout, the file list width and whether the file list is hidden, in that browser across reloads and across restarts of ExoCode.
+The page SHALL remember the theme, the diff layout, whether long lines wrap, the file list width and whether the file list is hidden, in that browser across reloads and across restarts of ExoCode.
 
 #### Scenario: Restart keeps the settings
 
@@ -879,7 +879,7 @@ The page SHALL NOT show a diff whose longer side has more than 2,000 lines until
 
 ### Requirement: Long lines scroll sideways
 
-The diff SHALL keep each line on one row and scroll sideways when a line is wider than the view, in both layouts. In the side by side layout both sides SHALL scroll together. When a line is wider than its side, each side SHALL show a horizontal scroll bar that stays at the bottom of the view, even when the file is longer than the view; scrolling either bar SHALL move both sides. Line numbers and threads SHALL stay in place while the code scrolls.
+Unless the developer turned on "Wrap", the diff SHALL keep each line on one row and scroll sideways when a line is wider than the view, in both layouts. In the side by side layout both sides SHALL scroll together. When a line is wider than its side, each side SHALL show a horizontal scroll bar that stays at the bottom of the view, even when the file is longer than the view; scrolling either bar SHALL move both sides. Line numbers and threads SHALL stay in place while the code scrolls.
 
 #### Scenario: Long line
 
@@ -1036,7 +1036,7 @@ The lines the developer is selecting, and the lines of a comment being written, 
 
 ### Requirement: The centre split is movable
 
-In the side by side diff, the developer SHALL be able to drag the line between the two sides to change how much width each side takes. Each side SHALL keep at least a fifth of the width. A double-click on the line SHALL centre it again. The page SHALL remember the position and use it for every side by side diff.
+In the side by side diff, the developer SHALL be able to drag the line between the two sides to change how much width each side takes. Each side SHALL keep at least a fifth of the width. A double-click on the line SHALL centre it again. The page SHALL remember the position and use it for every side by side diff. While "Wrap" is on, the sides SHALL keep the remembered position and the line cannot be dragged.
 
 #### Scenario: Drag the line
 
@@ -1222,3 +1222,36 @@ Commits tab. A short id SHALL open the branch's commit it names. A plain number 
 
 - **WHEN** a reply says "see `1234567`"
 - **THEN** `1234567` shows as plain code
+
+### Requirement: Long lines can wrap
+
+A file shown as lines, as a diff or as a whole file, SHALL have a "Wrap" control at the top right. When it is on, a line wider than the view SHALL continue on the next rows, broken between words where it can, under its one line number. The control SHALL be off until the developer turns it on, and one choice SHALL apply to every file. A preview or a picture SHALL not have the control.
+
+#### Scenario: Wrap a long line
+
+- **GIVEN** `docs/guide.md` with a paragraph on one long line
+- **WHEN** the developer presses "Wrap"
+- **THEN** the paragraph shows on several rows inside the view, under its one line number
+
+#### Scenario: Comment on a wrapped line
+
+- **GIVEN** "Wrap" is on and line 3 shows on two rows
+- **WHEN** the developer clicks line number 3 and saves a comment
+- **THEN** the comment is on line 3
+
+#### Scenario: One choice for every file
+
+- **GIVEN** the developer turned on "Wrap" in one file
+- **WHEN** the developer opens another file
+- **THEN** its long lines wrap too
+
+#### Scenario: Turn it off
+
+- **GIVEN** "Wrap" is on
+- **WHEN** the developer presses "Wrap"
+- **THEN** each line is on one row again and the view scrolls sideways
+
+#### Scenario: Preview
+
+- **WHEN** the developer previews a Markdown file
+- **THEN** there is no "Wrap" control

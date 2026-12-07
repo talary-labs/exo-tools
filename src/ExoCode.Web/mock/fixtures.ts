@@ -127,6 +127,8 @@ export const changedFiles: FixtureFile[] = [
 
 export const unchangedFiles: Record<string, string> = {
   "README.md": "# Manifests\n\nOrder handling service.\n\n```powershell\ndotnet test\n```\n",
+  "docs/guide.md":
+    "# Guide\n\nThe order service takes an order from the web page, checks it against the stock that the warehouse reports, and then tells the customer by email whether the order was accepted, was held for a check by a person, or was refused.\n\n- A held order waits for at most two working days; after that the service refuses it and tells the customer why, with a link to place the order again.\n- A refused order is never retried.\n\n| Setting | Meaning |\n| --- | --- |\n| `Orders:HoldDays` | How many working days a held order waits before the service refuses it |\n",
   "src/Program.cs": 'var builder = WebApplication.CreateBuilder(args);\nvar app = builder.Build();\napp.MapGet("/", () => "Manifests");\napp.Run();\n',
   "src/Manifests/Domain/Order.cs": "namespace Contoso.Manifests.Domain;\n\npublic record Order(Guid Id, Guid CrewId)\n{\n    public void Cancel(string reason) { }\n}\n",
   "web/package.json": '{\n  "name": "orders-web",\n  "private": true\n}\n',

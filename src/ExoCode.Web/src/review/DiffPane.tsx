@@ -9,6 +9,7 @@ import { useLineSelection } from "../comments/useLineSelection";
 import { revealLines } from "../diff/reveal";
 import { StickyScrollbars } from "../diff/StickyScrollbars";
 import { useCentreSplit } from "../diff/useCentreSplit";
+import { useWrapLines } from "../lib/useWrapLines";
 import { useDiffFile, type BuiltDiff } from "../diff/useDiffFile";
 import type { DiffLayout } from "../lib/prefs";
 import type { ColorScheme } from "../lib/useColorScheme";
@@ -65,6 +66,7 @@ function BuiltDiffPane({
 }: DiffPaneProps & { diffFile: DiffFile; highlighted: boolean }) {
   const [, rerender] = useReducer((n: number) => n + 1, 0);
   const comments = useComments();
+  const [wrap] = useWrapLines();
   const scopeId = `diff-${useId().replace(/[^a-zA-Z0-9_-]/g, "")}`;
 
   const mode = layout === "split" ? "split" : "unified";
@@ -173,7 +175,7 @@ function BuiltDiffPane({
   };
 
   return (
-    <div className={`diff${comments.readOnly ? "" : " commentable"}`} id={scopeId} {...centreSplit}>
+    <div className={`diff${comments.readOnly ? "" : " commentable"}${wrap ? " wrap" : ""}`} id={scopeId} {...centreSplit}>
       {/* Later rules win: the lines being selected show over the pointed lines, which show over threads. */}
       <style>{highlightCss(scopeId, highlightRows(highlights, rowOf))}</style>
       <style>{highlightCss(scopeId, highlightRows(pointer ? [pointer] : [], rowOf), "pointer-highlight")}</style>
@@ -197,7 +199,7 @@ function BuiltDiffPane({
           diffViewMode={layout === "split" ? DiffModeEnum.SplitGitLab : DiffModeEnum.Unified}
           diffViewTheme={scheme}
           diffViewHighlight={highlighted}
-          diffViewWrap={false}
+          diffViewWrap={wrap}
           diffViewFontSize={12}
           diffViewAddWidget={!comments.readOnly}
           onAddWidgetClick={onAddWidgetClick}
