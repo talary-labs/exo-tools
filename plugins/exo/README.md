@@ -33,9 +33,12 @@ pwsh plugins/exo/skills/open/update-exo.ps1
 ```
 
 It installs `exocode`, `exorelease` and `exoinvestigate` as global .NET tools from the newest GitHub release. To
-install your own build instead, run `./build.ps1`, then the script with `-Source C:\dev\exo-tools\artifacts`. Set
-`EXO_PACKAGE_SOURCE` to that folder once for your user, so `-Source` can be left out and the update check reads it
-too.
+install your own build instead, run `./build.ps1`, then the script with `-Source C:\dev\exo-tools\artifacts`. Run it
+without `-Source` to go back to the newest release. Add `-StopRunning` when Exo tools are running, then run
+`/reload-plugins` in each Claude Code session.
+
+Set `EXO_PACKAGE_SOURCE` to that folder only if you always install local builds: the script then uses it in place of
+the GitHub release, and the update check reads it too.
 
 Then, in Claude Code, with this repo added as a marketplace:
 

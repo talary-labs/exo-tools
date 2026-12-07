@@ -35,7 +35,15 @@ pwsh plugins/exo/skills/open/update-exo.ps1
 ```
 
 With no `-Source`, it downloads the packages from the newest GitHub release and installs `exocode`, `exorelease` and
-`exoinvestigate` as global .NET tools. Run it again to update; add `-StopRunning` if Exo tools are running.
+`exoinvestigate` as global .NET tools.
+
+Run it again to update. Exo tools that run lock their files, so add `-StopRunning` to stop them first:
+
+```powershell
+pwsh plugins/exo/skills/open/update-exo.ps1 -StopRunning
+```
+
+Then run `/reload-plugins` in every Claude Code session that uses Exo, so it starts the new version.
 
 ### Add the Claude Code plugin
 
@@ -66,11 +74,19 @@ To try work that is not released yet, build and install from `./artifacts`:
 
 ```powershell
 ./build.ps1
-pwsh plugins/exo/skills/open/update-exo.ps1 -Source ./artifacts
+pwsh plugins/exo/skills/open/update-exo.ps1 -Source ./artifacts -StopRunning
 ```
 
-Set `EXO_PACKAGE_SOURCE` to that folder to leave out `-Source`. A page then says "Update available" when a newer build
-is in that folder.
+To go back to the released tools, run the script without `-Source`. It removes each tool before it installs it, so
+this works also when the local build has the higher version:
+
+```powershell
+pwsh plugins/exo/skills/open/update-exo.ps1 -StopRunning
+```
+
+Leave `EXO_PACKAGE_SOURCE` unset unless you always install local builds. When it names a folder or feed, the script
+uses it in place of the GitHub release, old packages included, and a page says "Update available" when a newer build
+is there. Unset, no page checks for updates.
 
 To try a tool by hand: `dotnet run --project src/ExoRelease -- open --repo <a repo folder>`, or
 `dotnet run --project src/ExoInvestigate -- open` for the investigations saved on this machine.
