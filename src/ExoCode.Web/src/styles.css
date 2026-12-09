@@ -1527,7 +1527,8 @@ kbd {
   line-height: 1.45;
 }
 
-.quick-start-button {
+.quick-start-button,
+.open-folder-button {
   display: inline-flex;
   align-items: center;
   gap: 6px;

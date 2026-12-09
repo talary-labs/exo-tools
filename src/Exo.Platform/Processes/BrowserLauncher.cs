@@ -50,7 +50,7 @@ public sealed class BrowserLauncher(ILogger<BrowserLauncher> logger) : IBrowserL
             : new ProcessStartInfo(LauncherForThisMachine(), [address.AbsoluteUri]);
 
     /// <summary>Starts the process without waiting for it, returning why it could not start, or null.</summary>
-    private static Exception? TryStart(ProcessStartInfo startInfo)
+    internal static Exception? TryStart(ProcessStartInfo startInfo)
     {
         // A launcher that inherited stdout could corrupt the MCP protocol stream, so its output is read and dropped.
         if (!startInfo.UseShellExecute)

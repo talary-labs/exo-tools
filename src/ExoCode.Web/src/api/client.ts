@@ -42,6 +42,7 @@ export const urls = {
   commitsSeen: (id: string) => `${reviewBase(id)}/commits/seen`,
   viewed: (id: string) => `${reviewBase(id)}/viewed`,
   mode: (id: string) => `${reviewBase(id)}/mode`,
+  openFolder: (id: string) => `${reviewBase(id)}/folder/open`,
   events: (id: string) => `/api/events?${new URLSearchParams({ review: id })}`,
   threads: (id: string) => `${reviewBase(id)}/threads`,
   threadComments: (id: string, threadId: string) => `${reviewBase(id)}/threads/${encodeURIComponent(threadId)}/comments`,
@@ -75,6 +76,9 @@ export const api = {
   },
   setMode: async (id: string, mode: ReviewMode) => {
     await sendJson<void>("PUT", urls.mode(id), { mode });
+  },
+  openFolder: async (id: string) => {
+    await sendJson<void>("POST", urls.openFolder(id));
   },
   getThreads: (id: string) => getJson<ThreadList>(urls.threads(id)),
   createThread: (id: string, thread: NewThread) => sendJson<Thread>("POST", urls.threads(id), thread),

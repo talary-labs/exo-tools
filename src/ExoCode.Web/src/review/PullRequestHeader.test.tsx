@@ -53,6 +53,7 @@ function renderHeader(overrides: Partial<Review>) {
       onFinish={vi.fn()}
       onReopen={vi.fn()}
       onModeChange={vi.fn().mockResolvedValue(undefined)}
+      onOpenFolder={vi.fn().mockResolvedValue(undefined)}
     />,
   );
 }

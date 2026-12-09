@@ -26,6 +26,7 @@ public static class ReviewWebApp
         builder.Services.AddSingleton(_ => services.GetRequiredService<ReviewExplanations>());
         builder.Services.AddSingleton(_ => services.GetRequiredService<FeedbackWaiter>());
         builder.Services.AddSingleton(_ => services.GetRequiredService<PullRequestSync>());
+        builder.Services.AddSingleton(_ => services.GetRequiredService<IFolderOpener>());
 
         var app = builder.Build();
         app.UseMiddleware<AccessCheckMiddleware>();

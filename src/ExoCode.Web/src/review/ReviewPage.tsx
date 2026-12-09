@@ -322,6 +322,15 @@ export function ReviewPage({ reviewId }: { reviewId: string }) {
     await load(false).catch(() => undefined);
   }, [reviewId, load, markClosed, clearFinish, setAgent, setActionError]);
 
+  const openFolder = useCallback(async () => {
+    try {
+      await api.openFolder(reviewId);
+      setActionError(null);
+    } catch (error) {
+      setActionError(`Could not open the folder. ${describeError(error)}`);
+    }
+  }, [reviewId, setActionError]);
+
   const changeReviewMode = useCallback(
     async (next: ReviewMode) => {
       const before = reviewRef.current?.mode;
@@ -536,6 +545,7 @@ export function ReviewPage({ reviewId }: { reviewId: string }) {
           onFinish={finish}
           onReopen={reopen}
           onModeChange={changeReviewMode}
+          onOpenFolder={openFolder}
           theme={theme.choice}
           onThemeChange={theme.setChoice}
           onQuickStart={() => setShowQuickStart(true)}

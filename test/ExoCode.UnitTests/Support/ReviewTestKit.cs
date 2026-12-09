@@ -35,7 +35,8 @@ public static class ReviewTestKit
             .AddExoCode()
             .AddSingleton(new ReviewRegistryOptions(WatchWorkingTree: false))
             .AddSingleton(server)
-            .AddSingleton(Substitute.For<IBrowserLauncher>());
+            .AddSingleton(Substitute.For<IBrowserLauncher>())
+            .AddSingleton(Substitute.For<IFolderOpener>());
         configure?.Invoke(services);
         return services.BuildServiceProvider();
     }

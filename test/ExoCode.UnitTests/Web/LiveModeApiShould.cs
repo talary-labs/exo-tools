@@ -9,6 +9,7 @@ using Microsoft.Extensions.DependencyInjection;
 using ExoCode.Reviews;
 using ExoCode.UnitTests.Support;
 using ExoCode.Web;
+using NSubstitute;
 using static ExoCode.UnitTests.Support.ReviewTestKit;
 
 namespace ExoCode.UnitTests.Web;
@@ -56,6 +57,39 @@ public sealed class LiveModeApiShould : IAsyncLifetime
         review.GetProperty("head").GetString().ShouldBe(fixture.Repo.Head());
         var file = review.GetProperty("files").EnumerateArray().Single(entry => entry.GetProperty("path").GetString() == "src/a.cs");
         file.GetProperty("uncommitted").GetBoolean().ShouldBeTrue();
+    }
+
+    [Fact]
+    public async Task OpenTheFolderOfTheReview_AndNoOtherFolder()
+    {
+        var folders = fixture.Services.GetRequiredService<IFolderOpener>();
+        folders.Open(default!).ReturnsForAnyArgs((string?)null);
+        folders.ClearReceivedCalls();
+
+        var response = await client.PostAsJsonAsync($"{Base}/folder/open", new { folder = "C:/Windows" }, Ct);
+
+        response.StatusCode.ShouldBe(HttpStatusCode.NoContent);
+        folders.Received(1).Open(fixture.Review.Snapshot.RepoRoot);
+        folders.ReceivedWithAnyArgs(1).Open(default!);
+    }
+
+    [Fact]
+    public async Task SayWhyTheFolderDidNotOpen()
+    {
+        fixture.Services.GetRequiredService<IFolderOpener>().Open(default!).ReturnsForAnyArgs("The folder is not there.");
+
+        var response = await client.PostAsync($"{Base}/folder/open", null, Ct);
+
+        response.StatusCode.ShouldBe(HttpStatusCode.InternalServerError);
+        (await response.Content.ReadFromJsonAsync<JsonElement>(Ct)).GetProperty("message").GetString().ShouldBe("The folder is not there.");
+    }
+
+    [Fact]
+    public async Task AnswerNotFound_WhenTheReviewOfTheFolderIsNotOpen()
+    {
+        var response = await client.PostAsync("/api/reviews/nope/folder/open", null, Ct);
+
+        response.StatusCode.ShouldBe(HttpStatusCode.NotFound);
     }
 
     [Fact]

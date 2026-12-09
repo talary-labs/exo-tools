@@ -33,6 +33,7 @@ public static class ExoCodeServices
         services.AddSingleton<ReviewServer>();
         services.AddSingleton<IReviewServer>(provider => provider.GetRequiredService<ReviewServer>());
         services.AddSingleton<IBrowserLauncher, BrowserLauncher>();
+        services.TryAddSingleton<IFolderOpener, FolderOpener>();
         services.AddHostedService<ReviewPoller>();
         services.AddHostedService<SessionFileCleanup>();
         services.AddAzureDevOps();

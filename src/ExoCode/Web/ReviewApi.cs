@@ -111,6 +111,7 @@ public static class ReviewApi
         reviews.MapPut("/commits/seen", SetCommitsSeenAsync);
         reviews.MapPost("/azure-devops/refresh", RefreshAzureDevOps);
         reviews.MapPut("/mode", SetModeAsync);
+        reviews.MapPost("/folder/open", OpenFolder);
         reviews.MapGet("/feedback/pending", GetPendingFeedbackAsync);
         reviews.MapThreadApi();
         app.MapGet("/api/events", StreamEventsAsync);
@@ -229,6 +230,20 @@ public static class ReviewApi
 
         pullRequests.Start(review);
         return Results.Accepted(value: new { loading = true });
+    }
+
+    /// <summary>Shows the review's own folder in the file manager; the request never names a path.</summary>
+    private static IResult OpenFolder(string id, ReviewRegistry registry, IFolderOpener folders)
+    {
+        if (registry.Find(id) is not { } review)
+        {
+            return Results.NotFound();
+        }
+
+        var problem = folders.Open(review.Snapshot.RepoRoot);
+        return problem is null
+            ? Results.NoContent()
+            : Results.Json(new { error = "folder-not-opened", message = problem }, statusCode: StatusCodes.Status500InternalServerError);
     }
 
     private static async Task<IResult> SetModeAsync(

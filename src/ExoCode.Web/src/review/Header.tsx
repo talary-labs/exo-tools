@@ -15,6 +15,7 @@ interface HeaderProps {
   onFinish: (choices: FinishChoices) => Promise<void>;
   onReopen: () => Promise<void>;
   onModeChange: (mode: ReviewMode) => Promise<void>;
+  onOpenFolder: () => Promise<void>;
   theme: ThemeChoice;
   onThemeChange: (theme: ThemeChoice) => void;
   onQuickStart: () => void;
@@ -34,6 +35,8 @@ export const sendHint =
 export const finishHint =
   "End the review. Drafts are sent with it, and the agent handles them, closes the review and sums up what it changed. You can also ask the agent to request a human review of the pull request.";
 
+export const openFolderHint = (repoRoot: string) => `Open ${repoRoot} in the file manager of this computer.`;
+
 export const reopenHint = "Undo the finish, so the agent waits for your comments again.";
 
 export const notCheckedOutReason = "Branch is not checked out, so only committed code can be shown";
@@ -47,6 +50,7 @@ export function Header({
   onFinish,
   onReopen,
   onModeChange,
+  onOpenFolder,
   theme,
   onThemeChange,
   onQuickStart,
@@ -117,6 +121,7 @@ export function Header({
     >
       <div className="header-meta">
         <RepoName review={review} />
+        <OpenFolderButton repoRoot={review.repoRoot} onOpen={onOpenFolder} />
         <PullRequestState pullRequest={review.pullRequest} />
         <span className="branches">
           <BranchRef name={review.branch} url={branchWebUrl(review.repoUrl, review.branch)} />
@@ -282,6 +287,23 @@ function PullRequestState({ pullRequest }: { pullRequest: PullRequestLink | null
         <span className="pr-title">{pullRequest.title}</span>
       </a>
     </span>
+  );
+}
+
+/** Stays usable on a closed review, as showing the folder changes nothing. */
+function OpenFolderButton({ repoRoot, onOpen }: { repoRoot: string; onOpen: () => Promise<void> }) {
+  const [opening, run] = useBusy();
+  return (
+    <button
+      type="button"
+      className="secondary open-folder-button"
+      disabled={opening}
+      title={openFolderHint(repoRoot)}
+      onClick={() => void run(onOpen)}
+    >
+      <FolderIcon />
+      Open folder
+    </button>
   );
 }
 

@@ -76,6 +76,7 @@ function renderHeader(drafts: number, options: HeaderOptions = {}) {
     .mockResolvedValue(undefined);
   const onFinish = vi.fn().mockResolvedValue(undefined);
   const onReopen = vi.fn().mockResolvedValue(undefined);
+  const onOpenFolder = vi.fn().mockResolvedValue(undefined);
   const onThemeChange = vi.fn<(theme: ThemeChoice) => void>();
   const header = (current: HeaderOptions) => {
     const finished = current.finished ?? null;
@@ -95,6 +96,7 @@ function renderHeader(drafts: number, options: HeaderOptions = {}) {
         onFinish={onFinish}
         onReopen={onReopen}
         onModeChange={onModeChange}
+        onOpenFolder={onOpenFolder}
       />
     );
   };
@@ -104,6 +106,7 @@ function renderHeader(drafts: number, options: HeaderOptions = {}) {
     onFinish,
     onReopen,
     onModeChange,
+    onOpenFolder,
     onThemeChange,
     rerender: (next: HeaderOptions) => rerender(header(next)),
   };
@@ -700,6 +703,7 @@ describe("the drop-down of the session's reviews", () => {
         onFinish={vi.fn()}
         onReopen={vi.fn()}
         onModeChange={vi.fn()}
+        onOpenFolder={vi.fn().mockResolvedValue(undefined)}
         sessionReviews={[
           {
             id: "abc",
@@ -776,5 +780,31 @@ describe("theme list", () => {
     });
 
     expect(onThemeChange).toHaveBeenCalledWith("github-dark");
+  });
+});
+
+describe("open folder", () => {
+  it("opens the folder of the review, and names it in the tooltip", async () => {
+    const { onOpenFolder } = renderHeader(0);
+    expect(button("Open folder").title).toBe("Open C:/dev/app in the file manager of this computer.");
+    await act(async () => fireEvent.click(button("Open folder")));
+    expect(onOpenFolder).toHaveBeenCalledOnce();
+  });
+
+  it("still opens the folder when the review is closed", async () => {
+    const { onOpenFolder } = renderHeader(0, { readOnly: true });
+    await act(async () => fireEvent.click(button("Open folder")));
+    expect(onOpenFolder).toHaveBeenCalledOnce();
+  });
+
+  it("is off while the folder opens, and leaves Finish usable", async () => {
+    let opened = () => {};
+    const { onOpenFolder } = renderHeader(0);
+    onOpenFolder.mockReturnValue(new Promise<void>((resolve) => (opened = resolve)));
+    await act(async () => fireEvent.click(button("Open folder")));
+    expect(button("Open folder").disabled).toBe(true);
+    expect(button("Finish review").disabled).toBe(false);
+    await act(async () => opened());
+    expect(button("Open folder").disabled).toBe(false);
   });
 });
