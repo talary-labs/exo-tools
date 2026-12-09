@@ -266,9 +266,13 @@ public sealed class ReviewTools(
         {
             return await tool();
         }
-        catch (ExoCodeException exception)
+        catch (ExoException exception)
         {
             throw new McpException(exception.Message, exception);
+        }
+        catch (Exception exception) when (ToolFailure.IsUnexpected(exception))
+        {
+            throw ToolFailure.Unexpected(exception);
         }
     }
 

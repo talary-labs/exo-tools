@@ -242,5 +242,9 @@ public sealed class ReleaseTools(ReleaseSession session, ReleaseServer server, I
         {
             throw new McpException(exception.Message);
         }
+        catch (Exception exception) when (ToolFailure.IsUnexpected(exception))
+        {
+            throw ToolFailure.Unexpected(exception);
+        }
     }
 }

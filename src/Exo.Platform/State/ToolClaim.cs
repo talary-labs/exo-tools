@@ -1,5 +1,3 @@
-using System.ComponentModel;
-using System.Diagnostics;
 using System.Text.Json;
 
 namespace Exo.Platform.State;
@@ -10,31 +8,7 @@ public sealed record ClaimInfo(int Version, int Pid, int Port, string Token, str
     public const int CurrentVersion = 1;
 
     /// <summary>Whether the process that wrote the file is still running; it says nothing about the server answering.</summary>
-    public bool ProcessRunning()
-    {
-        try
-        {
-            using var process = Process.GetProcessById(Pid);
-            return !process.HasExited && !StartedAfterTheFile(process);
-        }
-        catch (Exception exception) when (exception is ArgumentException or InvalidOperationException)
-        {
-            return false;
-        }
-    }
-
-    /// <summary>A process that started after the file was written only reuses the pid of the one that wrote it.</summary>
-    private bool StartedAfterTheFile(Process process)
-    {
-        try
-        {
-            return process.StartTime.ToUniversalTime() > DateTime.SpecifyKind(StartedAt, DateTimeKind.Utc).AddSeconds(1);
-        }
-        catch (Exception exception) when (exception is Win32Exception or InvalidOperationException or NotSupportedException)
-        {
-            return false;
-        }
-    }
+    public bool ProcessRunning() => RunningProcess.Wrote(Pid, StartedAt);
 }
 
 /// <summary>

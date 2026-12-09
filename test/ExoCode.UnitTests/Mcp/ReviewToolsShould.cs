@@ -101,6 +101,23 @@ public sealed class ReviewToolsShould : IDisposable
     }
 
     [Fact]
+    public async Task SayWhatWentWrong_WhenTheOpenFailsUnexpectedly()
+    {
+        var repo = RepoWithFeatureBranch(temp);
+        await using var failing = Services(configure: services => services.AddSingleton(
+            new ReviewRegistryOptions(WatchWorkingTree: false, SessionRunning: _ => throw new InvalidOperationException("the disk is gone"))));
+        var location = await failing.GetRequiredService<ExoCode.Git.GitReader>().LocateAsync(repo.Root, Ct);
+        using var other = new OtherProcess();
+        other.Holds(SessionFile.PathFor(location.GitDir, "feature"), ReviewId.For(location.Root, "feature"));
+        var tools = ActivatorUtilities.CreateInstance<ReviewTools>(failing);
+
+        var failed = await Should.ThrowAsync<McpException>(() => tools.OpenReviewAsync(repo.Root, cancellationToken: Ct));
+
+        failed.Message.ShouldContain("the disk is gone");
+        failed.Message.ShouldContain("InvalidOperationException");
+    }
+
+    [Fact]
     public async Task OpenInWorkingTreeMode_AndReturnTheWatchCommand_WhenNoModeIsGiven()
     {
         var repo = RepoWithFeatureBranch(temp);

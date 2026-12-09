@@ -429,6 +429,10 @@ public sealed class InsightsTools(InsightsSession session, InsightsServer server
         {
             throw new McpException(exception.Message);
         }
+        catch (Exception exception) when (ToolFailure.IsUnexpected(exception))
+        {
+            throw ToolFailure.Unexpected(exception);
+        }
     }
 
     private static void Run(Action action) => Run(() =>
@@ -446,6 +450,10 @@ public sealed class InsightsTools(InsightsSession session, InsightsServer server
         catch (ExoException exception)
         {
             throw new McpException(exception.Message);
+        }
+        catch (Exception exception) when (ToolFailure.IsUnexpected(exception))
+        {
+            throw ToolFailure.Unexpected(exception);
         }
     }
 }
