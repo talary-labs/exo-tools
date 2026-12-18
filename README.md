@@ -91,6 +91,11 @@ is there. Unset, no page checks for updates.
 To try a tool by hand: `dotnet run --project src/ExoRelease -- open --repo <a repo folder>`, or
 `dotnet run --project src/ExoInvestigate -- open` for the investigations saved on this machine.
 
+## Support
+
+These are personal tools with no promise of support. [CONTRIBUTING.md](CONTRIBUTING.md) says what help fits, and
+[SECURITY.md](SECURITY.md) says how to report a security problem in private.
+
 ## License
 
 [MIT](LICENSE).
