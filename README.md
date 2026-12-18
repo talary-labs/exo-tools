@@ -11,6 +11,28 @@ anything in the view. A thread can go on in the page or in the chat; it stays on
 | ExoInvestigate | Investigate and report on an issue, with proof | First version |
 | ExoMessageBus | Work with Service Bus queues, topics and dead letters | Designed, not built |
 
+## The tools
+
+The pictures show made-up data.
+
+### ExoCode
+
+![ExoCode shows the diff of a branch, with a note from the agent under two lines and a comment thread where the agent answers the developer](docs/images/exocode.png)
+
+A branch's diff, with the agent's explanation under the lines it is about and a comment thread on one line.
+
+### ExoRelease
+
+![ExoRelease shows a change on a release map: the pull request checks passed, Dev and Staging are deployed, and Prod waits for approval, with the follow-ups below](docs/images/exorelease.png)
+
+One change on its way to Prod: every pipeline that ran for it, a thread on the stage that waits, and the follow-ups.
+
+### ExoInvestigate
+
+![ExoInvestigate shows an investigation: the confirmed scope, a summary, a chart of a query result, and a finding that waits for the developer's decision](docs/images/exoinvestigate.png)
+
+An investigation: the scope you confirmed, where it stands, a query kept as evidence, and a finding to confirm or reject.
+
 ## Start here
 
 - What every tool promises: `openspec/specs/exo-design-ethos/spec.md`
@@ -26,7 +48,7 @@ anything in the view. A thread can go on in the page or in the chat; it stays on
 You need:
 
 - The .NET 10 SDK (`global.json`).
-- The GitHub CLI (`gh`), logged in (`gh auth login`) with an account that can read `talary-labs/exo-tools`.
+- The GitHub CLI (`gh`), logged in (`gh auth login`).
 
 Then, from a clone of this repo, run:
 
@@ -54,10 +76,8 @@ In Claude Code, add this repo as a marketplace and install the one plugin:
 /plugin install exo@exo
 ```
 
-Claude Code adds the marketplace straight from GitHub, so no clone is needed for the plugin. The repo is private, so
-Claude Code clones it with your own git credentials: if `git clone https://github.com/talary-labs/exo-tools` works,
-this works. `gh auth setup-git` makes git use your `gh` login. From a clone you can also give its folder instead:
-`/plugin marketplace add C:\dev\exo-tools`.
+Claude Code adds the marketplace straight from GitHub, so no clone is needed for the plugin. From a clone you can
+also give its folder instead: `/plugin marketplace add C:\dev\exo-tools`.
 
 The plugin starts the installed tools directly. The commands are `/exo:code`, `/exo:release`, `/exo:investigate` and
 `/exo:open`. Or just ask Claude to "review this branch", "track this change until it is released" or "investigate this
